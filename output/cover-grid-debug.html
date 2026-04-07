@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>PPT 封面网格调试工具 v2</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #1a1a1a; display: flex; flex-direction: column; align-items: center; padding: 20px; font-family: 'Segoe UI', monospace; color: #ccc; }
+h1 { margin-bottom: 10px; font-size: 15px; color: #fff; letter-spacing: 0.05em; }
+.controls { margin-bottom: 12px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.controls button { background: #2a2a2a; color: #ccc; border: 1px solid #444; padding: 5px 12px; cursor: pointer; border-radius: 3px; font-size: 12px; transition: all 0.15s; }
+.controls button:hover { background: #3a3a3a; color: #fff; }
+.controls button.active { background: #c0392b; border-color: #e74c3c; color: #fff; }
+.controls button.toggle-on { background: #1a5276; border-color: #2980b9; color: #fff; }
+.hint { font-size: 11px; color: #666; }
+.sep { color: #444; }
+.slide-wrapper {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(0,0,0,0.9);
+  border: 1px solid #333;
+}
+
+/* ===== 封面基础层 ===== */
+.slide-base {
+  position: absolute; inset: 0;
+  background: #fff;
+}
+
+/* 图片区 */
+.img-zone {
+  position: absolute;
+  overflow: hidden;
+}
+.img-zone img { width: 100%; height: 100%; object-fit: cover; }
+.img-zone .ph {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #b8cfe0 0%, #8aafc8 40%, #5a8faa 100%);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6); font-size: 14px; font-style: italic;
+}
+
+/* Logo */
+.logo-zone {
+  position: absolute;
+  left: 4.563%; top: 5.901%;
+  width: 5.392%; height: 9.586%;
+}
+.logo-zone img { width: 100%; height: 100%; object-fit: contain; }
+.logo-zone .ph {
+  width: 100%; height: 100%;
+  background: #FFBD0E;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; font-weight: bold; color: #000;
+}
+
+/* 标签 */
+.label-tag {
+  position: absolute;
+  left: 4.522%; top: 31.948%;
+  width: 26.456%; height: 5.04%;
+  display: flex; align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+/* 主标题 */
+.title-main {
+  position: absolute;
+  left: 4.141%; top: 38.756%;
+  width: 44.087%; height: 16.156%;
+  display: flex; align-items: center;
+  font-size: 96px;
+  font-weight: 900;
+  color: #000;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-family: 'Arial Black', 'Arial', sans-serif;
+}
+
+/* 装饰横线 */
+.deco-line {
+  position: absolute;
+  left: 3.932%; top: 50.1%;
+  width: 38.981%; height: 4.541%;
+}
+.deco-line img { width: 100%; height: 100%; object-fit: fill; }
+.deco-line .ph { width: 100%; height: 100%; background: #FFBD0E; }
+
+/* 副标题 */
+.title-sub {
+  position: absolute;
+  left: 4.141%; top: 53.456%;
+  width: 30.503%; height: 16.156%;
+  display: flex; align-items: center;
+  font-size: 96px;
+  font-weight: 900;
+  color: #FFBD0E;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-family: 'Arial Black', 'Arial', sans-serif;
+}
+
+/* 部门/姓名 */
+.dept-zone {
+  position: absolute;
+  left: 4.628%; top: 81.483%;
+  width: 23.44%; height: 7.373%;
+  display: flex; flex-direction: column; justify-content: center;
+  gap: 1px;
+}
+.dept-zone .d1 { font-size: 22px; font-weight: 700; color: #000; line-height: 1.3; }
+.dept-zone .d2 { font-size: 22px; font-weight: 700; color: #878787; line-height: 1.3; }
+
+/* 底部红条 */
+.red-bar {
+  position: absolute;
+  left: 0; top: 93.381%;
+  width: 100%; height: 6.619%;
+  background: #DC0208;
+}
+
+/* 页码 */
+.page-num {
+  position: absolute;
+  left: 88.784%; top: 92.685%;
+  width: 11.216%; height: 5.324%;
+  display: flex; align-items: center; justify-content: flex-end;
+  font-size: 11px; color: #aaa; png-right: 6px;
+}
+
+/* ===== 网格叠加层 ===== */
+#grid-overlay {
+  position: absolute; inset: 0;
+  pointer-events: none;
+  display: none;
+  z-index: 100;
+}
+#grid-overlay.on { display: block; }
+
+.gl { position: absolute; }
+.gl.v { top: 0; bottom: 0; width: 1px; }
+.gl.h { left: 0; right: 0; height: 1px; }
+.gl.minor { background: rgba(100,180,255,0.18); }
+.gl.major { background: rgba(100,180,255,0.35); }
+
+/* 参考线（红色，关键坐标） */
+.rl { position: absolute; }
+.rl.v { top: 0; bottom: 0; width: 1px; background: rgba(255,60,60,0.8); }
+.rl.h { left: 0; right: 0; height: 1px; background: rgba(255,60,60,0.8); }
+.rl-label {
+  position: absolute;
+  font-size: 9px; color: #ff6666;
+  background: rgba(0,0,0,0.75);
+  padding: 1px 3px;
+  white-space: nowrap;
+  z-index: 101;
+}
+
+/* ===== 元素边框叠加层 ===== */
+#bbox-overlay {
+  position: absolute; inset: 0;
+  pointer-events: none;
+  display: none;
+  z-index: 90;
+}
+#bbox-overlay.on { display: block; }
+
+.bb {
+  position: absolute;
+  border: 1px dashed rgba(0,255,150,0.65);
+}
+.bb-lbl {
+  position: absolute;
+  top: -14px; left: 0;
+  font-size: 9px; color: #00ff96;
+  background: rgba(0,0,0,0.75);
+  padding: 1px 3px;
+  white-space: nowrap;
+}
+
+/* 幻灯片变体 */
+.slide-variant { display: none; }
+.slide-variant.on { display: block; }
+</style>
+</head>
+<body>
+
+<h1>PPT 封面 — 网格调试工具 v2 &nbsp;|&nbsp; 1280 × 720 px</h1>
+
+<div class="controls">
+  <button onclick="switchSlide(0)" id="btn-s0" class="active">封面0（右50%）</button>
+  <button onclick="switchSlide(1)" id="btn-s1">封面1（右58%）</button>
+  <button onclick="switchSlide(4)" id="btn-s4">封面4（深色反白）</button>
+  <button onclick="switchSlide(5)" id="btn-s5">封面5（红条+圆图）</button>
+  <button onclick="switchSlide(6)" id="btn-s6">封面6（红条+右图）</button>
+  <button onclick="switchSlide(7)" id="btn-s7">封面7（红条+悬浮）</button> <span class="sep">|</span>
+  <button onclick="toggleGrid()" id="btn-grid">G 网格线</button>
+  <button onclick="toggleBbox()" id="btn-bbox">B 元素框</button>
+  <span class="hint">快捷键: G = 网格 &nbsp; B = 元素框</span>
+</div>
+
+<div class="slide-wrapper" id="sw">
+
+  <!-- ===== SLIDE 0 ===== -->
+  <div class="slide-base" id="s0">
+    <div class="img-zone" style="left:49.722%;top:0.208%;width:50.278%;height:100%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img0.png"
+           onerror="this.style.display='none';this.nextElementSibling.st.display='flex'">
+      <div class="ph" style="display:none">slide0_img0.png</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag">Standard template</div>
+    <div class="title-main">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub">NAME</div>
+    <div class="dept-zone">
+      <div class="d1">DEPARTMENT</div>
+      <div class="d2">YOUR NAME</div>
+    </div>
+    <div class="page-num">1</div>
+  </div>
+
+  <!-- ===== SLIDE 1 ===== -->
+  <div class="slide-base slide-variant" id="s1">
+    <div class="img-zone" style="left:41.717%;top:-0.1%;width:58.333%;height:100.1%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide1_img0.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">slide1_img0.png</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag">Standard template</div>
+    <div class="title-main">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub">NAME</div>
+    <div class="dept-zone">
+      <div class="d1">DEPARTMENT</div>
+      <div class="d2">YOUR NAME</div>
+    </div>
+    <div class="page-num">2</div>
+  </div>
+
+  <!-- ===== SLIDE 4 深色反白 ===== -->
+  <div class="slide-base slide-variant" id="s4">
+    <div class="img-zone" style="left:0;top:0;width:100%;height:100%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide4_img0.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="background:linear-gradient(135deg,#1a2a3a,#0d1a26);display:none">slide4 深色背景</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/colide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag" style="color:#fff">Standard template</div>
+    <div class="title-main" style="color:#fff">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub" style="color:#FFBD0E">NAME</div>
+    <div class="dept-zone">
+      <div class="d1" style="color:#fff">DEPARTMENT</div>
+      <div class="d2" style="color:#fff">YOUR NAME</div>
+    </div>
+    <div class="page-num" style="color:#888">5</div>
+  </div>
+
+  <!-- ===== SLIDE 5 红条+圆图 ===== -->
+  <div class="slide-base slide-variant" id="s5">
+    <div class="img-zone" style="left:0;top:0;width:100%;height:100%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide5_img0.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">slide5 背景图</div>
+    </div>
+    <!-- 右侧圆形图 -->
+    <div class="img-zone" style="left:74.797%;top:34.435%;width:14.254%;height:25.341%;border-radius:50%;overflow:hidden">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide5_img8.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">圆形图</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag">Standard template</div>
+    <div class="title-main">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub">NAME</div>
+    <div class="red-bar"></div>
+  </div>
+
+  <!-- ===== SLIDE 6 左白右图+红条 ===== -->
+  <div class="slide-base slide-variant" id="s6">
+    <div class="img-zone" style="left:42.913%;top:12.114%;width:57.087%;height:81.267%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide6_img4.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">slide6_img4.png</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag">Standard template</div>
+    <div class="title-main">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub">NAME</div>
+    <div class="dept-zone">
+      <div class="d1">DEPARTMENT</div>
+      <div class="d2">YOUR NAME</div>
+    </div>
+    <div class="red-bar"></div>
+    <div class="page-num">7</div>
+  </div>
+
+  <!-- ===== SLIDE 7 悬浮图+红条 ===== -->
+  <div class="slide-base slide-variant" id="s7">
+    <div class="img-zone" style="left:56.497%;top:14.684%;width:36.618%;height:76.485%">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide7_img0.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">slide7_img0.png</div>
+    </div>
+    <div class="logo-zone">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img5.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph" style="display:none">LOGO</div>
+    </div>
+    <div class="label-tag">Standard template</div>
+    <div class="title-main">MEETING</div>
+    <div class="deco-line">
+      <img src="../agents/xiaoye-ppt/assets/cover-ppt/slide0_img1.png"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="ph" style="display:none"></div>
+    </div>
+    <div class="title-sub">NAME</div>
+    <div class="red-bar"></div>
+    <div class="page-num">8</div>
+  </div>
+
+  <!-- ===== 网格叠加层 ===== -->
+  <div id="grid-overlay">
+    <!-- 垂直线：每10% (minor) -->
+    <div class="gl v minor" style="left:10%"></div>
+    <div class="gl v minor" style="left:20%"></div>
+    <div class="gl v minor" style="left:30%"></div>
+    <div class="gl v minor" style="left:40%"></div>
+    <div class="gl v major" style="left:50%"></div>
+    <div class="gl v minor" style="left:60%"></div>
+    <div class="gl v minor" style="left:70%"></div>
+    <div class="gl v minor" style="left:80%"></div>
+    <div class="gl v minor" style="left:90%"></div>
+    <!-- 水平线：每10% -->
+    <div class="gl h minor" style="top:10%"></div>
+    <div class="gl h minor" style="top:20%"></div>
+    <div class="gl h minor" style="top:30%"></div>
+    <div class="gl h minor" style="top:40%"></div>
+    <div class="gl h major" style="top:50%"></div>
+    <div class="gl h minor" style="top:60%"></div>
+    <div class="gl h minor" style="top:70%"></div>
+    <div class="gl h minor" style="top:80%"></div>
+    <div class="gl h minor" style="top:90%"></div>
+
+    <!-- 参考线：关键坐标（红色） -->
+    <!-- 垂直参考线 -->
+    <div class="rl v" style="left:4.141%"></div>
+    <div class="rl-label" style="left:4.141%;top:2px">4.141% 左边距</div>
+
+    <div class="rl v" style="left:3.932%"></div>
+
+    <div class="rl v" style="left:42.913%"></div>
+    <div class="rl-label" style="left:42.913%;top:14px">42.913% 装饰线右/Slide6图片左</div>
+
+    <div class="rl v" style="left:49.722%"></div>
+    <div class="rl-label" style="left:49.722%;top:26px">49.722% Slide0图片左</div>
+
+    <div class="rl v" style="left:41.717%"></div>
+    <div class="rl-label" style="left:41.717%;top:38px">41.717% Slide1图片左</div>
+
+    <!-- 水平参考线 -->
+    <div class="rl h" style="top:5.901%"></div>
+    <div class="rl-label" style="top:5.901%;left:2px">5.901% Logo顶</div>
+
+    <div class="rl h" style="top:31.948%"></div>
+    <div class="rl-label" style="top:31.948%;left:2px">31.948% 标签顶</div>
+
+    <div class="rl h" style="top:38.756%"></div>
+    <div class="rl-label" style="top:38.756%;left:2px">38.756% 主标题顶</div>
+
+    <div class="rl h" style="top:50.1%"></div>
+    <div class="rl-label" style="top:50.1%;left:2px">50.1% 装饰横线</div>
+
+    <div class="rl h" style="top:53.456%"></div>
+    <div class="rl-label" style="top:53.456%;left:2px">53.456% 副标题顶</div>
+
+    <div class="rl h" style="top:81.483%"></div>
+    <div class="rl-label" style="top:81.483%;left:2px">81.483% 部门/姓名</div>
+
+    <div class="rl h" style="top:93.381%"></div>
+    <div class="rl-label" style="top:93.381%;left:2px">93.381% 底部红条</div>
+  </div>
+
+  <!-- ===== 元素边框叠加层 ===== -->
+  <div id="bbox-overlay">
+    <!-- Logo -->
+    <div class="bb" style="left:4.563%;top:5.901%;width:5.392%;height:9.586%">
+      <span class="bb-lbl">Logo 51.76×51.76pt</span>
+    </div>
+    <!-- 标签 -->
+    <div class="bb" style="left:4.522%;top:31.948%;width:26.456%;height:5.04%">
+      <span class="bb-lbl">标签 24pt bold</span>
+    </div>
+    <!-- 主标题 -->
+    <div class="bb" style="left:4.141%;top:38.756%;width:44.087%;height:16.156%">
+      <span class="bb-lbl">主标题 72pt Arial Black #000</span>
+    </div>
+    <!-- 装饰横线 -->
+    <div class="bb" style="left:3.932%;top:50.1%;width:38.981%;height:4.541%;border-color:rgba(255,200,0,0.8)">
+      <span class="bb-lbl" style="color:#ffd700">装饰横线 374×25pt</span>
+    </div>
+    <!-- 副标题 -->
+    <div class="bb" style="left:4.141%;top:53.456%;width:30.503%;height:16.156%;border-color:rgba(255,189,14,0.8)">
+      <span class="bb-lbl" style="color:#FFBD0E">副标题 72pt Arial Black #FFBD0E</span>
+    </div>
+    <!-- 部门/姓名 -->
+    <div class="bb" style="left:4.628%;top:81.483%;width:23.44%;height:7.373%">
+      <span class="bb-lbl">部门/姓名 24pt bold</span>
+    </div>
+    <!-- 页码 -->
+    <div class="bb" style="left:88.784%;top:92.685%;width:11.216%;height:5.324%;border-color:rgba(150,150,255,0.6)">
+      <span class="bb-lbl" style="color:#aaf">页码</span>
+    </div>
+  </div>
+
+</div>
+
+<div style="margin-top:12px;font-size:11px;color:#555;text-align:center;line-height:1.8">
+  画布: 1280×720px (96dpi) &nbsp;|&nbsp; 1pt = 1.333px &nbsp;|&nbsp;
+  左边距: 4.141% = 39.76pt = 53px &nbsp;|&nbsp;
+  装饰线右端: 42.913% = 411.96pt &nbsp;|&nbsp;
+  底部红条: #DC0208 top=93.381%
+</div>
+
+<script>
+let currentSlide = 0;
+let gridOn = false;
+let bboxOn = false;
+
+function switchSlide(n) {
+  document.getElementById('s' + currentSlide).style.display = 'none';
+  document.getElementById('btn-s' + currentSlide).classList.remove('active');
+  currentSlide = n;
+  document.getElementById('s' + n).style.display = 'block';
+  document.getElementById('btn-s' + n).classList.add('active');
+}
+
+function toggleGrid() {
+  gridOn = !gridOn;
+  document.getElementById('grid-overlay').className = gridOn ? 'on' : '';
+  document.getElementById('btn-grid').className = gridOn ? 'toggle-on' : '';
+}
+
+function toggleBbox() {
+  bboxOn = !bboxOn;
+  document.getElementById('bbox-overlay').className = bboxOn ? 'on' : '';
+  document.getElementById('btn-bbox').className = bboxOn ? 'toggle-on' : '';
+}
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'g' || e.key === 'G') toggleGrid();
+  if (e.key === 'b' || e.key === 'B') toggleBbox();
+  if (e.key === '0') switchSlide(0);
+  if (e.key === '1') switchSlide(1);
+  if (e.key === '4') switchSlide(4);
+  if (e.key === '5') switchSlide(5);
+  if (e.key === '6') switchSlide(6);
+  if (e.key === '7') switchSlide(7);
+});
+
+// 初始化：隐藏所有变体
+['s1','s4','s5','s6','s7'].forEach(id => {
+  document.getElementById(id).style.display = 'none';
+});
+</script>
+</body>
+</html>

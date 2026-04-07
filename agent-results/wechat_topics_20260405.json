@@ -1,0 +1,32 @@
+{
+  "date": "20260405",
+  "generated_at": "2026-04-05T18:00:00+08:00",
+  "topics": [
+    {
+      "index": 1,
+      "title": "AI 正在消灭入门级岗位：产品经理该如何应对人才断层危机？",
+      "core_point": "AI 替代初级工作正在破坏企业人才培养梯队，产品团队需要重新设计成长路径和招聘策略。",
+      "source": "HBR · AI and the Entry-Level Job（2026-03）",
+      "type": "深度分析"
+    },
+    {
+      "index": 2,
+      "title": "Vibe Coding 时代，产品经理的门槛变了吗？",
+      "core_point": "以 Lovable 为代表的自然语言编程平台让非技术人员也能构建产品，PM 的核心竞争力正在从「懂技术」转向「懂需求+懂 AI 协作」。",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99%（2026-02）",
+      "type": "趋势洞察"
+    },
+    {
+      "index": 3,
+      "title": "数据变现的三个关键问题：产品经理如何把数据资产转化为商业价值？",
+      "core_point": "企业数据货币化需要回答「卖给谁、卖什么、怎么定价」三个核心问题，产品经理是连接数据与商业模式的关键角色。",
+      "source": "HBR · How to Monetize Your Data（2025-11）",
+      "type": "方法论"
+    }
+  ],
+  "sources_fetched": [
+    "https://hbr.org/topic/subject/ai-and-machine-learning",
+    "https://hbr.org/topic/subject/product-management"
+  ],
+  "note": "McKinsey/BCG/Gartner 主站今日访问受限（403/超时），改用 HBR 作为替代来源"
+}

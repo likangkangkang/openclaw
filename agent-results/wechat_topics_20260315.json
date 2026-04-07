@@ -1,0 +1,25 @@
+{
+  "date": "2026-03-15",
+  "topics": [
+    {
+      "title": "数据变现的三个关键问题：产品经理如何把数据资产转化为商业价值",
+      "core_idea": "企业积累了大量数据却不知道如何变现？HBR 最新研究提出三个核心问题框架，帮助产品团队系统性地评估数据变现策略，从内部效率提升到对外数据产品化，找到最适合自己的路径。",
+      "source": "Harvard Business Review · How to Monetize Your Data (2025/11)",
+      "type": "干货整理"
+    },
+    {
+      "title": "创新还是模仿？产品经理最难做的一道选择题",
+      "core_idea": "不是所有产品都需要从零创新——HBR 研究发现，在正确时机模仿正确的竞争对手，往往比盲目创新更有效、更赚钱。这篇文章帮你建立判断框架：什么时候该跟，什么时候该领。",
+      "source": "Harvard Business Review · When to Innovate and When to Imitate (2025/08)",
+      "type": "实战案例"
+    },
+    {
+      "title": "AI 时代的产品管理新范式：从需求文档到智能决策的工作流重构",
+      "core_idea": "Productboard 最新发布的 Spark 功能揭示了一个趋势：AI 正在重塑 PM 的核心工作流——从用户研究到 PRD 撰写，再到优先级决策，全链路都在被 AI 重新定义。产品经理该如何在这波浪潮中升级自己的工作方式？",
+      "source": "Productboard Blog · Spark Ignites: The Future of Product Management Is Here (2026)",
+      "type": "工具评测"
+    }
+  ],
+  "sources_fetched": ["HBR Product Management", "Productboard Blog", "McKinsey Digital (partial)"],
+  "generated_at": "2026-03-15T18:00:00+08:00"
+}

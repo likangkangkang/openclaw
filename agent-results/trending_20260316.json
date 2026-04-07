@@ -1,0 +1,147 @@
+{
+  "timestamp": "2026-03-16T08:25:00+08:00",
+  "trending_top10": [
+    {
+      "repo": "lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "language": "Zig",
+      "stars_total": 18517,
+      "stars_today": 1335
+    },
+    {
+      "repo": "volcengine/OpenViking",
+      "description": "OpenViking is an open-source context database designed specifically for AI Agents. OpenViking unifies the management of context (memory, resources, and skills) that Agents need through a file system paradigm, enabling hierarchical context delivery and self-evolving.",
+      "language": "Python",
+      "stars_total": 12334,
+      "stars_today": 1870
+    },
+    {
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano Claude Code–like agent, built from 0 to 1",
+      "language": "TypeScript",
+      "stars_total": 27858,
+      "stars_today": 872
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 85794,
+      "stars_today": 1867
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "description": "Fully automatic censorship removal for language models",
+      "language": "Python",
+      "stars_total": 14679,
+      "stars_today": 1062
+    },
+    {
+      "repo": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "language": "Python",
+      "stars_total": 27147,
+      "stars_today": 2782
+    },
+    {
+      "repo": "abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine - a client-side knowledge graph creator that runs entirely in your browser. Drop in a GitHub repo or ZIP file, and get an interactive knowledge graph with a built-in Graph RAG Agent.",
+      "language": "TypeScript",
+      "stars_total": 14256,
+      "stars_today": 451
+    },
+    {
+      "repo": "InsForge/InsForge",
+      "description": "Give agents everything they need to ship fullstack apps. The backend built for agentic development.",
+      "language": "TypeScript",
+      "stars_total": 4576,
+      "stars_today": 515
+    },
+    {
+      "repo": "voidzero-dev/vite-plus",
+      "description": "Vite+ is the unified toolchain and entry point for web development. It manages your runtime, package manager, and frontend toolchain in one place.",
+      "language": "Rust",
+      "stars_total": 1686,
+      "stars_today": 300
+    },
+    {
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "language": "TypeScript",
+      "stars_total": 1079,
+      "stars_today": 205
+    }
+  ],
+  "ai_related": [
+    {
+      "repo": "volcengine/OpenViking",
+      "description": "OpenViking is an open-source context database designed specifically for AI Agents. OpenViking unifies the management of context (memory, resources, and skills) that Agents need through a file system paradigm, enabling hierarchical context delivery and self-evolving.",
+      "language": "Python",
+      "stars_total": 12334,
+      "stars_today": 1870
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "description": "Fully automatic censorship removal for language models",
+      "language": "Python",
+      "stars_total": 14679,
+      "stars_today": 1062
+    },
+    {
+      "repo": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "language": "Python",
+      "stars_total": 27149,
+      "stars_today": 2782
+    },
+    {
+      "repo": "langflow-ai/openrag",
+      "description": "OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.",
+      "language": "Python",
+      "stars_total": 2953,
+      "stars_today": 367
+    },
+    {
+      "repo": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+      "language": "Python",
+      "stars_total": null,
+      "stars_today": null
+    },
+    {
+      "repo": "dimensionalOS/dimos",
+      "description": "Dimensional is the agentic operating system for physical space. Vibecode humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).",
+      "language": "Python",
+      "stars_total": 1219,
+      "stars_today": 323
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars_total": 4000,
+      "stars_today": 94
+    },
+    {
+      "repo": "FoundationAgents/MetaGPT",
+      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+      "language": "Python",
+      "stars_total": null,
+      "stars_today": null
+    },
+    {
+      "repo": "topoteretes/cognee",
+      "description": "Knowledge Engine for AI Agent Memory in 6 lines of code",
+      "language": "Python",
+      "stars_total": null,
+      "stars_today": null
+    },
+    {
+      "repo": "Blaizzy/mlx-audio",
+      "description": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
+      "language": "Python",
+      "stars_total": 6282,
+      "stars_today": 34
+    }
+  ]
+}

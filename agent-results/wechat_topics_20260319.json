@@ -1,0 +1,28 @@
+{
+  "date": "2026-03-19",
+  "generated_at": "2026-03-19T18:00:00+08:00",
+  "sources_fetched": ["HBR Product Management", "HBR Digital Transformation", "Productboard Blog", "Gartner Articles"],
+  "topics": [
+    {
+      "id": 1,
+      "title": "数据变现的三个关键问题：产品经理如何把数据资产转化为商业价值",
+      "core_insight": "哈佛商业评论最新研究指出，企业数据变现需要回答三个核心问题：数据的独特性、变现路径的选择、以及定价策略。产品经理在设计数据产品时，必须从战略层面而非技术层面思考这三个问题。",
+      "source": "Harvard Business Review · How to Monetize Your Data (Nov-Dec 2025)",
+      "type": "干货整理"
+    },
+    {
+      "id": 2,
+      "title": "创新还是模仿？产品经理最难做的决策背后的底层逻辑",
+      "core_insight": "HBR 研究发现，对于很多公司而言，在正确时机模仿正确的竞争对手，比盲目创新更有效、更赚钱。文章揭示了「跟随策略」的适用条件和执行要点，颠覆了「创新至上」的传统认知。",
+      "source": "Harvard Business Review · When to Innovate and When to Imitate (Aug 2025)",
+      "type": "实战案例"
+    },
+    {
+      "id": 3,
+      "title": "AI 时代的产品经理新工具：从用户洞察到 PRD，全流程智能化是什么体验",
+      "core_insight": "Productboard 发布 Spark 功能，将客户洞察与产品战略直接打通，让 PM 能在 AI 辅助下完成从研究到需求文档的全链路工作。这预示着 PM 的工作方式正在发生根本性变革。",
+      "source": "Productboard · Spark Ignites: The Future of Product Management Is Here (2026)",
+      "type": "工具评测"
+    }
+  ]
+}

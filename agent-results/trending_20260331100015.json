@@ -1,0 +1,109 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-31T02:00:15.353Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "10,004",
+      "stars_today": "4,232"
+    },
+    {
+      "rank": 2,
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "30,617",
+      "stars_today": "2,492"
+    },
+    {
+      "rank": 3,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "18,696",
+      "stars_today": "1,851"
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "practice made claude perfect",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "OpenBB-finance/OpenBB",
+      "description": "Financial data platform for analysts, quants and AI agents.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 9,
+      "repo": "apache/superset",
+      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "fastfetch-cli/fastfetch",
+      "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
+      "stars": "21,427",
+      "stars_today": "276"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "10,004",
+      "why": "今日新增 4,232 stars，Claude Code 相关教程爆火，涵盖从基础到高级 agent 的完整指南，对 AI coding 开发者极具参考价值"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "practice made claude perfect",
+      "stars": "N/A",
+      "why": "Claude Code 最佳实践合集，与 claude-howto 同日上榜，说明 Claude Code 工具链正在成为开发者关注热点"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "18,696",
+      "why": "今日新增 1,851 stars，NousResearch 出品的自适应 AI agent 框架，强调持续学习和成长能力，LLM agent 领域重要项目"
+    },
+    {
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "30,617",
+      "why": "微软开源前沿语音 AI，今日新增 2,492 stars，语音 AI + agent 结合的趋势代表，值得关注"
+    },
+    {
+      "repo": "OpenBB-finance/OpenBB",
+      "description": "Financial data platform for analysts, quants and AI agents.",
+      "stars": "N/A",
+      "why": "专为 AI agents 设计的金融数据平台，AI agent 在垂直领域（金融）落地的典型案例"
+    }
+  ],
+  "note": "GitHub search API (llm+agent) 因 rate limit 返回 429，AI news 数据来自 trending 页面中的 AI 相关项目筛选"
+}

@@ -1,0 +1,120 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-30T02:00:15Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "6,881",
+      "stars_today": "1,165"
+    },
+    {
+      "rank": 2,
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "27,439",
+      "stars_today": "1,056"
+    },
+    {
+      "rank": 3,
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "15,415",
+      "stars_today": "1,308"
+    },
+    {
+      "rank": 4,
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "stars": "42,754",
+      "stars_today": "919"
+    },
+    {
+      "rank": 5,
+      "repo": "twentyhq/twenty",
+      "description": "Building a modern alternative to Salesforce, powered by the community.",
+      "stars": "42,964",
+      "stars_today": "447"
+    },
+    {
+      "rank": 6,
+      "repo": "thedotmack/claude-mem",
+      "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+      "stars": "42,628",
+      "stars_today": "373"
+    },
+    {
+      "rank": 7,
+      "repo": "moeru-ai/airi",
+      "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
+      "stars": "36,370",
+      "stars_today": "224"
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 9,
+      "repo": "OpenBB-finance/OpenBB",
+      "description": "Financial data platform for analysts, quants and AI agents.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "6,881",
+      "why": "今日新增1165 stars，Claude Code 实战指南，覆盖从基础到高级 agent 的完整路径，对 AI coding 开发者极具参考价值"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI, and injects relevant context back into future sessions.",
+      "stars": "42,628",
+      "why": "Claude agent 记忆持久化插件，解决 AI coding session 上下文丢失问题，与 KK 系统的 memory 机制高度相关"
+    },
+    {
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "stars": "42,754",
+      "why": "从零构建 Claude Code 类 agent harness，今日新增919 stars，展示 AI coding agent 底层实现原理"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "Multi-Agents LLM Financial Trading Framework",
+      "stars": "44,000",
+      "why": "多 Agent LLM 金融交易框架，6小时前更新，展示 LLM agent 在垂直领域的落地应用"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "104,000",
+      "why": "覆盖 OpenAI、Anthropic、Gemini 的 LLM + RAG + Agent 应用合集，昨日更新，是了解 AI agent 生态的重要资源"
+    },
+    {
+      "repo": "datawhalechina/hello-agents",
+      "description": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": "31,900",
+      "why": "中文 AI agent 教程，昨日更新，系统讲解智能体原理与实践，适合中文开发者学习"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "15,415",
+      "why": "今日 trending 第一（1308 stars），多源信息研究 agent skill，与 KK 系统的 last30days 技能直接相关"
+    }
+  ]
+}

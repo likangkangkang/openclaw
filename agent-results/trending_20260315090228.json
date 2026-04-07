@@ -1,0 +1,114 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-15T01:02:28Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "openclaw/openclaw",
+      "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞",
+      "stars": "313023",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 2,
+      "repo": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "stars": "194135",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 3,
+      "repo": "microsoft/vscode",
+      "description": "Visual Studio Code",
+      "stars": "182644",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 4,
+      "repo": "anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "stars": "122201",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "stars": "116247",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "iptv-org/iptv",
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "stars": "112885",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+      "stars": "105854",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "stars": "102776",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 9,
+      "repo": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "stars": "97926",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "neovim/neovim",
+      "description": "Vim-fork focused on extensibility and usability",
+      "stars": "97179",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "description": "FULL system prompts for Augment Code, Claude Code, Cursor, Devin AI, Kiro, Manus, Windsurf and many more AI tools",
+      "stars": "131006",
+      "why": "爆火项目，泄露了几乎所有主流 AI coding 工具的系统提示词，对理解 AI agent 设计有极高参考价值"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "stars": "97733",
+      "why": "Google 官方开源的终端 AI agent，对标 Claude Code/OpenCode，值得关注其功能演进"
+    },
+    {
+      "repo": "affaan-m/everything-claude-code",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": "75921",
+      "why": "专注 Claude Code 性能优化的技能系统，涵盖 memory、security 等核心能力，与 KK 系统高度相关"
+    },
+    {
+      "repo": "superset-sh/superset",
+      "description": "IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine",
+      "stars": "6994",
+      "why": "AI Agent 时代的 IDE，支持并行运行多个 Claude Code/Codex 实例，多 agent 编排方向"
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "description": "An open-source SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skills and subagents, it handles different levels of tasks.",
+      "stars": "30561",
+      "why": "字节跳动开源的 SuperAgent 框架，支持 sandbox、memory、subagents，架构与 KK 多 agent 系统类似，值得参考"
+    },
+    {
+      "repo": "karpathy/autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "stars": "34160",
+      "why": "Karpathy 新项目，AI agent 自动化科研，单 GPU 自动训练，代表 AI agent 在科研领域的前沿探索"
+    }
+  ]
+}

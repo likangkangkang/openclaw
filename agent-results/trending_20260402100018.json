@@ -1,0 +1,88 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-04-02T02:00:18.146Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 2,
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "34,490",
+      "stars_today": "1,685"
+    },
+    {
+      "rank": 3,
+      "repo": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 4,
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "15,695",
+      "stars_today": "3,301"
+    },
+    {
+      "rank": 5,
+      "repo": "axios/axios",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "stars": "N/A",
+      "why": "Anthropic 官方 Claude Code 工具，AI coding agent 领域标杆，今日 trending 第一，代表 AI 编程助手的最新方向"
+    },
+    {
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "34,490",
+      "why": "微软开源前沿语音 AI，今日新增 1685 stars，语音 AI agent 方向的重要项目"
+    },
+    {
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "15,695",
+      "why": "Claude Code 实战指南，今日新增 3301 stars（今日最高），说明 Claude agent 开发者社区极度活跃"
+    },
+    {
+      "repo": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "stars": "N/A",
+      "why": "OpenAI 官方轻量级 coding agent，与 Claude Code 直接竞争，terminal-based AI coding 赛道重要玩家"
+    },
+    {
+      "repo": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": "N/A",
+      "why": "Google Research 时序基础模型，LLM 技术向垂直领域（时序预测）延伸的代表性项目"
+    }
+  ],
+  "notes": "GitHub search API 触发了 429 限流，ai_news 数据主要来自 trending 页面中的 AI 相关项目。trending 页面部分项目 stars 数据未完整返回。"
+}

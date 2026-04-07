@@ -1,0 +1,24 @@
+{
+  "date": "2026-03-16",
+  "sources": ["HBR - AI and Machine Learning", "HBR - Product Management", "Productboard Blog"],
+  "topics": [
+    {
+      "title": "AI 正在消灭初级岗位？IBM 人才战略给产品经理的启示",
+      "core_insight": "IBM 首席人力资源官揭示：AI 时代企业正在重新定义「入门级」工作的价值，产品团队的人才培养策略需要彻底重构。",
+      "source": "HBR · AI and the Entry-Level Job（2026-03-13）",
+      "type": "干货整理"
+    },
+    {
+      "title": "用 AI 用到「脑子烧了」？新研究揭示 PM 的 AI 使用误区",
+      "core_insight": "BCG × HBR 最新研究发现：某些 AI 使用模式正在加剧认知疲劳，而另一些模式反而能降低倦怠——关键在于「如何用」而非「用多少」。",
+      "source": "HBR · When Using AI Leads to Brain Fry（2026-03-05）",
+      "type": "实战案例"
+    },
+    {
+      "title": "一个人的 AI 公司：Vibe Coding 平台如何重新定义产品开发边界",
+      "core_insight": "一位独立开发者用 AI 独自搭建了一个 vibe coding 平台并快速获得用户——这个案例正在挑战「产品团队规模决定产品质量」的传统认知。",
+      "source": "HBR · Base44: A One-Person AI Company Picks a Path（2026-01-21）",
+      "type": "实战案例"
+    }
+  ]
+}

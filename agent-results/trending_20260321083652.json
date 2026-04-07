@@ -1,0 +1,61 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-21T00:36:52Z",
+  "note": "GitHub Trending page was inaccessible (bot protection), trending list sourced from GitHub API top starred repos updated today. AI news sourced from GitHub API search.",
+  "trending": [
+    {"rank": 1, "repo": "codecrafters-io/build-your-own-x", "description": "Master programming by recreating your favorite technologies from scratch.", "stars": "481763", "stars_today": "N/A"},
+    {"rank": 2, "repo": "sindresorhus/awesome", "description": "Awesome lists about all kinds of interesting topics", "stars": "447345", "stars_today": "N/A"},
+    {"rank": 3, "repo": "freeCodeCamp/freeCodeCamp", "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.", "stars": "438576", "stars_today": "N/A"},
+    {"rank": 4, "repo": "public-apis/public-apis", "description": "A collective list of free APIs", "stars": "412725", "stars_today": "N/A"},
+    {"rank": 5, "repo": "EbookFoundation/free-programming-books", "description": "Freely available programming books", "stars": "384307", "stars_today": "N/A"},
+    {"rank": 6, "repo": "kamranahmedse/developer-roadmap", "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.", "stars": "310000+", "stars_today": "N/A"},
+    {"rank": 7, "repo": "langflow-ai/langflow", "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.", "stars": "145959", "stars_today": "N/A"},
+    {"rank": 8, "repo": "langgenius/dify", "description": "Production-ready platform for agentic workflow development.", "stars": "133742", "stars_today": "N/A"},
+    {"rank": 9, "repo": "langchain-ai/langchain", "description": "The agent engineering platform", "stars": "130385", "stars_today": "N/A"},
+    {"rank": 10, "repo": "x1xhlol/system-prompts-and-models-of-ai-tools", "description": "FULL system prompts for Augment Code, Claude Code, Cursor, Devin AI, Kiro, and more AI coding tools.", "stars": "132409", "stars_today": "N/A"}
+  ],
+  "ai_news": [
+    {
+      "repo": "langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "stars": "145959",
+      "why": "AI agent 构建平台，支持可视化工作流，近期活跃度极高，是 LLM agent 领域的热门工具"
+    },
+    {
+      "repo": "langgenius/dify",
+      "description": "Production-ready platform for agentic workflow development.",
+      "stars": "133742",
+      "why": "生产级 AI agent 工作流平台，支持 RAG、多模型，近期持续更新，是企业级 AI 应用的主流选择"
+    },
+    {
+      "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "description": "FULL system prompts for Claude Code, Cursor, Devin AI, Kiro, and other AI coding tools.",
+      "stars": "132409",
+      "why": "收录了 Claude Code、Cursor、Kiro 等主流 AI coding 工具的完整 system prompt，对理解 AI coding agent 设计有极高参考价值，近期爆火"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "stars": "98510",
+      "why": "Google 官方出品的终端 AI agent，基于 Gemini，与 Claude Code 直接竞争，近期更新活跃"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "description": "Make websites accessible for AI agents. Automate tasks online with ease.",
+      "stars": "81435",
+      "why": "让 AI agent 能够操控浏览器完成网页任务，是 AI agent 自动化领域的重要基础设施，近期持续活跃"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "102964",
+      "why": "汇集了使用 OpenAI、Anthropic、Gemini 构建的优秀 LLM 应用案例，是学习 AI agent 开发的优质资源库"
+    },
+    {
+      "repo": "nextlevelbuilder/goclaw",
+      "description": "Multi-agent AI gateway with teams, delegation and orchestration. Single Go binary, 11+ LLM providers.",
+      "stars": "958",
+      "why": "多 agent 编排网关，支持 11+ LLM 提供商，近期刚更新，是轻量级 multi-agent 系统的新兴方案"
+    }
+  ]
+}

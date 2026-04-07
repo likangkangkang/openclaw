@@ -1,0 +1,126 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-19T02:00:16Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "7,148",
+      "stars_today": "1,038"
+    },
+    {
+      "rank": 2,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "96,367",
+      "stars_today": "4,089"
+    },
+    {
+      "rank": 3,
+      "repo": "unslothai/unsloth",
+      "description": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+      "stars": "55,882",
+      "stars_today": "1,005"
+    },
+    {
+      "rank": 4,
+      "repo": "newton-physics/newton",
+      "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+      "stars": "2,930",
+      "stars_today": "26"
+    },
+    {
+      "rank": 5,
+      "repo": "shadps4-emu/shadPS4",
+      "description": "PlayStation 4 emulator for Windows, Linux and macOS written in C++",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "6,394",
+      "stars_today": "481"
+    },
+    {
+      "rank": 7,
+      "repo": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "roboflow/trackers",
+      "description": "Trackers gives you clean, modular re-implementations of leading multi-object tracking algorithms released under the permissive Apache 2.0 license.",
+      "stars": "3,077",
+      "stars_today": "28"
+    },
+    {
+      "rank": 9,
+      "repo": "coleam00/context-engineering-intro",
+      "description": "Context engineering is the new vibe coding - it's the way to actually make AIsistants work. Claude Code is the best for this.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents.",
+      "stars": "15,146",
+      "stars_today": "1,206"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+      "stars": "15,146",
+      "why": "今日新增1206 stars，LangChain官方出品的深度Agent框架，支持子Agent派发和文件系统后端，与当前多Agent系统架构高度相关"
+    },
+    {
+      "repo": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "6,394",
+      "why": "今日新增481 stars，开源异步编程Agent，LangChain出品，AI coding agent领域重要项目"
+    },
+    {
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "7,148",
+      "why": "今日新增1038 stars，Claude Code生态插件，可视化展示context使用、工具调用和Agent进度，对Claude用户极具实用价值"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "96,367",
+      "why": "今日新增4089 stars（今日最高），Agentic技能框架，与OpenClaw的skills体系理念相似，值得深入研究"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "103,000",
+      "why": "10万+ stars的LLM应用合集，涵盖OpenAI/Anthropic/Gemini的AI Agent和RAG应用，是了解LLM生态的重要资源"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "32,900",
+      "why": "多Agent LLM金融交易框架，展示了多Agent协作在垂直领域的实际应用，架构设计值得参考"
+    },
+    {
+      "repo": "Fosowl/agenticSeek",
+      "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code.",
+      "stars": "25,500",
+      "why": "完全本地化的自主Agent，可浏览网页和编写代码，无需API费用，是Manus AI的开源替代方案"
+    },
+    {
+      "repo": "plastic-labs/honcho",
+      "description": "Memory library for building stateful agents",
+      "stars": "641",
+      "why": "专为有状态Agent构建的记忆库，今日新增28 stars，与KK多Agent系统的记忆管理需求直接相关"
+    }
+  ]
+}

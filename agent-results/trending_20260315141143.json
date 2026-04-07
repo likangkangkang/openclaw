@@ -1,0 +1,101 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-15T06:11:59Z",
+  "note": "GitHub Trending page blocked direct scraping; data sourced via GitHub Search API (sorted by stars, created/pushed recently)",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager and QA Engineer",
+      "stars": "11322",
+      "stars_today": "N/A",
+      "language": "TypeScript",
+      "created_at": "2026-03-11"
+    },
+    {
+      "rank": 2,
+      "repo": "davebcn87/pi-autoresearch",
+      "description": "Autonomous experiment loop extension for pi",
+      "stars": "1662",
+      "stars_today": "N/A",
+      "language": "TypeScript",
+      "created_at": "2026-03-11"
+    },
+    {
+      "rank": 3,
+      "repo": "TianyiDataScience/openclaw-control-center",
+      "description": "Turn OpenClaw from a black box into a local control center you can see, trust, and control.",
+      "stars": "1507",
+      "stars_today": "N/A",
+      "language": "TypeScript",
+      "created_at": "2026-03-11"
+    },
+    {
+      "rank": 4,
+      "repo": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source.",
+      "stars": "152494",
+      "stars_today": "N/A",
+      "language": "HTML",
+      "created_at": "2022-12-05",
+      "note": "Active push on 2026-03-15"
+    },
+    {
+      "rank": 5,
+      "repo": "langgenius/dify",
+      "description": "Production-ready platform for agentic workflow development.",
+      "stars": "132833",
+      "stars_today": "N/A",
+      "language": "TypeScript",
+      "created_at": "2023-04-12",
+      "note": "Active push on 2026-03-15"
+    },
+    {
+      "rank": 6,
+      "repo": "affaan-m/everything-claude-code",
+      "description": "The agent hub for Claude Code — curated resources, prompts, and workflows",
+      "stars": "N/A",
+      "stars_today": "N/A",
+      "language": "Unknown",
+      "created_at": "2025"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager and QA Engineer",
+      "stars": "11322",
+      "why": "YC创始人 Garry Tan 的 Claude Code 多 agent 配置，创建仅4天就获得1万+星，展示了 AI coding agent 的实际生产用法，极具参考价值"
+    },
+    {
+      "repo": "langgenius/dify",
+      "description": "Production-ready platform fontic workflow development.",
+      "stars": "132833",
+      "why": "最活跃的 agentic workflow 平台之一，支持 GPT/Claude/Gemini，持续高频更新，是 LLM 应用开发的主流选择"
+    },
+    {
+      "repo": "davebcn87/pi-autoresearch",
+      "description": "Autonomous experiment loop extension for pi",
+      "stars": "1662",
+      "why": "自主实验循环 agent，结合 Pi AI 的自动研究工具，代表 AI agent 自主执行科研任务的新方向"
+    },
+    {
+      "repo": "TianyiDataScience/openclaw-control-center",
+      "description": "Turn OpenClaw from a black box into a local control center you can see, trust, and control.",
+      "stars": "1507",
+      "why": "OpenClaw 可视化控制中心，让 AI agent 系统更透明可控，与当前使用的 OpenClaw 生态直接相关"
+    },
+    {
+      "repo": "affaan-m/everything-claude-code",
+      "description": "Curated hub for Claude Code agent resources, prompts, and workflows",
+      "stars": "N/A",
+      "why": "Claude Code 相关资源聚合，近期活跃更新，反映 Anthropic Claude Code 生态快速成长"
+    },
+    {
+      "repo": "f/prompts.chat",
+      "description": "Community prompt sharing platform supporting Claude, GPT, Gemini",
+      "stars": "152494",
+      "why": "覆盖 Claude/GPT/Gemini 的 prompt 社区，持续活跃，是 AI prompt engineering 的重要资源库"
+    }
+  ]
+}

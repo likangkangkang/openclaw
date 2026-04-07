@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenClaw 使用分享 — 多 Agent 架构实践</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== VIEWPORT BASE ===== */
+html, body {
+    height: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+.slide {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+:root {
+    --title-size: clamp(1.5rem, 5vw, 4rem);
+    --h2-size: clamp(1.25rem, 3.5vw, 2.5rem);
+    --h3-size: clamp(1rem, 2.5vw, 1.75rem);
+    --body-size: clamp(0.75rem, 1.5vw, 1.125rem);
+    --small-size: clamp(0.65rem, 1vw, 0.875rem);
+    --slide-padding: clamp(1rem, 4vw, 4rem);
+    --content-gap: clamp(0.5rem, 2vw, 2rem);
+    --element-gap: clamp(0.25rem, 1vw, 1rem);
+
+    /* Bold Signal palette */
+    --bg-primary: #1a1a1a;
+    --card-bg: #FF5722;
+    --text-primary: #ffffff;
+    --text-on-card: #1a1a1a;
+    --text-muted: rgba(255,255,255,0.55);
+    --accent: #FF5722;
+}
+
+* { box-sizing: border-box; }
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* ===== NAV DOTS ===== */
+.nav-dots {
+    position: fixed;
+    right: clamp(12px, 2vw, 24px);
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 100;
+}
+.nav-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+.nav-dot.active { background: var(--accent); transform: scale(1.4); }
+
+/* ===== SLIDE NUMBER ===== */
+.slide-num {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(3rem, 8vw, 7rem);
+    color: rgba(255,255,255,0.06);
+    position: absolute;
+    top: clamp(1rem, 3vh, 2.5rem);
+    left: var(--slide-padding);
+    line-height: 1;
+    user-select: none;
+}
+
+/* ===== SLIDE 1 — COVER ===== */
+#s1 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    justify-content: center;
+    padding: var(--slide-padding);
+}
+.cover-tag {
+    display: inline-block;
+    background: var(--card-bg);
+    color: var(--text-on-card);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: var(--small-size);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4em 1em;
+    border-radius: 2px;
+    margin-bottom: clamp(1rem, 3vh, 2rem);
+}
+.cover-title {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(2rem, 7vw, 5.5rem);
+    line-height: 1.05;
+    margin: 0 0 clamp(0.5rem, 2vh, 1.5rem);
+    max-width: 14ch;
+}
+.cover-title span { color: var(--accent); }
+.cover-sub {
+    font-size: var(--h3-size);
+    color: var(--text-muted);
+    font-weight: 400;
+    margin: 0 0 clamp(1.5rem, 4vh, 3rem);
+}
+.cover-meta {
+    display: flex;
+    gap: clamp(1rem, 3vw, 2.5rem);
+    align-items: center;
+}
+.cover-meta-item {
+    font-size: var(--small-size);
+    color: var(--text-muted  display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+.cover-meta-item::before {
+    content: '';
+    display: inline-block;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+.cover-deco {
+    position: absolute;
+    right: 0; top: 0;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 40%, rgba(255,87,34,0.08) 100%);
+    pointer-events: none;
+}
+.cover-deco-ring {
+    position: absolute;
+    right: clamp(-60px, -5vw, -30px);
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(200px, 30vw, 400px);
+    height: clamp(200px, 30vw, 400px);
+    border-radius: 50%;
+    border: 1px solid rgba(255,87,34,0.15);
+}
+.cover-deco-ring2 {
+    position: absolute;
+    right: clamp(-100px, -10vw, -60px);
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(300px, 45vw, 600px);
+    height: clamp(300px, 45vw, 600px);
+    border-radius: 50%;
+    border: 1px solid rgba(255,87,34,0.07);
+}
+
+/* ===== SLIDE 2 — WHAT IS OPENCLAW ===== */
+#s2 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    padding: var(--slide-padding);
+    justify-content: center;
+}
+.section-label {
+    font-size: var(--small-size);
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: clamp(0.5rem, 1.5vh, 1rem);
+}
+.section-title {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: var(--title-size);
+    line-height: 1.1;
+    margin: 0 0 clamp(1rem, 3vh, 2.5rem);
+}
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(0.75rem, 1.5vw, 1.25rem);
+    max-width: 900px;
+}
+.info-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    padding: clamp(1rem, 2vw, 1.75rem);
+}
+.info-card-icon {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    margin-bottom: 0.6em;
+}
+.info-card-title {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: var(--h3-size);
+    margin: 0 0 0.4em;
+}
+.info-card-desc {
+    font-size: var(--small-size);
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin: 0;
+}
+.highlight-bar {
+    margin-top: clamp(1rem, 3vh, 2rem);
+    padding: clamp(0.75rem, 1.5vw, 1.25rem) clamp(1rem, 2vw, 1.75rem);
+    background: var(--card-bg);
+    border-radius: 6px;
+    color: var(--text-on-card);
+    font-weight: 700;
+    font-size: var(--body-size);
+    max-width: 900px;
+}
+
+/* ===== SLULTI-AGENT ARCH ===== */
+#s3 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    padding: var(--slide-padding);
+    justify-content: center;
+}
+.arch-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    align-items: start;
+    max-width: 1000px;
+}
+.arch-left {}
+.arch-desc {
+    font-size: var(--body-size);
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0 0 clamp(1rem, 2vh, 1.5rem);
+}
+.arch-right {}
+.manager-box {
+    background: var(--card-bg);
+    color: var(--text-on-card);
+    border-radius: 8px;
+    padding: clamp(0.75rem, 1.5vw, 1.25rem) clamp(1rem, 2vw, 1.5rem);
+    text-align: center;
+    margin-bottom: clamp(0.5rem, 1.5vh, 1rem);
+}
+.manager-box-title {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: var(--h3-size);
+    margin: 0 0 0.2em;
+}
+.manager-box-sub {
+    font-size: var(--small-size);
+    opacity: 0.7;
+    margin: 0;
+}
+.arrow-down {
+    text-align: center;
+    color: var(--accent);
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    margin: 0.2em 0;
+}
+.workers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(0.4rem, 0.8vw, 0.75rem);
+}
+.worker-   background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 6px;
+    padding: clamp(0.5rem, 1vw, 0.875rem);
+    text-align: center;
+}
+.worker-icon { font-size: clamp(1rem, 2vw, 1.5rem); }
+.worker-name {
+    font-size: var(--small-size);
+    font-weight: 700;
+    margin: 0.3em 0 0.1em;
+}
+.worker-role {
+    font-size: clamp(0.55rem, 0.9vw, 0.75rem);
+    color: var(--text-muted);
+}
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.5rem, 1vh, 0.875rem);
+}
+.feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75em;
+    font-size: var(--body-size);
+    line-height: 1.4;
+}
+.feature-list li::before {
+    content: '→';
+    color: var(--accent);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 0.05em;
+}
+
+/* ===== SLIDE 4 — REAL WORLD ===== */
+#s4 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    padding: var(--slide-padding);
+    justify-content: center;
+}
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.75rem, 1.5vh, 1.25rem);
+    max-width: 700px;
+    margin-bottom: clamp(1rem, 2.5vh, 2rem);
+}
+.timeline-item {
+    display: grid;
+    grid-template-columns: clamp(60px, 8vw, 90px) 1fr;
+    gap: clamp(0.75rem, 1.5vw, 1.5rem);
+    align-items: start;
+}
+.timeline-time {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: var(--small-size);
+    color: var(--accent);
+    padding-top: 0.2em;
+    text-align: right;
+}
+.timeline-content {
+    border-left: 2px solid rgba(255,87,34,0.3);
+    padding-left: clamp(0.75rem, 1.5vw, 1.25rem);
+}
+.timeline-title {
+    font-weight: 700;
+    font-siz(--body-size);
+    margin: 0 0 0.2em;
+}
+.timeline-desc {
+    font-size: var(--small-size);
+    color: var(--text-muted);
+ margin: 0;
+    line-height: 1.4;
+}
+.result-box {
+    background: rgba(255,87,34,0.12);
+    border: 1px solid rgba(255,87,34,0.3);
+    border-radius: 8px;
+    padding: clamp(0.75rem, 1.5vw, 1.25rem) clamp(1rem, 2vw, 1.75rem);
+    max-width: 700px;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+.result-emoji { font-size: clamp(1.25rem, 2.5vw, 2rem); }
+.result-text { font-size: var(--body-size); line-height: 1.5; }
+.result-text strong { color: var(--accent); }
+
+@media (max-width: 600px) {
+    .cards-grid { grid-template-columns: 1fr; }
+    .arch-layout { grid-template-columns: 1fr; }
+    .workers-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-height: 700px) {
+    :root {
+        --slide-padding: clamp(0.75rem, 3vw, 2rem);
+        --content-gap: clamp(0.4rem, 1.5vw, 1rem);
+        --title-size: clamp(1.25rem, 4.5vw, 2.5rem);
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV DOTS -->
+<nav class="nav-dots" id="navDots">
+  <div class="nav-dot active" onclick="goTo(0)"></div>
+  <div class="nav-dot" onclick="goTo(1)"></div>
+  <div class="nav-dot" onclick="goTo(2)"></div>
+  <div class="nav-dot" onclick="goTo(3)"></div>
+</nav>
+
+<!-- SLIDE 1: COVER -->
+<section class="slide" id="s1">
+  <div class="cover-deco">
+    <div class="cover-deco-ring"></div>
+    <div class="cover-deco-ring2"></div>
+  </div>
+  <div class="slide-num">01</div>
+  <div class="cover-tag">OpenClaw 使用分享</div>
+  <h1 class="cover-title">让 AI 真正<span>为你工作</span></h1>
+  <p class="cover-sub">多 Agent 架构实践</p>
+  <div class="cover-meta">
+    <span class="cover-meta-item">李康康</span>
+    <span class="cover-meta-item">2026.03</span>
+    <span class="cover-meta-item">内部分享</span>
+  </div>
+</section>
+
+<!-- SLIDE 2: WHAT IS OPE -->
+<section class="slide" id="s2">
+  <div class="slide-num">02</div>
+  <p class="section-label">OpenClaw 是什么</p>
+  <h2 class="section-title">你的个人 AI 助手<br>运行在本地</h2>
+  <div class="cards-grid">
+    <div class="info-card">
+      <div class="info-card-icon">🔌</div>
+      <h3 class="info-card-title">全平台接入</h3>
+      <p class="info-card-desc">飞书、微信、Discord、Telegram——一个 AI，所有渠道统一响应</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">🧠</div>
+      <h3 class="info-card-title">持久记忆</h3>
+      <p class="info-card-desc">跨 sessio策和上下文，不再重复解释</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">⚙️</div>
+      <h3 class="info-card-title">可编程技能</h3>
+      <p class="info-card-desc">通过 SKILL.md 扩展能力，天气、PPT、飞书文档……按需安装</p>
+    </div>
+  </div>
+  <div class="highlight-bar">
+    💡 核心理念：AI 不只是聊天工具，而是真正能执行任务的数字员工
+  </div>
+</section>
+
+<!-- SLIDE 3: MULTI-AGENT ARCH -->
+<section class="slide" id="s3">
+  <div class="slide-num">03</div>
+  <p class="section-label">多 Agent 架构</p>
+  <h2 class="section-title">Manager + Worker<br>分工协作</h2>
+  <div class="arch-layout">
+    <div class="arch-left">
+      <p class="arch-desc">KK 作nager，负责理解需求、拆解任务、派发给专职 Worker，最后汇总结果——就像一个真实的项目团队。</p>
+      <ul class="feature-list">
+        <li>并行 spawn 多个 Worker，不串行等待</li>
+        <li>任务完成后自动触发下游流水线</li>
+        <li>汇总员整合多源结果，统一输出</li>
+        <li>代码提交前自动触发审查员</li>
+      </ul>
+    </div>
+    <div class="arch-right">
+      <div class="manager-box">
+        <p class="manager-box-title">🧠 KK（Manager）</p>
+        <p class="manager-box-sub">理解需求 · 拆解任务 · 汇报结果</p>
+      </div>
+      <div class="arrow-down">↓ 并行派发</div>
+      <div class="workers-grid">
+        <div class="worker-box">
+       <div class="worker-icon">💻</div>
+          <div class="worker-name">小运</div>
+          <div class="worker-role">开发工程师</div>
+        </div>
+        <div class="worker-box">
+          <div class="worker-icon">🧪</div>
+          <div class="worker-name">小测</div>
+          <div class="worker-role">测试工程师</div>
+        </div>
+        <div class="worker-box">
+          <div class="worker-icon">🚀</div>
+          <div class="worker-name">运维</div>
+          <div class="worker-role">交付运维</div>
+        </div>
+        <div class="worker-box">
+          <div class="worker-icon">🎨<>
+          <div class="worker-name">设计师</div>
+          <div class="worker-role">UI 设计</div>
+        </div>
+        <div class="worker-box">
+          <div class="worker-icon">📋</div>
+          <div class="worker-name">秘书</div>
+          <div class="worker-role">信息收集</div>
+        </div>
+        <div class="worker-box">
+          <div class="worker-icon">🔍</div>
+          <div class="worker-name">审查员</div>
+          <div class="worker-role">代码审查</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 4: REAL WORLD CASE -->
+<section class="slide" id="s4">
+  <div class="slide-num">04</div>
+  <p class="section-label">真实案例</p>
+  <h2 class="section-title">每天 10:00<br>自动发送 GitHub 日报</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-time">10:00</span>
+      <div class="timeline-content">
+        <p class="timeline-title">Cron 触发</p>
+        <p class="timeline-desc">定时任务自动唤醒，无需人工干预</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">+10s</span>
+      <div class="timeline-content">
+        <p class="timeline-title">并行抓取数据</p>
+        <p class="timeline-desc">秘书 Worker 同时抓取 GitHub Trending + AI 动态，写入 agent-results/</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">+30s</span>
+      <div class="timeline-content">
+        <p class="timeline-title">汇总员整合</p>
+        <p class="timeline-desc">读取所有结果，生成结构化早报，控制在 2000 字以内</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-time">+35s</span>
+      <div class="timeline-content">
+        <p class="timeline-title">飞书推送</p>
+        <p class="timeline-desc">通过 bot2 账号发送到个人飞书，包含 Trending、AI 动态、升级建议</p>
+      </div>
+    </div>
+  </div>
+  <div class="result-box">
+    <span class="result-emoji">✅</span>
+    <p class="result-text">全程 <strong>零人工干预</strong>，每天准时收到 AI 行业动态——这就是多 Agent 协作的价值</p>
+  </div>
+</section>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.nav-dot');
+let current = 0;
+
+function goTo(idx) {
+  slides[idx].scrollIntoView({ behavior: 'smooth' });
+}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = Array.from(slides).indexOf(e.target);
+      dots.forEach(d => d.classList.remove('active'));
+      dots[idx].classList.add('active');
+      current = idx;
+    }
+  });
+}, { threshold: 0.6 });
+
+slides.forEach(s => observer.observe(s));
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' || e.key === 'PageDown') goTo(Math.min(current + 1, slides.length - 1));
+  if (e.key === 'ArrowUp' || e.key === 'PageUp') goTo(Math.max(current - 1, 0));
+});
+</script>
+</body>
+</html>

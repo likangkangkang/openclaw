@@ -1,0 +1,196 @@
+{
+  "timestamp": 1774484372,
+  "date": "2026-03-26",
+  "trending_top10": [
+    {
+      "name": "openclaw/openclaw",
+      "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞",
+      "language": "TypeScript",
+      "stars": 335930,
+      "stars_today": "N/A",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "stars": 194342,
+      "stars_today": "N/A",
+      "url": "https://github.com/tensorflow/tensorflow"
+    },
+    {
+      "name": "microsoft/vscode",
+      "description": "Visual Studio Code",
+      "language": "TypeScript",
+      "stars": 183063,
+      "stars_today": "N/A",
+      "url": "https://github.com/microsoft/vscode"
+    },
+    {
+      "name": "ollama/ollama",
+      "description": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 166156,
+      "stars_today": "N/A",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "name": "huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "language": "Python",
+      "stars": 158406,
+      "stars_today": "N/A",
+      "url": "https://github.com/huggingface/transformers"
+    },
+    {
+      "name": "langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "language": "Python",
+      "stars": 146231,
+      "stars_today": "N/A",
+      "url": "https://github.com/langflow-ai/langflow"
+    },
+    {
+      "name": "langgenius/dify",
+      "description": "Production-ready platform for agentic workflow development.",
+      "language": "TypeScript",
+      "stars": 134441,
+      "stars_today": "N/A",
+      "url": "https://github.com/langgenius/dify"
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "description": "The agent engineering platform",
+      "language": "Python",
+      "stars": 131088,
+      "stars_today": "N/A",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "language": "TypeScript",
+      "stars": 130335,
+      "stars_today": "N/A",
+      "url": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "name": "open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Python",
+      "stars": 128695,
+      "stars_today": "N/A",
+      "url": "https://github.com/open-webui/open-webui"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "language": "Python",
+      "stars": 146231,
+      "stars_today": "N/A",
+      "url": "https://github.com/langflow-ai/langflow",
+      "why_notable": "Leading visual AI agent builder with 146k+ stars; active development with recent pushes. Enables no-code/low-code agent workflow construction."
+    },
+    {
+      "name": "langgenius/dify",
+      "description": "Production-ready platform for agentic workflow development.",
+      "language": "TypeScript",
+      "stars": 134441,
+      "stars_today": "N/A",
+      "url": "https://github.com/langgenius/dify",
+      "why_notable": "Production-grade agentic workflow platform; one of the most starred AI agent projects with strong enterprise adoption."
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "description": "The agent engineering platform",
+      "language": "Python",
+      "stars": 131088,
+      "stars_today": "N/A",
+      "url": "https://github.com/langchain-ai/langchain",
+      "why_notable": "The de-facto standard agent engineering platform; rebranded focus on agents signals the industry shift toward agentic AI."
+    },
+    {
+      "name": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "language": "TypeScript",
+      "stars": 99086,
+      "stars_today": "N/A",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "why_notable": "Google's open-source terminal AI agent — direct competitor to Claude Code and Cursor in the CLI agent space."
+    },
+    {
+      "name": "browser-use/browser-use",
+      "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+      "language": "Python",
+      "stars": 84430,
+      "stars_today": "N/A",
+      "url": "https://github.com/browser-use/browser-use",
+      "why_notable": "Fastest-growing browser automation library for AI agents; enables agents to interact with any website."
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+      "language": "Python",
+      "stars": 76130,
+      "stars_today": "N/A",
+      "url": "https://github.com/infiniflow/ragflow",
+      "why_notable": "Combines RAG + Agent capabilities; represents the convergence trend of retrieval and agentic AI."
+    },
+    {
+      "name": "lobehub/lobehub",
+      "description": "The ultimate space for work and life — to find, build, and collaborate with agent teammates that grow with you.",
+      "language": "TypeScript",
+      "stars": 74312,
+      "stars_today": "N/A",
+      "url": "https://github.com/lobehub/lobehub",
+      "why_notable": "Multi-agent collaboration platform; pioneering the concept of agents as persistent teammates rather than one-shot tools."
+    },
+    {
+      "name": "OpenHands/OpenHands",
+      "description": "👐 OpenHands: AI-Driven Development",
+      "language": "Python",
+      "stars": 69762,
+      "stars_today": "N/A",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "why_notable": "AI-driven software development agent; strong community adoption for autonomous coding tasks."
+    },
+    {
+      "name": "ollama/ollama",
+      "description": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 166156,
+      "stars_today": "N/A",
+      "url": "https://github.com/ollama/ollama",
+      "why_notable": "The go-to local LLM runner; supports latest models including Kimi-K2.5 and GLM-5, critical infrastructure for local AI agents."
+    },
+    {
+      "name": "huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models",
+      "language": "Python",
+      "stars": 158406,
+      "stars_today": "N/A",
+      "url": "https://github.com/huggingface/transformers",
+      "why_notable": "Foundation of the LLM ecosystem; model-definition framework used by virtually every LLM research and production project."
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 99325,
+      "stars_today": "N/A",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "why_notable": "Core LLM inference engine enabling local model execution; powers Ollama and many other local AI tools."
+    },
+    {
+      "name": "affaan-m/everything-claude-code",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 107981,
+      "stars_today": "N/A",
+      "url": "https://github.com/affaan-m/everything-claude-code",
+      "why_notable": "Agent harness optimization framework for Claude Code and similar tools; represents the meta-layer of agent skill management."
+    }
+  ]
+}

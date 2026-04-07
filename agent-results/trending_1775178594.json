@@ -1,0 +1,97 @@
+{
+  "timestamp": 1775178594,
+  "date": "2026-04-03",
+  "source": "github.com/trending",
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "siddharthvaddem/openscreen",
+      "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+      "stars": 15891,
+      "today_stars": 2573,
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "name": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": 11725,
+      "today_stars": 2867,
+      "language": "TypeScript"
+    },
+    {
+      "rank": 3,
+      "name": "asgeirtj/system_prompts_leaks",
+      "description": "Extracted system prompts from ChatGPT (GPT-5.4, GPT-5.3, Codex), Claude (Opus 4.6, Sonnet 4.6, Claude Code), Gemini (3.1 Pro, 3 Flash, CLI), Grok (4.2, 4), Perplexity, and more. Updated regularly.",
+      "stars": 36371,
+      "today_stars": 306,
+      "language": ""
+    },
+    {
+      "rank": 4,
+      "name": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": 77281,
+      "today_stars": 827,
+      "language": "Python"
+    }
+  ],
+  "ai_projects": [
+    {
+      "name": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": 11725,
+      "today_stars": 2867,
+      "language": "TypeScript",
+      "why_notable": "今日新增 star 最多（2867），为 OpenAI Codex 提供 hooks、agent teams、HUD 等扩展能力，AI 编程工具生态热点"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "description": "PraisonAI - Your 24/7 AI employee team. Automate and solve complex challenges with low-code multi-agent AI that plans, researches, codes, and delivers to Telegram, Discord, and WhatsApp.",
+      "stars": 6322,
+      "today_stars": 107,
+      "language": "Python",
+      "why_notable": "低代码多 agent AI 框架，支持 100+ LLMs，集成 RAG、记忆、guardrails，可直接推送到 Telegram/Discord/WhatsApp"
+    },
+    {
+      "name": "yusufkaraaslan/Skill_Seekers",
+      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+      "stars": 12152,
+      "today_stars": 264,
+      "language": "Python",
+      "why_notable": "将文档网站、GitHub 仓库、PDF 自动转换为 Claude AI skills，与 Claude 生态深度集成，今日新增 264 stars"
+    },
+    {
+      "name": "zai-org/GLM-OCR",
+      "description": "GLM-OCR: Accurate x Fast x Comprehensive",
+      "stars": 5247,
+      "today_stars": 237,
+      "language": "Python",
+      "why_notable": "智谱 AI 出品的高精度 OCR 模型，基于 GLM 大模型，兼顾速度与准确性，国产 AI 视觉能力代表"
+    },
+    {
+      "name": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) ispretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": 13417,
+      "today_stars": 1176,
+      "language": "Python",
+      "why_notable": "Google Research 出品的时序预测基础模型，今日新增 1176 stars，AI 在金融/运维/预测领域的重要工具"
+    },
+    {
+      "name": "roboflow/supervision",
+      "description": "We write your reusable computer vision tools.",
+      "stars": 37424,
+      "today_stars": 535,
+      "language": "Python",
+      "why_notable": "计算机视觉工具库，37k+ stars，今日新增 535，广泛用于目标检测、追踪、标注等 CV 任务"
+    },
+    {
+      "name": "asgeirtj/system_prompts_leaks",
+      "description": "Extracted sysmpts from ChatGPT, Claude, Gemini, Grok, Perplexity, and more. Updated regularly.",
+      "stars": 36371,
+      "today_stars": 306,
+      "language": "",
+      "why_notable": "收集各大 AI 产品（GPT-5、Claude Code、Gemini CLI 等）的系统提示词泄露，AI 安全与逆向工程热点话题"
+    }
+  ]
+}

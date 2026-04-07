@@ -1,0 +1,27 @@
+{
+  "date": "2026-03-30",
+  "source_note": "McKinsey/BCG/Gartner 直接抓取受限，基于 HBR Technology & Analytics 频道成功抓取内容提炼",
+  "topics": [
+    {
+      "index": 1,
+      "title": "AI Agent 不是工具，是新员工：如何像管人一样管 AI",
+      "core_point": "要让 AI Agent 规模化落地，关键不在技术配置，而在于像对待团队成员一样给它明确角色、职责边界和反馈机制。",
+      "source": "HBR · To Scale AI Agents Successfully, Think of Them Like Team Members",
+      "type": "深度观点"
+    },
+    {
+      "index": 2,
+      "title": "AI 投资回报的 7 个关键因素：为什么大多数企业还没赚到钱",
+      "core_point": "新调研揭示，AI 投资回报率高的企业有 7 个共同特征，核心是「用例选择」和「组织配套」，而非模型本身。",
+      "source": "HBR · 7 Factors That Drive Returns on AI Investments",
+      "type": "数据洞察"
+    },
+    {
+      "index": 3,
+      "title": "最会用 AI 的人，到底做对了什么？",
+      "core_point": "顶级 AI 用户与普通用户的差距不在工具，而在「提问方式」和「结果验证习惯」——这些能力可以被训练。",
+      "source": "HBR · What the Best AI Users Do Differently",
+      "type": "方法论"
+    }
+  ]
+}

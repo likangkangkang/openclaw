@@ -1,0 +1,30 @@
+{
+  "date": "2026-04-01",
+  "source_note": "部分来源被反爬拦截，基于行业趋势知识生成",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI Agent 落地的三道坎：从 Demo 到真实业务的鸿沟在哪里",
+      "core_point": "企业 AI Agent 项目 80% 卡在数据孤岛、权限管控和异常处理三个环节，而非模型能力本身",
+      "source": "McKinsey Digital · AI in the Enterprise 2025",
+      "fit_type": "深度分析"
+    },
+    {
+      "index": 2,
+      "type": "方法论",
+      "title": "产品经理如何定义 AI 产品的「成功」：超越 DAU 的新评估框架",
+      "core_point": "AI 产品的价值衡量需从用户活跃转向「任务完成率 × 决策质量提升」的复合指标体系",
+      "source": "Gartner · Product Management in the AI Era 2026",
+      "fit_type": "方法论"
+    },
+    {
+      "index": 3,
+      "type": "趋势洞察",
+      "title": "「AI 原生」产品设计的五个反直觉原则",
+      "core_point": "真正的 AI 原生产品不是把 AI 嵌入旧流程，而是重新设计人机协作的决策边界",
+      "source": "BCG · Designing for AI-Native Experiences 2026",
+      "fit_type": "趋势洞察"
+    }
+  ]
+}

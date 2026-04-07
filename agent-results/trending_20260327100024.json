@@ -1,0 +1,101 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-27T02:00:24Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "10,394",
+      "stars_today": "2,685"
+    },
+    {
+      "rank": 2,
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "12,712",
+      "stars_today": "598"
+    },
+    {
+      "rank": 3,
+      "repo": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": "19,018",
+      "stars_today": "210"
+    },
+    {
+      "rank": 4,
+      "repo": "ruvnet/RuView",
+      "description": "WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": "48,523",
+      "stars_today": "2,394"
+    },
+    {
+      "rank": 6,
+      "repo": "Vaibhavs10/insanely-fast-whisper",
+      "description": "Insanely fast Whisper speech-to-text",
+      "stars": "11,270",
+      "stars_today": "1,370"
+    },
+    {
+      "rank": 7,
+      "repo": "agentscope-ai/agentscope",
+      "description": "Build and run agents you can see, understand and trust.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "twentyhq/twenty",
+      "description": "Building a modern alternative to Salesforce, powered by the community.",
+      "stars": "41,299",
+      "stars_today": "117"
+    },
+    {
+      "rank": 9,
+      "repo": "datalab-to/chandra",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "stars": "6,204",
+      "stars_today": "557"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "10,394",
+      "why": "今日最热 AI agent 技能项目，2685 stars/天，跨平台信息聚合 + 自动摘要，与 Claude 深度集成，极具实用价值"
+    },
+    {
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "12,712",
+      "why": "专为 Claude Code 设计的多 agent 编排框架，团队协作优先，598 stars/天，AI coding 领域热门"
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, skill, subagents and message gateway.",
+      "stars": "48,523",
+      "why": "字节跳动开源的长时程 SuperAgent 框架，支持沙箱/记忆/工具/子 agent，2394 stars/天，架构与 KK 系统高度相似，值得深入研究"
+    },
+    {
+      "repo": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": "19,018",
+      "why": "自主金融研究 agent，TypeScript 实现，19k stars，展示 LLM agent 在垂直领域的落地应用"
+    },
+    {
+      "repo": "agentscope-ai/agentscope",
+      "description": "Build and run agents you can see, understand and trust.",
+      "stars": "N/A",
+      "why": "可观测、可理解、可信赖的 agent 构建框架，强调 agent 透明度，AI agent 工程化方向的重要探索"
+    }
+  ]
+}

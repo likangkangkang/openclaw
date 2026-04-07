@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日操盘助手 - 3个月盈利20%</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .action-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .action-buy {
+            background: #10b981;
+            color: white;
+        }
+
+        .action-hold {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .action-sell {
+            background: #ef4444;
+            color: white;
+        }
+
+        .action-reason {
+            color: #6b7280;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .stock-item {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .stock-info {
+            flex: 1;
+        }
+
+        .stock-code {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+
+        .stock-name {
+            font-size: 14px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        .stock-reason {
+            font-size: 12px;
+            color: #9ca3af;
+            margin-top: 8px;
+        }
+
+        .stock-action {
+            text-align: right;
+        }
+
+        .stock-price {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+
+        .stock-change {
+            font-size: 14px;
+            margin-top: 4px;
+        }
+
+        .stock-position {
+            font-size: 12px;
+            color: #667eea;
+            margin-top: 4px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+
+        .risk-warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #92400e;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #9ca3af;
+        }
+
+        .refresh-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .refresh-btn:hover {
+            background: #5568d3;
+        }
+
+        .refresh-btn:disabled {
+            background: #9ca3af;
+            cursor: not-allowed;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .tab {
+            padding: 12px 20px;
+            background: none;
+            border: none;
+            font-size: 14px;
+            font-weight: 500;
+            color: #6b7280;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            margin-bottom: -2px;
+            transition: all 0.3s;
+        }
+
+        .tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .holding-item {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+
+        .holding-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .holding-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        .profit-positive {
+            color: #10b981;
+        }
+
+        .profit-negative {
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📈 每日操盘助手</h1>
+            <p>目标：3个月盈利20% | 无脑抄作业版</p>
+        </div>
+
+        <!-- 统计卡片 -->
+        <div class="card">
+            <div class="card-title">
+                收益统计
+                <button class="refresh-btn" onclick="refreshAll()">🔄 刷新</button>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-label">累计收益</div>
+                    <div class="stat-value" id="totalReturn">+0%</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">总资产</div>
+                    <div class="stat-value" id="totalAssets">¥100,000</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">剩余天数</div>
+                    <div class="stat-value" id="daysLeft">90天</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 标签页 -->
+        <div class="card">
+            <div class="tabs">
+                <button class="tab active" onclick="switchTab('recommendation')">今日推荐</button>
+                <button class="tab" onclick="switchTab('holdings')">我的持仓</button>
+                <button class="tab" onclick="switchTab('history')">交易记录</button>
+            </div>
+
+            <!-- 今日推荐 -->
+            <div id="recommendation" class="tab-content active">
+                <div style="margin-bottom: 16px;">
+                    <span class="action-badge action-buy" id="todayAction">加载中...</span>
+                    <div class="action-reason" id="actionReason">正在分析市场...</div>
+                </div>
+                <div id="stockList">
+                    <div class="loading">正在加载推荐...</div>
+                </div>
+            </div>
+
+            <!-- 我的持仓 -->
+            <div id="holdings" class="tab-content">
+                <div id="holdingsList">
+                    <div class="loading">正在加载持仓...</div>
+                </div>
+            </div>
+
+            <!-- 交易记录 -->
+            <div id="history" class="tab-content">
+                <div id="historyList">
+                    <div class="loading">正在加载记录...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 风险提示 -->
+        <div class="card">
+            <div class="card-title">⚠️ 风险控制</div>
+            <div class="risk-warning">
+                <strong>止损规则（必须严格执行）：</strong><br>
+                • 单票止损：-8%<br>
+                • 总仓止损：-15%<br>
+                • 单票盈利20%+，减仓50%<br>
+                • 单票盈利30%+，全部卖出
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

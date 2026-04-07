@@ -1,0 +1,28 @@
+{
+  "timestamp": "1774311394",
+  "date": "2026-03-24",
+  "trending_top10": [
+    {"rank": 1, "name": "Crosstalk-Solutions/project-nomad", "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.", "stars": "13,352", "today_stars": "4,138", "language": "TypeScript"},
+    {"rank": 2, "name": "bytedance/deer-flow", "description": "An open-source SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.", "stars": "39,237", "today_stars": "3,546", "language": "Python"},
+    {"rank": 3, "name": "FujiwaraChoki/MoneyPrinterV2", "description": "Automate the process of making money online.", "stars": "22,849", "today_stars": "2,880", "language": "Python"},
+    {"rank": 4, "name": "TauricResearch/TradingAgents", "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework", "stars": "39,266", "today_stars": "2,530", "language": "Python"},
+    {"rank": 5, "name": "vxcontrol/pentagi", "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 6, "name": "browser-use/browser-use", "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.", "stars": "83,604", "today_stars": "1,157", "language": "Python"},
+    {"rank": 7, "name": "tinygrad/tinygrad", "description": "You like pytorch? You like micrograd? You love tinygrad! ❤️", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 8, "name": "affaan-m/everything-claude-code", "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 9, "name": "NousResearch/hermes-agent", "description": "The agent that grows with you", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 10, "name": "jingyaogong/minimind", "description": "🚀🚀 「大模型」2小时完全从0训练26M的小参数GPT！🌏 Train a 26M-parameter GPT from scratch in just 2h!", "stars": "N/A", "today_stars": "N/A", "language": "N/A"}
+  ],
+  "ai_trending": [
+    {"rank": 1, "name": "bytedance/deer-flow", "description": "An open-source SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.", "stars": "39,237", "today_stars": "3,546", "language": "Python"},
+    {"rank": 2, "name": "vxcontrol/pentagi", "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 3, "name": "browser-use/browser-use", "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.", "stars": "83,604", "today_stars": "1,157", "language": "Python"},
+    {"rank": 4, "name": "TauricResearch/TradingAgents", "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework", "stars": "39,267", "today_stars": "2,530", "language": "Python"},
+    {"rank": 5, "name": "affaan-m/everything-claude-code", "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 6, "name": "NousResearch/hermes-agent", "description": "The agent that grows with you", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 7, "name": "hsliuping/TradingAgents-CN", "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 8, "name": "kepano/obsidian-skills", "description": "Agent skills for Obsidian. Teach your agent to use Markdown, Bases, JSON Canvas, and use the CLI.", "stars": "N/A", "today_stars": "N/A", "language": "N/A"},
+    {"rank": 9, "name": "czlonkowski/n8n-mcp", "description": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you", "stars": "16,039", "today_stars": "146", "language": "TypeScript"},
+    {"rank": 10, "name": "hesreallyhim/awesome-claude-code", "description": "A curated list of awesome skills, hooks, slash-commands, agent orchestrators, applications, and plugins for Claude Code by Anthropic", "stars": "N/A", "today_stars": "N/A", "language": "N/A"}
+  ]
+}

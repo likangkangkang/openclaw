@@ -1,0 +1,134 @@
+{
+  "date": "2026-03-22",
+  "trending": [
+    {
+      "rank": 1,
+      "name": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "stars": 17714,
+      "todayStars": 283,
+      "language": "Python",
+      "url": "https://github.com/FujiwaraChoki/MoneyPrinterV2"
+    },
+    {
+      "rank": 2,
+      "name": "systemd/systemd",
+      "description": "The systemd System and Service Manager",
+      "stars": 15721,
+      "todayStars": 58,
+      "language": "C",
+      "url": "https://github.com/systemd/systemd"
+    },
+    {
+      "rank": 3,
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 33367,
+      "todayStars": 39,
+      "language": "Go",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 4,
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "stars": 6585,
+      "todayStars": 2032,
+      "language": "TypeScript",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad"
+    },
+    {
+      "rank": 5,
+      "name": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "stars": 7859,
+      "todayStars": 950,
+      "language": "Java",
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf"
+    },
+    {
+      "rank": 6,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": 10409,
+      "todayStars": 970,
+      "language": "JavaScript",
+      "url": "https://github.com/jarrodwatts/claude-hud"
+    },
+    {
+      "rank": 7,
+      "name": "protocolbuffers/protobuf",
+      "description": "Protocol Buffers - Google's data interchange format",
+      "stars": 70945,
+      "todayStars": 7,
+      "language": "C++",
+      "url": "https://github.com/protocolbuffers/protobuf"
+    },
+    {
+      "rank": 8,
+      "name": "vllm-project/vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "stars": 3501,
+      "todayStars": 71,
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm-omni"
+    },
+    {
+      "rank": 9,
+      "name": "louis-e/arnis",
+      "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+      "stars": 12205,
+      "todayStars": 690,
+      "language": "Rust",
+      "url": "https://github.com/louis-e/arnis"
+    }
+  ],
+  "ai_trending": [
+    {
+      "rank": 1,
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 33367,
+      "todayStars": 39,
+      "language": "Go",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 2,
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "stars": 6585,
+      "todayStars": 2032,
+      "language": "TypeScript",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad"
+    },
+    {
+      "rank": 3,
+      "name": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "stars": 7859,
+      "todayStars": 950,
+      "language": "Java",
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf"
+    },
+    {
+      "rank": 4,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": 10409,
+      "todayStars": 970,
+      "language": "JavaScript",
+      "url": "https://github.com/jarrodwatts/claude-hud"
+    },
+    {
+      "rank": 5,
+      "name": "vllm-project/vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "stars": 3501,
+      "todayStars": 71,
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm-omni"
+    }
+  ],
+  "note": "ai_trending filtered from daily trending by AI/ML keywords (GitHub search filter not functional without auth)"
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-03-31",
+  "source_summary": "HBR AI & Product Management, BCG AI Insights, Deloitte Digital Transformation",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI 正在消灭入门级岗位，产品经理该如何重新定义「初级 PM」？",
+      "core_point": "IBM 等大厂已开始用 AI 替代基础人才工作，产品团队的人才梯队模型正在被颠覆，PM 需要重新思考如何培养和留住新人。",
+      "source": "HBR · AI and the Entry-Level Job（2026-03）",
+      "type_tag": "深度分析"
+    },
+    {
+      "index": 2,
+      "type": "方法论",
+      "title": "Vibe Coding 时代，产品经理的「零代码原型」能力边界在哪里？",
+      "core_point": "Lovable 等 AI 编程平台让非技术人员能用自然语言构建应用，PM 的原型验证速度可以提升 10 倍，但也带来了新的质量管控挑战。",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99%（2026-02）",
+      "type_tag": "方法论"
+    },
+    {
+      "index": 3,
+      "type": "商业洞察",
+      "title": "数据变现的三个关键问题：你的产品数据真的值钱吗？",
+      "core_point": "HBR 研究指出，大多数企业的数据资产被严重低估，产品经理需要用「数据变现三问」框架重新评估产品数据的商业价值。",
+      "source": "HBR · How to Monetize Your Data（2025-11）",
+      "type_tag": "商业洞察"
+    }
+  ]
+}

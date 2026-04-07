@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设备贴码流程 — McDonald's IT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== CSS CUSTOM PROPERTIES ===== */
+        :root {
+            --mcd-gold: #FFBC0D;
+            --mcd-red: #DB0005;
+            --mcd-black: #000000;
+            --mcd-white: #FFFFFF;
+            --mcd-dark: #1a1a1a;
+            --mcd-gray: #878787;
+
+            --font-display: 'Archivo Black', sans-serif;
+            --font-body: 'Space Grotesk', sans-serif;
+
+            --title-size: clamp(2rem, 6vw, 5rem);
+            --h2-size: clamp(1.25rem, 3.5vw, 2.5rem);
+            --h3-size: clamp(1rem, 2.5vw, 1.75rem);
+            --body-size: clamp(0.75rem, 1.5vw, 1.125rem);
+            --small-size: clamp(0.65rem, 1vw, 0.875rem);
+
+            --slide-padding: clamp(1rem, 4vw, 4rem);
+            --content-gap: clamp(0.5rem, 2vw, 2rem);
+            --element-gap: clamp(0.25rem, 1vw, 1rem);
+
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --duration-normal: 0.7s;
+        }
+
+        /* ===== RESET ===== */
+        *, *::before, *::after {
+            margin: 0; padding: 0; box-sizing: border-box;
+        }
+
+        /* ===== VIEWPORT BASE (from viewport-base.css) ===== */
+        html, body {
+            height: 100%;
+            overflow-x: hidden;
+        }
+        html {
+            scroll-snap-type: y mandatory;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--font-body);
+            background: var(--mcd-black);
+        }
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+            scroll-snap-align: start;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .slide-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            max-height: 100%;
+            overflow: hidden;
+            padding: var(--slide-padding);
+        }
+
+        /* ===== PROGRESS BAR ===== */
+        .progress-bar {
+            position: fixed;
+            top: 0; left: 0;
+            height: 4px;
+            background: var(--mcd-gold);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.3s ease;
+        }
+
+        /* ===== NAV DOTS ===== */
+        .nav-dots {
+            position: fixed;
+            right: clamp(12px, 2vw, 24px);
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+        }
+        .nav-dot {
+            width: 8px; height: 8px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        .nav-dot.active {
+            background: var(--mcd-gold);
+            transform: scale(1.4);
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity var(--duration-normal) var(--ease-out-expo),
+                        transform var(--duration-normal) var(--ease-out-expo);
+        }
+        .slide.visible .reveal { opacity: 1; transform: translateY(0); }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: opacity var(--duration-normal) var(--ease-out-expo),
+                        transform var(--duration-normal) var(--ease-out-expo);
+        }
+        .slide.visible .reveal-left { opacity: 1; transform: translateX(0); }
+
+        /* Stagger delays */
+        .reveal:nth-child(1), .reveal-left:nth-child(1) { transition-delay: 0.05s; }
+        .reveal:nth-child(2), .reveal-left:nth-child(2) { transition-delay: 0.15s; }
+        .reveal:nth-child(3), .reveal-left:nth-child(3) { transition-delay: 0.25s; }
+        .reveal:nth-child(4), .reveal-left:nth-child(4) { transition-delay: 0.35s; }
+        .step-card:nth-child(1) .step-inner { transition-delay: 0.1s; }
+        .step-card:nth-child(2) .step-inner { transition-delay: 0.25s; }
+        .step-card:nth-child(3) .step-inner { transition-delay: 0.4s; }
+        .step-card:nth-child(4) .step-inner { transition-delay: 0.55s; }
+
+        /* ===== SLIDE 1: COVER ===== */
+        .cover-slide {
+            background: var(--mcd-black);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+        .cover-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: var(--slide-padding);
+            padding-right: clamp(1rem, 3vw, 3rem);
+            position: relative;
+            z-index: 2;
+        }
+        .cover-right {
+            background: var(--mcd-red);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        /* Decorative arches on right panel */
+        .cover-right::before {
+            content: '';
+            position: absolute;
+            bottom: -10%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120%;
+            height: 80%;
+            border-radius: 50% 50% 0 0;
+            background: rgba(0,0,0,0.15);
+        }
+        .cover-right::after {
+            content: '';
+            position: absolute;
+            bottom: -5%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 60%;
+            border-radius: 50% 50% 0 0;
+            background: rgba(0,0,0,0.1);
+        }
+        .cover-logo {
+            font-family: var(--font-display);
+            font-size: clamp(4rem, 12vw, 10rem);
+            color: var(--mcd-gold);
+            line-height: 1;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 4px 20px rgba(255,188,13,0.3);
+        }
+        .cover-tag {
+            display: inline-block;
+            background: var(--mcd-gold);
+            color: var(--mcd-black);
+            font-family: var(--font-display);
+            font-size: var(--small-size);
+            padding: 4px 12px;
+            border-radius: 2px;
+            margin-bottom: clamp(0.75rem, 2vh, 1.5rem);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+        .cover-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 4.5vw, 3.5rem);
+            color: var(--mcd-white);
+            line-height: 1.1;
+            margin-bottom: clamp(0.75rem, 2vh, 1.5rem);
+        }
+        .cover-title span {
+            color: var(--mcd-gold);
+        }
+        .cover-subtitle {
+            font-size: var(--body-size);
+            color: var(--mcd-gray);
+            line-height: 1.6;
+            max-width: 420px;
+        }
+        .cover-bottom-bar {
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: clamp(40px, 6vh, 60px);
+            background: var(--mcd-red);
+            display: flex;
+            align-items: center;
+            padding: 0 var(--slide-padding);
+            gap: clamp(1rem, 3vw, 3rem);
+        }
+        .cover-bottom-bar span {
+            font-size: var(--small-size);
+            color: var(--mcd-white);
+            opacity: 0.85;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+        }
+        .cover-bottom-bar .sep {
+            width: 1px;
+            height: 16px;
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* ===== SLIDE 2: FLOW ===== */
+        .flow-slide {
+            background: var(--mcd-dark);
+        }
+        .flow-header {
+            background: var(--mcd-red);
+            padding: clamp(0.6rem, 1.5vh, 1.2rem) var(--slide-padding);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-shrink: 0;
+        }
+        .flow-header-title {
+            font-family: var(--font-display);
+            font-size: clamp(0.9rem, 2.5vw, 1.5rem);
+            color: var(--mcd-white);
+            letter-spacing: 0.02em;
+        }
+        .flow-header-dot {
+            width: 8px; height: 8px;
+            border-radius: 50%;
+            background: var(--mcd-gold);
+            flex-shrink: 0;
+        }
+        .flow-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: clamp(1rem, 3vh, 2.5rem) var(--slide-padding);
+            overflow: hidden;
+        }
+        .flow-intro {
+            font-size: var(--body-size);
+            color: var(--mcd-gray);
+            margin-bottom: clamp(1rem, 2.5vh, 2rem);
+        }
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(0.5rem, 1.5vw, 1.2rem);
+            flex: 1;
+            max-height: min(65vh, 500px);
+        }
+        .step-card {
+            position: relative;
+        }
+        .step-inner {
+            height: 100%;
+            background: #111;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 4px;
+         padding: clamp(0.8rem, 2vw, 1.5rem);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity var(--duration-normal) var(--ease-out-expo),
+                        transform var(--duration-normal) var(--ease-out-expo);
+        }
+        .slide.visible .step-inner {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Gold top accent bar */
+        .step-inner::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: var(--mcd-gold);
+        }
+        /* Connector arrow between cards */
+        .step-card:not(:last-child)::after {
+            content: '›';
+            position: absolute;
+            right: calc(-1 * clamp(0.3rem, 0.8vw, 0.65rem));
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--mcd-gold);
+            font-size: clamp(1rem, 2vw, 1.5rem);
+            z-index: 10;
+            font-family: var(--font-display);
+        }
+        .step-number {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            color: var(--mcd-gold);
+            line-height: 1;
+            margin-bottom: clamp(0.4rem, 1vh, 0.8rem);
+        }
+        .step-icon {
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            margin-bottom: clamp(0.4rem, 1vh, 0.8rem);
+            line-height: 1;
+        }
+        .step-title {
+            font-family: var(--font-display);
+            font-size: clamp(0.85rem, 1.8vw, 1.2rem);
+            color: var(--mcd-white);
+            margin-bottom: clamp(0.4rem, 1vh, 0.75rem);
+            line-height: 1.2;
+        }
+        .step-desc {
+            font-size: clamp(0.65rem, 1.1vw, 0.875rem);
+            color: var(--mcd-gray);
+            line-height: 1.5;
+            flex: 1;
+        }
+        .step-badge {
+            display: inline-block;
+            margin-top: clamp(0.4rem, 1vh, 0.75rem);
+            background: rgba(255,188,13,0.12);
+            border: 1px solid rgba(255,188,13,0.3);
+            color: var(--mcd-gold);
+            font-size: clamp(0.55rem, 0.9vw, 0.75rem);
+            padding: 3px 8px;
+            border-radius: 2px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        .flow-footer {
+            padding: clamp(0.5rem, 1.5vh, 1rem) var(--slide-padding);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-shrink: 0;
+        }
+        .flow-footer-note {
+            font-size: var(--small-size);
+            color: rgba(255,255,255,0.25);
+        }
+        .flow-footer-brand {
+            font-family: var(--font-display);
+            font-size: var(--small-size);
+            color: var(--mcd-gold);
+            opacity: 0.6;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-height: 700px) {
+            :root {
+                --slide-padding: clamp(0.75rem, 3vw, 2rem);
+                --content-gap: clamp(0.4rem, 1.5vw, 1rem);
+            }
+        }
+        @media (max-width: 768px) {
+            .cover-slide { grid-template-columns: 1fr; }
+            .cover-right { display: none; }
+            .steps-grid { grid-template-columns: repeat(2, 1fr); }
+            .step-card:not(:last-child)::after { display: none; }
+        }
+        @media (max-width: 480px) {
+            .steps-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.2s !important;
+            }
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+<nav class="nav-dots" id="navDots" aria-label="幻灯片导航"></nav>
+
+<!-- SLIDE 1: COVER -->
+<section class="slide cover-slide" id="slide-0" aria-label="封面">
+    <div class="cover-left">
+        <div class="cover-tag reveal">IT 运营标准流程</div>
+        <h1 class="cover-title reveal">
+            设备<span>贴码</span><br>流程规范
+        </h1>
+        <p class="cover-subtitle reveal">
+            从领取设备到系统录入，四步完成资产二维码绑定，确保每台设备可追溯、可管理。
+        </p>
+    </div>
+    <div class="cover-right" aria-hidden="true">
+        <div class="cover-logo">M</div>
+    </div>
+    <div class="cover-bottom-bar">
+        <span>McDonald's IT</span>
+        <div class="sep"></div>
+        <span>资产管理标准</span>
+        <div class="sep"></div>
+        <span>2026</span>
+    </div>
+</section>
+
+<!-- SLIDE 2: FLOW -->
+<section class="slide flow-slide" id="slide-1" aria-label="设备贴码流程">
+    <div class="flow-header">
+        <div class="flow-header-dot"></div>
+        <h2 class="flow-header-title">设备贴码流程 — 4 个步骤</h2>
+    </div>
+
+    <div class="flow-body">
+        <p class="flow-intro reveal">按以下顺序完成操作，每步均需核对确认后再进行下一步。</p>
+
+        <div class="steps-grid">
+            <!-- Step 1 -->
+            <div class="step-card">
+                <div class="step-inner">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📦</div>
+                    <h3 class="step-title">领取设备</h3>
+                    <p class="step-desc">前往 IT 仓库领取设备，核对型号与序列号，确认设备状态完好。</p>
+                    <span class="step-badge">IT 仓库</span>
+                </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="step-card">
+                <div class="step-inner">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🖨️</div>
+                    <h3 class="step-title">打印二维码</h3>
+                    <p class="step-desc">在资产管理系统中生成设备专属二维码，打印标签备用。</p>
+                    <span class="step-badge">系统操作</span>
+                </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="step-card">
+                <div class="step-inner">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🏷️</div>
+                    <h3 class="step-title">粘贴标签</h3>
+                    <p class="step-desc">将二维码标签粘贴至设备指定位置，确保平整、清晰、不遮挡接口。</p>
+                    <span class="step-badge">现场操作</span>
+                </div>
+            </div>
+            <!-- Step 4 -->
+            <div class="step-card">
+                <div class="step-inner">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">✅</div>
+                    <h3 class="step-title">系统录入</h3>
+                    <p class="step-desc">扫描二维码，在资产管理系统中完成设备登记，绑定责任人与位置信息。</p>
+                    <span class="step-badge">完成登记</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flow-footer">
+        <span class="flow-footer-note">← / → 或滚动切换页面 · Space 下一页</span>
+        <span class="flow-footer-brand">McDonald's IT Operations</span>
+    </div>
+</section>
+
+<script>
+    class SlidePresentation {
+        constructor() {
+            this.slides = document.querySelectorAll('.slide');
+            this.currentSlide = 0;
+            this.isScrolling = false;
+            this.touchStartY = 0;
+
+            this.setupIntersectionObserver();
+            this.setupKeyboardNav();
+            this.setupTouchNav();
+            this.setupWheelNav();
+            this.setupProgressBar();
+            this.setupNavDots();
+
+            // Trigger first slide
+            setTimeout(() => this.activateSlide(0), 100);
+        }
+
+        activateSlide(index) {
+            this.currentSlide = index;
+            this.slides.forEach((s, i) => {
+                s.classList.toggle('visible', i === index);
+            });
+            this.updateProgressBar();
+            this.updateNavDots();
+        }
+
+        setupIntersectionObserver() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        const idx = Array.from(this.slides).indexOf(entry.target);
+                        this.currentSlide = idx;
+                        this.updateProgressBar();
+                        this.updateNavDots();
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            this.slides.forEach(slide => observer.observe(slide));
+        }
+
+        goTo(index) {
+            if (index < 0 || index >= this.slides.length) return;
+            this.slides[index].scrollIntoView({ behavior: 'smooth' });
+        }
+
+        setupKeyboardNav() {
+            document.addEventListener('keydown', (e) => {
+                if (['ArrowDown', 'ArrowRight', ' ', 'PageDown'].includes(e.key)) {
+                    e.preventDefault();
+                    this.goTo(this.currentSlide + 1);
+                } else if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(e.key)) {
+                    e.preventDefault();
+                    this.goTo(this.currentSlide - 1);
+                }
+            });
+        }
+
+        setupTouchNav() {
+            document.addEventListener('touchstart', (e) => {
+                this.touchStartY = e.touches[0].clientY;
+            }, { passive: true });
+
+            document.addEventListener('touchend', (e) => {
+                const delta = this.touchStartY - e.changedTouches[0].clientY;
+                if (Math.abs(delta) > 50) {
+                    this.goTo(this.currentSlide + (delta > 0 ? 1 : -1));
+                }
+            }, { passive: true });
+        }
+
+        setupWheelNav() {
+            document.addEventListener('wheel', (e) => {
+                if (this.isScrolling) return;
+                this.isScrolling = true;
+                this.goTo(this.currentSlide + (e.deltaY > 0 ? 1 : -1));
+                setTimeout(() => { this.isScrolling = false; }, 800);
+            }, { passive: true });
+        }
+
+        setupProgressBar() {
+            this.progressBar = document.getElementById('progressBar');
+        }
+
+        updateProgressBar() {
+            if (!this.progressBar) return;
+            const pct = ((this.currentSlide + 1) / this.slides.length) * 100;
+            this.progressBar.style.width = pct + '%';
+        }
+
+        setupNavDots() {
+            const nav = document.getElementById('navDots');
+            if (!nav) return;
+            this.slides.forEach((_, i) => {
+                const btn = document.createElement('button');
+                btn.className = 'nav-dot';
+                btn.setAttribute('aria-label', `跳转到第 ${i + 1} 页`);
+                btn.addEventListener('click', () => this.goTo(i));
+                nav.appendChild(btn);
+            });
+            this.updateNavDots();
+        }
+
+        updateNavDots() {
+            document.querySelectorAll('.nav-dot').forEach((dot, i) => {
+                dot.classList.toggle('active', i === this.currentSlide);
+            });
+        }
+    }
+
+    new SlidePresentation();
+</script>
+</body>
+</html>

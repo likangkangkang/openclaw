@@ -1,0 +1,96 @@
+{
+  "date": "2026-03-19",
+  "note": "GitHub trending page returns 6 repos for unauthenticated sessions. The ?q=ai+agent filter does not apply server-side for unauthenticated users — same list is returned. AI-relevant repos extracted from the global trending list.",
+  "trending": [
+    {
+      "rank": 1,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "7,064",
+      "today_stars": "1,038",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 2,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "96,261",
+      "today_stars": "4,089",
+      "language": "Shell"
+    },
+    {
+      "rank": 3,
+      "name": "unslothai/unsloth",
+      "description": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+      "stars": "55,842",
+      "today_stars": "1,005",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "name": "newton-physics/newton",
+      "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+      "stars": "2,920",
+      "today_stars": "26",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "name": "shadps4-emu/shadPS4",
+      "description": "PlayStation 4 emulator for Windows, Linux and macOS written in C++",
+      "stars": "29,875",
+      "today_stars": "237",
+      "language": "C++"
+    },
+    {
+      "rank": 6,
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "6,370",
+      "today_stars": "481",
+      "language": "Python"
+    }
+  ],
+  "ai_trending": [
+    {
+      "rank": 1,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "7,064",
+      "today_stars": "1,038",
+      "language": "JavaScript"
+    },
+    {
+      "rank": 2,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "96,261",
+      "today_stars": "4,089",
+      "language": "Shell"
+    },
+    {
+      "rank": 3,
+      "name": "unslothai/unsloth",
+      "description": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+      "stars": "55,842",
+      "today_stars": "1,005",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "6,370",
+      "today_stars": "481",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "name": "newton-physics/newton",
+      "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+      "stars": "2,920",
+      "today_stars": "26",
+      "language": "Python"
+    }
+  ]
+}

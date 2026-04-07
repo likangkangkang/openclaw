@@ -1,0 +1,92 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-18T02:00:17.250Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "92,585",
+      "stars_today": "3,078"
+    },
+    {
+      "rank": 2,
+      "repo": "codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 3,
+      "repo": "abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine - a client-side knowledge graph creator that runs entirely in your browser. Drop in a GitHub repo or ZIP file, and get an interactive knowledge graph with a built-in Graph RAG Agent.",
+      "stars": "16,773",
+      "stars_today": "1,116"
+    },
+    {
+      "rank": 4,
+      "repo": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+      "stars": "14,200",
+      "stars_today": "1,415"
+    },
+    {
+      "rank": 5,
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress.",
+      "stars": "5,692",
+      "stars_today": "466"
+    },
+    {
+      "rank": 6,
+      "repo": "cloudflare/workerd",
+      "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers.",
+      "stars": "7,841",
+      "stars_today": "31"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "92,585",
+      "why": "今日 trending 第一，3078 颗新星，agentic skills 框架正在成为 AI coding 的基础设施，与 Claude 深度集成"
+    },
+    {
+      "repo": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents.",
+      "stars": "14,200",
+      "why": "LangChain 官方出品的 deep agent 框架，支持子 agent 派生，今日新增 1415 星，是 multi-agent 系统的重要参考实现"
+    },
+    {
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows context usage, active tools, running agents, and todo progress.",
+      "stars": "5,692",
+      "why": "Claude Code 生态工具，可视化 agent 运行状态，今日新增 466 星，说明 Claude Code 用户群体快速增长"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "103,000",
+      "why": "覆盖 OpenAI、Anthropic、Gemini 的 LLM 应用合集，103k stars，是了解 AI agent 生态全貌的最佳资源库"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "Multi-Agents LLM Financial Trading Framework.",
+      "stars": "32,600",
+      "why": "多 agent LLM 金融交易框架，32.6k stars，展示了 AI agent 在垂直领域（金融）的落地应用"
+    },
+    {
+      "repo": "Fosowl/agenticSeek",
+      "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Autonomous agent that thinks, browses the web, and codes.",
+      "stars": "25,500",
+      "why": "完全本地化的自主 agent，无需 API 费用，能浏览网页和写代码，是 Manus AI 的开源平替，近期活跃更新"
+    },
+    {
+      "repo": "bytedance/trae-agent",
+      "description": "Trae Agent is an LLM-based agent for general purpose software engineering tasks.",
+      "stars": "11,000",
+      "why": "字节跳动出品的通用软件工程 agent，11k stars，AI coding agent 赛道的重要玩家"
+    }
+  ]
+}

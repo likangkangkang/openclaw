@@ -1,0 +1,30 @@
+{
+  "date": "2026-04-02",
+  "source_summary": "HBR Technology & Analytics, BCG AI @ Scale, MIT Technology Review",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI时代的入门级岗位消失了吗？产品经理如何重新定义初级人才培养",
+      "core_point": "IBM人力资源负责人揭示：AI正在重塑初级岗位，但不是消灭，而是要求产品团队重新设计人才成长路径",
+      "source": "HBR · AI and the Entry-Level Job",
+      "type_tag": "人才与组织"
+    },
+    {
+      "index": 2,
+      "type": "趋势洞察",
+      "title": "Vibe Coding 来了：当99%的人都能用自然语言造产品，PM的护城河在哪里",
+      "core_point": "Lovable等AI编程平台让非技术用户直接构建应用，产品经理需要重新思考自身在「需求-实现」链路中的不可替代价值",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99%",
+      "type_tag": "AI产品"
+    },
+    {
+      "index": 3,
+      "type": "方法论",
+      "title": "BCG的10-20-70法则：为什么AI转型70%靠人而不是技术",
+      "core_point": "BCG研究表明AI规模化落地中算法只占10%，技术与数据占20%，人与流程变革才是决定成败的70%",
+      "source": "BCG · Artificial Intelligence at Scale",
+      "type_tag": "数字化转型"
+    }
+  ]
+}

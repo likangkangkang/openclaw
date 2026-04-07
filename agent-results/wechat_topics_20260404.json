@@ -1,0 +1,31 @@
+{
+  "date": "2026-04-04",
+  "source_summary": "HBR AI专题（2026-03）、BCG数字化转型研究、行业趋势综合",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI时代的入门级岗位消失了吗？产品新人的生存指南",
+      "core_point": "IBM人力资源负责人指出AI正在重塑初级岗位结构，产品新人需要从执行者转型为AI协作者才能保持竞争力",
+      "source": "HBR · AI and the Entry-Level Job（2026-03）",
+      "fit": "高——直接触达产品从业者的职业焦虑，有讨论价值"
+    },
+    {
+      "index": 2,
+      "type": "案例拆解",
+      "title": "Vibe Coding 浪潮下，产品经理还需要会写需求文档吗？",
+      "core_point": "Lovable等「自然语言编程」平台让非技术用户直接构建应用，正在重新定义产品经理与研发之间的协作边界",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99%（2026-02）",
+      "fit": "高——热点话题，产品经理群体高度关注，适合引发讨论"
+    },
+    {
+      "index": 3,
+      "type": "方法论",
+      "title": "一个人的AI公司：产品经理如何用AI工具实现「单兵作战」",
+      "core_point": "Base44创始人独自一人用AI工具从0到1搭建产品并获得用户，揭示了AI时代个人产品力的天花板正在被打破",
+      "source": "HBR · Base44: A One-Person AI Company Picks a Path（2026-01）",
+      "fit": "高——励志+实操，适合产品包工头「单打独斗」的调性"
+    }
+  ],
+  "generated_at": "2026-04-04T18:00:00+08:00"
+}

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备贴码操作流程</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #1a1a1a; overflow: hidden; }
+  
+  .slides-container { width: 100vw; height: 100vh; position: relative; }
+  
+  .slide {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    display: none; flex-direction: column;
+    opacity: 0; transition: opacity 0.4s ease;
+  }
+  .slide.active { display: flex; opacity: 1; }
+  
+  /* 麦当劳品牌色 */
+  :root {
+    --mcd-red: #DA291C;
+    --mcd-yellow: #FFC72C;
+    --mcd-dark: #27251F;
+    --mcd-gray: #F2F2F2;
+    --mcd-white: #FFFFFF;
+    --mcd-text: #27251F;
+  }
+
+  /* ===== 封面 ===== */
+  .slide-cover {
+    background: var(--mcd-dark);
+    justify-content: center; align-items: center;
+    position: relative; overflow: hidden;
+  }
+  .slide-cover::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 8px; background: var(--mcd-yellow);
+  }
+  .slide-cover::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 8px; background: var(--mcd-red);
+  }
+  .cover-content { text-align: center; z-index: 1; }
+  .cover-logo {
+    width: 120px; height: 120px;
+    background: var(--mcd-yellow);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 32px;
+    font-size: 72px; font-weight: 900;
+    color: var(--mcd-red);
+    font-family: 'Arial Black', sans-serif;
+    box-shadow: 0 8px 32px rgba(255,199,44,0.4);
+  }
+  .cover-title {
+    font-size: 52px; font-weight: 700;
+    color: var(--mcd-white);
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+  }
+  .cover-subtitle {
+    font-size: 22px; color: var(--mcd-yellow);
+    letter-spacing: 2px; margin-bottom: 48px;
+  }
+  .cover-meta {
+    font-size: 14px; color: rgba(255,255,255,0.5);
+    letter-spacing: 1px;
+  }
+  .cover-deco {
+    position: absolute;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: rgba(218,41,28,0.08);
+    top: -100px; right: -100px;
+  }
+  .cover-deco2 {
+    position: absolute;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,199,44,0.06);
+    bottom: -80px; left: -80px;
+  }
+
+  /* ===== 通用内容页 ===== */
+  .slide-content {
+    background: var(--mcd-white);
+    padding: 0;
+  }
+  .slide-header {
+    background: var(--mcd-red);
+    padding: 28px 60px;
+    display: flex; align-items: center; gap: 20px;
+  }
+  .slide-header .page-num {
+    background: var(--mcd-yellow);
+    color: var(--mcd-dark);
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 700;
+    flex-shrink: 0;
+  }
+  .slide-header h2 {
+    font-size: 32px; font-weight: 700;
+    color: var(--mcd-white);
+    letter-spacing: 2px;
+  }
+  .slide-body {
+    flex: 1; padding: 40px 60px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+
+  /* ===== 流程总览 ===== */
+  .flow-overview {
+    display: flex; align-items: center;
+    gap: 0; flex-wrap: nowrap;
+    justify-content: center;
+  }
+  .flow-step {
+    display: flex; flex-direction: column; align-items: center;
+    flex: 1; min-width: 0;
+  }
+  .flow-step-icon {
+    width: 72px; height: 72px;
+    background: var(--mcd-red);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; margin-bottom: 12px;
+    box-shadow: 0 4px 16px rgba(218,41,28,0.25);
+    flex-shrink: 0;
+  }
+  .flow-step-num {
+    font-size: 11px; font-weight: 700;
+    color: var(--mcd-red); margin-bottom: 4px;
+    letter-spacing: 1px;
+  }
+  .flow-step-label {
+    font-size: 13px; font-weight: 600;
+    color: var(--mcd-dark); text-align: center;
+    line-height: 1.4;
+  }
+  .flow-arrow {
+    font-size: 24px; color: var(--mcd-yellow);
+    flex-shrink: 0; margin: 0 4px;
+    margin-bottom: 40px;
+  }
+
+  /* ===== 步骤详解页 ===== */
+  .step-detail {
+    display: flex; gap: 40px; align-items: flex-start;
+  }
+  .step-icon-large {
+    width: 120px; height: 120px;
+    background: linear-gradient(135deg, var(--mcd-red), #b71c1c);
+    border-radius: 24px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 56px; flex-shrink: 0;
+    box-shadow: 0 8px 24px rgba(218,41,28,0.3);
+  }
+  .step-info { flex: 1; }
+  .step-desc {
+    font-size: 17px; color: #555;
+    line-height: 1.8; margin-bottom: 24px;
+  }
+  .step-points { list-style: none; }
+  .step-points li {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px; color: var(--mcd-dark);
+    line-height: 1.6;
+  }
+  .step-points li:last-child { border-bottom: none; }
+  .step-points li::before {
+    content: '';
+    width: 8px; height: 8px;
+    background: var(--mcd-yellow);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+  .step-tag {
+    display: inline-block;
+    background: var(--mcd-yellow);
+    color: var(--mcd-dark);
+    font-size: 12px; font-weight: 700;
+    padding: 3px 10px; border-radius: 12px;
+    margin-bottom: 16px; letter-spacing: 1px;
+  }
+
+  /* ===== 注意事项 ===== */
+  .notice-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .notice-card {
+    background: #fff8f8;
+    border: 1px solid #ffd0cc;
+    border-left: 4px solid var(--mcd-red);
+    border-radius: 8px;
+    padding: 20px 24px;
+  }
+  .notice-card.yellow {
+    background: #fffdf0;
+    border-color: #ffe082;
+    border-left-color: var(--mcd-yellow);
+  }
+  .notice-card h4 {
+    font-size: 16px; font-weight: 700;
+    color: var(--mcd-dark); margin-bottom: 10px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .notice-card p {
+    font-size: 14px; color: #666; line-height: 1.7;
+  }
+
+  /* ===== 结束页 ===== */
+  .slide-end {
+    background: var(--mcd-dark);
+    justify-content: center; align-items: center;
+    position: relative; overflow: hidden;
+  }
+  .slide-end::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 6px; background: var(--mcd-yellow);
+  }
+  .end-content { text-align: center; z-index: 1; }
+  .end-check {
+    width: 100px; height: 100px;
+    background: var(--mcd-yellow);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 52px; margin: 0 auto 32px;
+    box-shadow: 0 8px 32px rgba(255,199,44,0.4);
+  }
+  .end-title {
+    font-size: 42px; font-weight: 700;
+    color: var(--mcd-white); margin-bottom: 16px;
+    letter-spacing: 3px;
+  }
+  .end-sub {
+    font-size: 18px; color: var(--mcd-yellow);
+    letter-spacing: 2px; margin-bottom: 48px;
+  }
+  .end-steps {
+    display: flex; gap: 16px; justify-content: center;
+    flex-wrap: wrap;
+  }
+  .end-step-badge {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,199,44,0.4);
+    color: rgba(255,255,255,0.8);
+    padding: 8px 18px; border-radius: 20px;
+    font-size: 13px; letter-spacing: 1px;
+  }
+
+  /* ===== 导航 ===== */
+  .nav {
+    position: fixed; bottom: 32px; left: 50%;
+    transform: translateX(-50%);
+    display: flex; align-items: center; gap: 16px;
+    z-index: 100;
+  }
+  .nav-btn {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white; padding: 10px 28px;
+    border-radius: 24px; cursor: pointer;
+    font-size: 14px; letter-spacing: 1px;
+    backdrop-filter: blur(8px);
+    transition: all 0.2s;
+  }
+  .nav-btn:hover { background: var(--mcd-yellow); color: var(--mcd-dark); border-color: var(--mcd-yellow); }
+  .nav-dots { display: flex; gap: 8px; }
+  .nav-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+    cursor: pointer; transition: all 0.2s;
+  }
+  .nav-dot.active { background: var(--mcd-yellow); width: 24px; border-radius: 4px; }
+
+  /* 底部品牌条 */
+  .brand-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--mcd-red) 50%, var(--mcd-yellow) 50%);
+    z-index: 200;
+  }
+</style>
+</head>
+<body>
+
+<!-- 品牌底条 -->
+<div class="brand-bar"></div>
+
+<div class="slides-container">
+
+  <!-- 第1页：封面 -->
+  <div class="slide slide-cover active" id="slide-1">
+    <div class="cover-deco"></div>
+    <div class="cover-deco2"></div>
+    <div class="cover-content">
+      <div class="cover-logo">M</div>
+      <div class="cover-title">设备贴码操作流程</div>
+      <div class="cover-subtitle">Device QR/Barcode Labeling Procedure</div>
+      <div class="cover-meta">麦当劳中国 · 门店数字化运营规范 · 2025</div>
+    </div>
+  </div>
+
+  <!-- 第2页：流程总览 -->
+  <div class="slide slide-content" id="slide-2">
+    <div class="slide-header">
+      <div class="page-num">2</div>
+      <h2>流程总览</h2>
+    </div>
+    <div class="slide-body">
+      <p style="font-size:16px;color:#888;margin-bottom:36px;letter-spacing:1px;">完整贴码操作共分为 6 个标准步骤，请严格按顺序执行</p>
+      <div class="flow-overview">
+        <div class="flow-step">
+          <div class="flow-step-icon">🔧</div>
+          <div class="flow-step-num">STEP 01</div>
+          <div class="flow-step-label">准备设备</div>
+        </div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">🖨️</div>
+          <div class="flow-step-num">STEP 02</div>
+          <div class="flow-step-label">打印标签</div>
+        </div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">🧹</div>
+          <div class="flow-step-num">STEP 03</div>
+          <div class="flow-step-label">清洁表面</div>
+        </div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">🏷️</div>
+          <div class="flow-step-num">STEP 04</div>
+          <div class="flow-step-label">贴码</div>
+        </div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">📱</div>
+          <div class="flow-step-num">STEP 05</div>
+          <div class="flow-step-label">扫码验证</div>
+        </div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">💻</div>
+          <div class="flow-step-num">STEP 06</div>
+          <div class="flow-step-label">录入系统</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第3页：步骤1+2 -->
+  <div class="slide slide-content" id="slide-3">
+    <div class="slide-header">
+      <div class="page-num">3</div>
+      <h2>步骤详解 · 准备设备 & 打印标签</h2>
+    </div>
+    <div class="slide-body" style="flex-direction:row;gap:40px;">
+      <div style="flex:1;border-right:2px solid #f0f0f0;padding-right:40px;">
+        <div class="step-tag">STEP 01</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">🔧</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">确认设备状态，准备贴码所需工具与材料。</div>
+            <ul class="step-points">
+              <li>核对设备编号与资产清单一致</li>
+              <li>确认设备已断电或处于安全状态</li>
+              <li>准备：标签纸、打印机、酒精棉片、刮板</li>
+              <li>检查标签打印机墨水/碳带充足</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div style="flex:1;">
+        <div class="step-tag">STEP 02</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">🖨️</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">按规范格式打印二维码或条码标签。</div>
+            <ul class="step-points">
+              <li>登录资产管理系统，生成设备唯一码</li>
+              <li>选择标准标签模板（尺寸：50×30mm）</li>
+              <li>打印后目视检查：清晰、无缺损、无污点</li>
+              <li>每台设备打印 2 张备用（1 张主贴 + 1 张备档）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第4页：步骤3+4 -->
+  <div class="slide slide-content" id="slide-4">
+    <div class="slide-header">
+      <div class="page-num">4</div>
+      <h2>步骤详解 · 清洁表面 & 贴码</h2>
+    </div>
+    <div class="slide-body" style="flex-direction:row;gap:40px;">
+      <div style="flex:1;border-right:2px solid #f0f0f0;padding-right:40px;">
+        <div class="step-tag">STEP 03</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">🧹</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">清洁贴码区域，确保标签粘贴牢固。</div>
+            <ul class="step-points">
+              <li>用酒精棉片擦拭贴码位置（正面右上角）</li>
+              <li>等待 30 秒，确保表面完全干燥</li>
+              <li>避免用手触摸清洁后的区域</li>
+              <li>油漆脱落或凹凸面需先修复再贴码</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div style="flex:1;">
+        <div class="step-tag">STEP 04</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">🏷️</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">将标签准确粘贴至指定位置。</div>
+            <ul class="step-points">
+              <li>撕开标签背纸，对准贴码区域边角</li>
+              <li>从一端向另一端平整粘贴，避免气泡</li>
+              <li>用刮板从中心向四周压实，排出气泡</li>
+              <li>确认标签四角完全贴合，无翘边</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第5页：步骤5+6 -->
+  <div class="slide slide-content" id="slide-5">
+    <div class="slide-header">
+      <div class="page-num">5</div>
+      <h2>步骤详解 · 扫码验证 & 录入系统</h2>
+    </div>
+    <div class="slide-body" style="flex-direction:row;gap:40px;">
+      <div style="flex:1;border-right:2px solid #f0f0f0;padding-right:40px;">
+        <div class="step-tag">STEP 05</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">📱</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">使用扫码设备验证标签可读性。</div>
+            <ul class="step-points">
+              <li>使用标准扫码枪或移动端 App 扫描</li>
+              <li>确认扫码结果与设备编号完全一致</li>
+              <li>扫码失败需重新打印并更换标签</li>
+              <li>连续扫码 3 次均成功方可进入下一步</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div style="flex:1;">
+        <div class="step-tag">STEP 06</div>
+        <div class="step-detail">
+          <div>
+            <div class="step-icon-large" style="width:80px;height:80px;font-size:36px;border-radius:16px;margin-bottom:16px;">💻</div>
+          </div>
+          <div class="step-info">
+            <div class="step-desc">将贴码信息录入资产管理系统，完成归档。</div>
+            <ul class="step-points">
+              <li>登录 FAMS 系统，找到对应设备记录</li>
+              <li>录入：贴码日期、操作人、标签编号</li>
+              <li>上传设备贴码照片（正面清晰可见标签）</li>
+              <li>提交审核，等待主管确认后流程完成</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第6页：注意事项 -->
+  <div class="slide slide-content" id="slide-6">
+    <div class="slide-header">
+      <div class="page-num">6</div>
+      <h2>注意事项 & 常见问题</h2>
+    </div>
+    <div class="slide-body">
+      <div class="notice-grid">
+        <div class="notice-card">
+          <h4>⚠️ 标签位置规范</h4>
+          <p>所有设备统一贴于正面右上角，距边缘 10mm。特殊设备（如嵌入式设备）贴于铭牌旁，不得遮挡散热孔或操作按钮。</p>
+        </div>
+        <div class="notice-card yellow">
+          <h4>💡 标签损坏处理</h4>
+          <p>发现标签破损、脱落或无法扫描，须立即补贴并在系统中更新记录。旧标签须完整撕除，不得叠贴。</p>
+        </div>
+        <div class="notice-card yellow">
+          <h4>💡 环境要求</h4>
+          <p>贴码操作须在温度 10–40°C、湿度 ≤80% 的环境下进行。高温、高湿或油污环境会影响标签粘性，需使用增强型标签。</p>
+        </div>
+        <div class="notice-card">
+          <h4>⚠️ 数据安全</h4>
+          <p>设备编号属于内部资产信息，禁止对外泄露。系统录入须使用个人账号，不得共用账号操作，操作日志将被记录留存。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第7页：结束页 -->
+  <div class="slide slide-end" id="slide-7">
+    <div class="cover-deco"></div>
+    <div class="cover-deco2"></div>
+    <div class="end-content">
+      <div class="end-check">✅</div>
+      <div class="end-title">操作流程完成</div>
+      <div class="end-sub">规范操作 · 精准管理 · 高效运营</div>
+      <div class="end-steps">
+        <span class="end-step-badge">✓ 准备设备</span>
+        <span class="end-step-badge">✓ 打印标签</span>
+        <span class="end-step-badge">✓ 清洁表面</span>
+        <span class="end-step-badge">✓ 贴码</span>
+        <span class="end-step-badge">✓ 扫码验证</span>
+        <span class="end-step-badge">✓ 录入系统</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- 导航 -->
+<div class="nav">
+  <button class="nav-btn" onclick="prevSlide()">← 上一页</button>
+  <div class="nav-dots" id="dots"></div>
+  <button class="nav-btn" onclick="nextSlide()">下一页 →</button>
+</div>
+
+<script>
+  const total = 7;
+  let current = 1;
+
+  const dotsEl = document.getElementById('dots');
+  for (let i = 1; i <= total; i++) {
+    const d = document.createElement('div');
+    d.className = 'nav-dot' + (i === 1 ? ' active' : '');
+    d.onclick = () => goTo(i);
+    dotsEl.appendChild(d);
+  }
+
+  function goTo(n) {
+    document.getElementById('slide-' + current).classList.remove('active');
+    dotsEl.children[current - 1].classList.remove('active');
+    current = Math.max(1, Math.min(total, n));
+    document.getElementById('slide-' + current).classList.add('active');
+    dotsEl.children[current - 1].classList.add('active');
+  }
+
+  function nextSlide() { goTo(current + 1); }
+  function prevSlide() { goTo(current - 1); }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') nextSlide();
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') prevSlide();
+  });
+</script>
+</body>
+</html>

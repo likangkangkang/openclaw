@@ -1,0 +1,30 @@
+{
+  "date": "2026-04-03",
+  "sources_fetched": ["HBR AI & Machine Learning", "HBR Technology & Analytics"],
+  "topics": [
+    {
+      "index": 1,
+      "title": "AI 正在消灭入门级岗位，产品团队该如何重建人才梯队？",
+      "core_point": "IBM 人力资源负责人揭示：AI 时代企业正在压缩初级职位，产品团队需重新设计人才培养路径而非依赖传统晋升阶梯。",
+      "source": "HBR · AI and the Entry-Level Job（2026-03）",
+      "type": "深度分析",
+      "original_url": "https://hbr.org/2026/03/ai-and-the-entry-level-job"
+    },
+    {
+      "index": 2,
+      "title": "Vibe Coding 时代：当非技术人员也能「说话造产品」，PM 的价值在哪里？",
+      "core_point": "Lovable 等 AI 原生平台让 99% 的非技术用户可以用自然语言构建应用，产品经理的核心价值正从「需求翻译」转向「判断力与品味」。",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99%（2026-02）",
+      "type": "趋势洞察",
+      "original_url": "https://store.hbr.org/product/lovable-vibe-coding-for-the-other-99/826220"
+    },
+    {
+      "index": 3,
+      "title": "AI 如何重塑 B2B 产品的商业模式：从 Fazeshift 的应收账款自动化看垂直 AI 产品机会",
+      "core_point": "Fazeshift 用 AI 颠覆了长期依赖电子表格和邮件的应收账款流程，揭示垂直行业 AI 产品的核心打法：找到「高频痛苦、低数字化」的业务场景。",
+      "source": "HBR · Fazeshift: AI for AR（2026-02）",
+      "type": "案例拆解",
+      "original_url": "https://store.hbr.org/product/fazeshift-ai-for-ar/826181"
+    }
+  ]
+}

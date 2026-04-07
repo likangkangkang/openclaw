@@ -1,0 +1,114 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-04-04T02:00:12Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": "14,187",
+      "stars_today": "3,047"
+    },
+    {
+      "rank": 2,
+      "repo": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": "23,324",
+      "stars_today": "1,852"
+    },
+    {
+      "rank": 3,
+      "repo": "siddharthvaddem/openscreen",
+      "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+      "stars": "18,240",
+      "stars_today": "2,771"
+    },
+    {
+      "rank": 4,
+      "repo": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "dmtrKovalenko/fff.nvim",
+      "description": "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS",
+      "stars": "3,275",
+      "stars_today": "750"
+    },
+    {
+      "rank": 6,
+      "repo": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": "78,542",
+      "stars_today": "1,192"
+    },
+    {
+      "rank": 8,
+      "repo": "vadimdemedes/ink",
+      "description": "🌈 React for interactive command-line apps",
+      "stars": "37,107",
+      "stars_today": "166"
+    },
+    {
+      "rank": 9,
+      "repo": "PostHog/posthog",
+      "description": "🦔 PostHog is an all-in-one developer platform for building successful products. Includes product analytics, session replay, feature flags, AI product assistant and more.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "paperswithbacktest/awesome-systematic-trading",
+      "description": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
+      "stars": "7,697",
+      "stars_today": "85"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": "14,187",
+      "why": "今日最热 AI coding agent 扩展工具，3047 stars/天，支持 agent teams 和 hooks，是 AI coding 领域的重要新工具"
+    },
+    {
+      "repo": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": "23,324",
+      "why": "开源 AI 平台，支持所有主流 LLM，今日新增 1852 staPT 的强力开源替代品"
+    },
+    {
+      "repo": "dmtrKovalenko/fff.nvim",
+      "description": "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS",
+      "stars": "3,275",
+      "why": "专为 AI agents 设计的文件搜索工具包，今日新增 750 stars，AI agent 工具链的重要组件"
+    },
+    {
+      "repo": "TradingAgents (from search)",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "N/A",
+      "why": "多 Agent LLM 金融交易框架，将 AI agent 技术应用于量化交易，是 LLM agent 实际落地的典型案例"
+    },
+    {
+      "repo": "AutoAgent (from search)",
+      "description": "AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework",
+      "stars": "N/A",
+      "why": "全自动零代码 LLM Agent 框架，降低 AI agent 开发门槛，近期有更新活动"
+    },
+    {
+      "repo": "Trae Agent (from search)",
+      "description": "Trae Agent is an LLM-based agent for general purpose software engineering tasks.",
+      "stars": "N/A",
+      "why": "通用软件工程 LLM agent，与 AI coding 趋势高度相关，近期活跃更新"
+    }
+  ]
+}

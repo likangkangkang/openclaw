@@ -1,0 +1,185 @@
+{
+  "timestamp": "1774658855",
+  "trending": [
+    {
+      "rank": 1,
+      "name": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": 12627,
+      "todayStars": 2821,
+      "language": "Python",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "rank": 2,
+      "name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 83041,
+      "todayStars": 1616,
+      "language": "Python",
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    {
+      "rank": 3,
+      "name": "SakanaAI/AI-Scientist-v2",
+      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "stars": 2859,
+      "todayStars": 143,
+      "language": "Python",
+      "url": "https://github.com/SakanaAI/AI-Scientist-v2"
+    },
+    {
+      "rank": 4,
+      "name": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": 24678,
+      "todayStars": 337,
+      "language": "Python",
+      "url": "https://github.com/microsoft/VibeVoice"
+    },
+    {
+      "rank": 5,
+      "name": "twentyhq/twenty",
+      "description": "Building a modern alternative to Salesforce, powered by the community.",
+      "stars": 42004,
+      "todayStars": 668,
+      "language": "TypeScript",
+      "url": "https://github.com/twentyhq/twenty"
+    },
+    {
+      "rank": 6,
+      "name": "datalab-to/chandra",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "stars": 7012,
+      "todayStars": 912,
+      "language": "Python",
+      "url": "https://github.com/datalab-to/chandra"
+    },
+    {
+      "rank": 7,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 118512,
+      "todayStars": 2752,
+      "language": "Shell",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 8,
+      "name": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": 19681,
+      "todayStars": 672,
+      "language": "TypeScript",
+      "url": "https://github.com/virattt/dexter"
+    },
+    {
+      "rank": 9,
+      "name": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": 13949,
+      "todayStars": 1411,
+      "language": "TypeScript",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode"
+    },
+    {
+      "rank": 10,
+      "name": "FreeCAD/FreeCAD",
+      "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D paramler.",
+      "stars": 29653,
+      "todayStars": 79,
+      "language": "C++",
+      "url": "https://github.com/FreeCAD/FreeCAD"
+    },
+    {
+      "rank": 11,
+      "name": "Vaibhavs10/insanely-fast-whisper",
+      "description": "Insanely fast Whisper - speech-to-text at scale",
+      "stars": 11867,
+      "todayStars": 1066,
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/Vaibhavs10/insanely-fast-whisper"
+    },
+    {
+      "rank": 12,
+      "name": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": 19131,
+      "todayStars": 547,
+      "language": "Python",
+      "url": "https://github.com/onyx-dot-app/onyx"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web",
+      "stars": 12627,
+      "todayStars": 2821,
+      "why": "今日最热 AI Agent 技能框架，单日 2821 星，专为 AI 编码助手设计的研究型 skill"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 118512,
+      "todayStars": 2752,
+      "why": "Agentic 开发方法论框架，单日 2752 星，支持 Claude Code/Cursor/Codex 等主流 AI 编码工具"
+    },
+    {
+      "name": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": 13949,
+      "todayStars": 1411,
+      "why": "Claude Code 多 Agent 编排框架，单日 1411 星，支持 team/swarm 并行任务分发"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 83041,
+      "todayStars": 1616,
+      "why": "实时换脸 AI 工具，单日 1616 星，AI 视觉生成领域持续热门"
+    },
+    {
+      "name": "Vaibhavs10/insanely-fast-whisper",
+      "description": "Insanely fast Whisper - speech-to-text at scale",
+      "stars": 11867,
+      "todayStars": 1066,
+      "why": "极速 Whisper 语音转文字，单日 1066 星，AI 语音处理工具"
+    },
+    {
+      "name": "datalab-to/chandra",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "stars": 7012,
+      "todayStars": 912,
+      "why": "强大的 OCR 模型，支持复杂表格/手写/表单识别，文档 AI 处理利器"
+    },
+    {
+      "name": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": 19681,
+      "todayStars": 672,
+      "why": "自主金融研究 Agent，深度分析财报和市场数据，垂直领域 AI Agent 典型案例"
+    },
+    {
+      "name": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": 19131,
+      "todayStars": 547,
+      "why": "开源 AI 平台，支持所有主流 LLM，企业级 AI Chat 解决方案"
+    },
+    {
+      "name": "microsoft/VibeVoice",
+      "description": "Open-Source Frontoice AI",
+      "stars": 24678,
+      "todayStars": 337,
+      "why": "微软开源前沿语音 AI，实时语音交互能力，适合构建语音 Agent"
+    },
+    {
+      "name": "SakanaAI/AI-Scientist-v2",
+      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "stars": 2859,
+      "todayStars": 143,
+      "why": "Sakana AI 自动化科学发现系统 v2，用 Agentic Tree Search 实现 workshop 级别论文生成"
+    }
+  ]
+}

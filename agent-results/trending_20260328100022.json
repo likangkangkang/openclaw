@@ -1,0 +1,114 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-28T02:00:22Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "12,727",
+      "stars_today": "2,821"
+    },
+    {
+      "rank": 2,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 3,
+      "repo": "SakanaAI/AI-Scientist-v2",
+      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "stars": "2,882",
+      "stars_today": "143"
+    },
+    {
+      "rank": 4,
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "twentyhq/twenty",
+      "description": "Building a modern alternative to Salesforce, powered by the community.",
+      "stars": "42,029",
+      "stars_today": "668"
+    },
+    {
+      "rank": 6,
+      "repo": "datalab-to/chandra",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "stars": "7,042",
+      "stars_today": "912"
+    },
+    {
+      "rank": 7,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": "19,708",
+      "stars_today": "672"
+    },
+    {
+      "rank": 9,
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "13,990",
+      "stars_today": "1,411"
+    },
+    {
+      "rank": 10,
+      "repo": "Vaibhavs10/insanely-fast-whisper",
+      "description": "Insanely fast Whisper - speech-to-text at blazing speed",
+      "stars": "11,888",
+      "stars_today": "1,066"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "12,727",
+      "why": "今日最热 AI agent 项目，2821 stars/天，结合多源信息检索与 LLM 合成，是典型的 agentic RAG 实践"
+    },
+    {
+      "repo": "SakanaAI/AI-Scientist-v2",
+      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "stars": "2,882",
+      "why": "Sakana AI 发布 AI 科学家 v2，通过 Agentic Tree Search 实现自动化科学发现，达到 workshop 级别质量"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "why": "agentic 技能框架 + 软件开发方法论，与 KK 系统的 skill 体系高度相关，值得深入研究"
+    },
+    {
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "13,990",
+      "why": "基于 Claude Code 的多 agent 编排框架，今日新增 1411 stars，团队协作模式与 KK 多 agent 系统理念一致"
+    },
+    {
+      "repo": "virattt/dexter",
+      "description": "An autonomous agent for deep financial research",
+      "stars": "19,708",
+      "why": "自主金融研究 agent，今日新增 672 stars，展示 LLM agent 在垂直领域（金融）的深度应用"
+    },
+    {
+      "repo": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": "N/A",
+      "why": "开源 AI 平台，支持所有主流 LLM，适合企业级 AI Chat 部署"
+    }
+  ]
+}

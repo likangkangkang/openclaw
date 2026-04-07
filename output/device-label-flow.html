@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备贴码流程</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+    background: #DA291C;
+}
+
+:root {
+    --red: #DA291C;
+    --yellow: #FFC72C;
+    --dark: #1A1A1A;
+    --white: #FFFFFF;
+    --red-dark: #B71C1C;
+    --yellow-dark: #E6A800;
+    --slide-padding: clamp(1.2rem, 4vw, 4rem);
+    --title-size: clamp(1.6rem, 4.5vw, 3.5rem);
+    --h3-size: clamp(0.85rem, 1.6vw, 1.2rem);
+    --body-size: clamp(0.7rem, 1.2vw, 0.9rem);
+    --small-size: clamp(0.6rem, 0.9vw, 0.78rem);
+}
+
+.slide {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: var(--red);
+    position: relative;
+}
+
+/* Background arch decoration */
+.slide::before {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140%;
+    height: 55%;
+    background: var(--yellow);
+    border-radius: 50% 50% 0 0;
+    z-index: 0;
+}
+
+/* === HEADER === */
+.header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: clamp(0.8rem, 2vw, 1.8rem) var(--slide-padding);
+    flex-shrink: 0;
+}
+
+.logo-m {
+    font-family: 'Bebas Neue', 'Noto Sans SC', sans-serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: var(--yellow);
+    line-height: 1;
+    text-shadow: 3px 3px 0 var(--red-dark);
+    letter-spacing: -0.02em;
+}
+
+.title-block {
+    text-align: center;
+    flex: 1;
+}
+
+.title-main {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 900;
+    font-size: var(--title-size);
+    color: var(--white);
+    line-height: 1.1;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.2);
+    letter-spacing: -0.01em;
+}
+
+.title-main em {
+    color: var(--yellow);
+    font-style: normal;
+}
+
+.title-sub {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: var(--body-size);
+    color: rgba(255,255,255,0.75);
+    margin-top: 0.3em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.badge-sop {
+    background: var(--yellow);
+    color: var(--dark);
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 900;
+    font-size: var(--small-size);
+    padding: 0.4em 0.9em;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 0 var(--yellow-dark);
+}
+
+/* === STEPS GRID === */
+.steps-grid {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: clamp(0.4rem, 1vw, 0.8rem);
+    padding: 0 var(--slide-padding) clamp(0.5rem, 1.5vw, 1.2rem);
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.step {
+    background: var(--white);
+    border-radius: clamp(8px, 1.2vw, 14px);
+    padding: clamp(0.7rem, 1.5vw, 1.4rem) clamp(0.6rem, 1.2vw, 1.1rem);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.15), 0 8px 20px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.step.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Yellow top bar */
+.step::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 5px;
+    background: var(--yellow);
+    border-radius: 14px 14px 0 0;
+}
+
+/* Step number circle */
+.step-num {
+    width: clamp(22px, 3vw, 32px);
+    height: clamp(22px, 3vw, 32px);
+    background: var(--red);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(0.75rem, 1.4vw, 1.1rem);
+    font-weight: 700;
+    margin-bottom: clamp(0.4rem, 0.8vh, 0.7rem);
+    flex-shrink: 0;
+    box-shadow: 1px 1px 0 var(--red-dark);
+}
+
+.step-icon {
+    font-size: clamp(1.3rem, 2.2vw, 2rem);
+    margin-bottom: clamp(0.3rem, 0.6vh, 0.6rem);
+    line-height: 1;
+}
+
+.step-name {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 900;
+    font-size: var(--h3-size);
+    color: var(--dark);
+    line-height: 1.3;
+    margin-bottom: clamp(0.3rem, 0.6vh, 0.6rem);
+}
+
+.step-divider {
+    width: 20px;
+    height: 3px;
+    background: var(--yellow);
+    border-radius: 2px;
+    margin-bottom: clamp(0.3rem, 0.6vh, 0.6rem);
+    flex-shrink: 0;
+}
+
+.step-details {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.2rem, 0.4vh, 0.4rem);
+    flex: 1;
+    overflow: hidden;
+}
+
+.step-details li {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: var(--body-size);
+    color: #555;
+    line-height: 1.4;
+    padding-left: 0.85em;
+    position: relative;
+}
+
+.step-details li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--red);
+    font-size: 0.7em;
+    top: 0.15em;
+}
+
+/* === FOOTER === */
+.footer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.5rem, 2vw, 2rem);
+    padding: clamp(0.4rem, 1vw, 0.8rem) var(--slide-padding);
+    flex-shrink: 0;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: var(--small-size);
+    color: var(--dark);
+    font-weight: 700;
+    opacity: 0.7;
+}
+
+.footer-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--red);
+}
+
+/* === RESPONSIVE === */
+@media (max-height: 650px) {
+    .step-details li:nth-child(n+3) { display: none; }
+}
+@media (max-height: 550px) {
+    .step-details { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .step { transition: none; opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="slide">
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo-m">M</div>
+        <div class="title-block">
+            <div class="title-main">设备<em>贴码</em>流程</div>
+            <div class="title-sub">Device Label Standard Operating Procedure</div>
+        </div>
+        <div class="badge-sop">SOP</div>
+    </div>
+
+    <!-- Steps -->
+    <div class="steps-grid">
+
+        <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-icon">📋</div>
+            <div class="step-name">领取设备<br>与标签</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>核对设备型号与数量</li>
+                <li>领取对应二维码标签</li>
+                <li>确认标签信息无误</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-icon">🔍</div>
+            <div class="step-name">设备外观<br>检查</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>检查设备外观完好</li>
+                <li>确认序列号可读</li>
+                <li>记录异常情况</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-icon">🧹</div>
+            <div class="step-name">清洁贴码<br>位置</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>酒精棉擦拭表面</li>
+                <li>等待完全干燥</li>
+                <li>确认无油污灰尘</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-icon">🏷️</div>
+            <div class="step-name">粘贴二维码<br>标签</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>按规定位置粘贴</li>
+                <li>平整无气泡褶皱</li>
+                <li>标签方向朝上</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="step-num">5</div>
+            <div class="step-icon">📱</div>
+            <div class="step-name">扫码验证<br>绑定</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>系统扫描二维码</li>
+                <li>确认设备信息匹配</li>
+                <li>完成系统绑定登记</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="step-num">6</div>
+            <div class="step-icon">✅</div>
+            <div class="step-name">完成确认<br>入库</div>
+            <div class="step-divider"></div>
+            <ul class="step-details">
+                <li>拍照存档留底</li>
+                <li>签字确认交接单</li>
+                <li>设备归位入库</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-item"><span class="footer-dot"></span>共 6 个步骤</div>
+        <div class="footer-item"><span class="footer-dot"></span>预计 5-10 分钟/台</div>
+        <div class="footer-item"><span class="footer-dot"></span>设备管理 SOP</div>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const steps = document.querySelectorAll('.step');
+    steps.forEach((step, i) => {
+        setTimeout(() => step.classList.add('visible'), 80 + i * 70);
+    });
+});
+</script>
+</body>
+</html>

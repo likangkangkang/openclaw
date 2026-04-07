@@ -1,0 +1,24 @@
+{
+  "date": "2026-03-21",
+  "sources": ["HBR AI & Machine Learning", "HBR Product Management", "HBR Digital Transformation", "Productboard Blog"],
+  "topics": [
+    {
+      "title": "AI 用多了会「脑子烧掉」？新研究揭示产品人的认知疲劳陷阱",
+      "core_insight": "HBR 最新研究发现，某些 AI 使用模式正在导致认知疲劳（Brain Fry），而另一些模式反而能减少倦怠——产品经理如何用对 AI 工具，比用多少更重要。",
+      "source": "Harvard Business Review · AI and Machine Learning（2026-03-05）",
+      "type": "干货整理"
+    },
+    {
+      "title": "AI 时代的初级岗位还有未来吗？IBM 人才战略给产品人的启示",
+      "core_insight": "IBM 首席人力资源官分享 AI 时代的人才策略：入门级岗位正在被重新定义，产品团队如何重构人才梯队、培养 AI 时代的新型产品人？",
+      "source": "Harvard Business Review · IBM 人才战略访谈（2026-03-13）",
+      "type": "实战案例"
+    },
+    {
+      "title": "一个人的 AI 公司：Vibe Coding 浪潮下，产品经理的角色会消失吗？",
+      "core_insight": "Base44 创始人一人用 AI 搭建了一个完整产品平台——当非技术人员也能「vibe coding」，产品经理的核心价值究竟在哪里？这是一道必须回答的灵魂拷问。",
+      "source": "Harvard Business Review · Base44 案例研究（2026-01-21）",
+      "type": "实战案例"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备贴码流程 v17</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  }
+  #deck {
+    position: relative;
+    width: 100vw;
+    height: 56.25vw;
+    max-height: 100vh;
+    max-width: calc(100vh * 16 / 9);
+    overflow: hidden;
+  }
+  .slide {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  .slide.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  #nav {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 100;
+  }
+  .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  .dot.active { background: #FFBC0D; }
+</style>
+</head>
+<body>
+<div id="deck">
+
+<div id="slide-1" class="slide" style="position:relative;width:100%;height:100%;background:#fff;overflow:hidden;">
+
+  <!-- 右侧图片区：CSS渐变 + 大M字母 -->
+  <div style="position:absolute;left:41.717%;top:-0.1%;width:58.333%;height:100.1%;background:linear-gradient(135deg,#2c2c2c 0%,#1a1a1a 50%,#3a3a3a 100%);display:flex;align-items:center;justify-content:center;">
+    <span style="font-size:200px;font-weight:900;color:#FFBC0D;font-family:'Arial Black',Arial,sans-serif;line-height:1;user-select:none;">M</span>
+  </div>
+
+  <!-- Logo区：左上角金色圆形背景+M字模拟 -->
+  <div style="position:absolute;left:4.563%;top:5.901%;width:5.392%;height:9.586%;display:flex;align-items:center;justify-content:center;">
+    <div style="width:100%;aspect-ratio:1;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;">
+      <span style="font-size:1.8em;font-weight:900;color:#fff;font-family:'Arial Black',Arial,sans-serif;line-height:1;">M</span>
+    </div>
+  </div>
+
+  <!-- 副标题行：McDonald's IT Operations -->
+  <div class="cover-tag" style="position:absolute;left:4.522%;top:36%;width:26.456%;height:5.04%;font-size:24pt;font-weight:bold;font-family:'Arial Black','Microsoft YaHei',sans-serif;color:#000;display:flex;align-items:center;">
+    McDonald's IT Operations
+  </div>
+
+  <!-- 主标题：中文项目名 -->
+  <div class="cover-title" style="position:absolute;left:4.141%;top:42%;width:40%;height:16.156%;font-size:clamp(40px,6vw,86px);font-weight:900;line-height:1;white-space:nowrap;font-family:'Arial Black','Microsoft YaHei',sans-serif;color:#000;display:flex;align-items:center;">
+    设备贴码流程
+  </div>
+
+  <!-- 分隔线：用金色渐变条模拟 -->
+  <div class="cover-line" style="position:absolute;left:3.932%;top:55%;width:38.981%;height:4.541%;background:linear-gradient(90deg,#FFBC0D 0%,#FFBD0E 60%,#e6a800 80%,#FFBC0D 100%);border-radius:2px;"></div>
+
+  <!-- 英文副标题 -->
+  <div class="cover-subtitle" style="position:absolute;left:4.141%;top:58%;width:30.503%;height:16.156%;font-size:48pt;font-weight:900;line-height:1;font-family:'Arial Black','Microsoft YaHei',sans-serif;color:#FFBD0E;display:flex;align-items:center;">
+    Device QR Code Labeling
+  </div>
+
+  <!-- 部门/年份 -->
+  <div class="cover-dept" style="position:absolute;left:4.628%;top:81.483%;width:23.44%;height:7.373%;font-size:18pt;font-family:Calibri,Arial,sans-serif;color:#878787;display:flex;align-items:center;">
+    IT Operations · 2026
+  </div>
+
+  <!-- 页码 -->
+  <div class="cover-pagenum" style="position:absolute;right:11.2%;bottom:7.3%;width:11.216324%;font-size:14pt;color:#878787;display:flex;align-items:center;justify-content:flex-end;">
+    1
+  </div>
+
+</div>
+
+<div id="slide-2" class="slide" style="position:relative;width:100%;height:100%;background:#ffffff;font-family:'PingFang SC','Microsoft YaHei',sans-serif;overflow:hidden;">
+
+  <!-- 内容区 -->
+  <div style="position:absolute;top:15%;left:4%;width:92%;height:78%;">
+
+    <!-- 标题区 height:12% -->
+    <div style="height:12%;display:flex;align-items:center;gap:14px;margin-bottom:2%;">
+      <div style="width:5px;height:100%;background:#FFBC0D;border-radius:3px;flex-shrink:0;"></div>
+      <span style="font-size:clamp(16px,2.2vw,28px);font-weight:700;color:#1a1a1a;letter-spacing:0.02em;">3 类设备需要贴码，覆盖全店所有终端</span>
+    </div>
+
+    <!-- 卡片区 height:85% -->
+    <div style="height:85%;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2.5%;">
+
+      <!-- 左侧英雄卡片：POS收银机 -->
+      <div style="background:#1a1a1a;border-radius:12px;padding:8% 8% 6%;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;">
+        <!-- 超大数字 -->
+        <div style="font-size:clamp(100px,14vw,180px);font-weight:900;color:#FFBC0D;line-height:1;margin-bottom:4%;">3</div>
+        <!-- 标签 -->
+        <div style="font-size:clamp(16px,1.8vw,24px);font-weight:700;color:#ffffff;margin-bottom:2%;">POS 收银机</div>
+        <!-- 描述 -->
+        <div style="font-size:clamp(11px,1vw,14px);color:#aaaaaa;line-height:1.5;">门店核心终端，每台必须贴码</div>
+      </div>
+
+      <!-- 右侧卡片1：自助点餐机 -->
+      <div style="background:#ffffff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;box-shadow:0 2px 16px rgba(0,0,0,0.07);padding:8% 8% 6%;display:flex;flex-direction:column;justify-content:flex-end;">
+        <div style="font-size:clamp(48px,6vw,80px);font-weight:900;color:#FFBC0D;line-height:1;margin-bottom:6%;">12</div>
+        <div style="font-size:clamp(14px,1.4vw,20px);font-weight:700;color:#1a1a1a;margin-bottom:3%;">自助点餐机</div>
+        <div style="font-size:clamp(11px,1vw,13px);color:#666666;line-height:1.5;">顾客自助下单终端<br>全部纳入贴码范围</div>
+      </div>
+
+      <!-- 右侧卡片2：KDS厨显 -->
+      <div style="background:#ffffff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;box-shadow:0 2px 16px rgba(0,0,0,0.07);padding:8% 8% 6%;display:flex;flex-direction:column;justify-content:flex-end;">
+        <div style="font-size:clamp(48px,6vw,80px);font-weight:900;color:#FFBC0D;line-height:1;margin-bottom:6%;">8</div>
+        <div style="font-size:clamp(14px,1.4vw,20px);font-weight:700;color:#1a1a1a;margin-bottom:3%;">KDS 厨显</div>
+        <div style="font-size:clamp(11px,1vw,13px);color:#666666;line-height:1.5;">厨房显示系统终端<br>后厨设备同步覆盖</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<div id="slide-3" class="slide" style="background:#FFFBF0;width:100%;height:100%;box-sizing:border-box;display:flex;flex-direction:column;padding:48px 56px;font-family:'PingFang SC','Microsoft YaHei',sans-serif;">
+
+  <!-- 标题栏 -->
+  <div style="display:flex;align-items:center;margin-bottom:40px;">
+    <div style="width:5px;height:36px;background:#FFBC0D;border-radius:3px;margin-right:16px;flex-shrink:0;"></div>
+    <h2 style="margin:0;font-size:22px;font-weight:700;color:#1a1a1a;letter-spacing:0.5px;">提前备好 5 样东西，操作一次成功</h2>
+  </div>
+
+  <!-- 内容区 -->
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:0;">
+
+    <!-- 上排 3 个卡片 -->
+    <div style="display:flex;gap:16px;margin-bottom:16px;">
+
+      <!-- 卡片 1 -->
+      <div style="flex:1;background:#fff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;padding:20px 20px 20px 16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:40px;height:40px;min-width:40px;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:700;">1</div>
+        <div>
+          <div style="font-size:16px;font-weight:700;color:#1a1a1a;margin-bottom:4px;">设备二维码贴纸</div>
+          <div style="font-size:13px;color:#666;line-height:1.5;">正确型号，与设备匹配</div>
+        </div>
+      </div>
+
+      <!-- 卡片 2 -->
+      <div style="flex:1;background:#fff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;padding:20px 20px 20px 16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:40px;height:40px;min-width:40px;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:700;">2</div>
+        <div>
+          <div style="font-size:16px;font-weight:700;color:#1a1a1a;margin-bottom:4px;">酒精棉片</div>
+          <div style="font-size:13px;color:#666;line-height:1.5;">清洁设备表面用</div>
+        </div>
+      </div>
+
+      <!-- 卡片 3 -->
+      <div style="flex:1;background:#fff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;padding:20px 20px 20px 16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:40px;height:40px;min-width:40px;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:700;">3</div>
+        <div>
+          <div style="font-size:16px;font-weight:700;color:#1a1a1a;margin-bottom:4px;">手机或平板</div>
+          <div style="font-size:13px;color:#666;line-height:1.5;">已登录贴码系统</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 下排 2 个卡片（居中） -->
+    <div style="display:flex;gap:16px;justify-content:center;">
+
+      <!-- 卡片 4 -->
+      <div style="width:calc(33.333% - 6px);background:#fff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;padding:20px 20px 20px 16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px;box-sizing:border-box;">
+        <div style="width:40px;height:40px;min-width:40px;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:700;">4</div>
+        <div>
+          <div style="font-size:16px;font-weight:700;color:#1a1a1a;margin-bottom:4px;">操作手册</div>
+          <div style="font-size:13px;color:#666;line-height:1.5;">本文档或纸质版</div>
+        </div>
+      </div>
+
+      <!-- 卡片 5 -->
+      <div style="width:calc(33.333% - 6px);background:#fff;border-left:6px solid #FFBC0D;border-radius:0 8px 8px 0;padding:20px 20px 20px 16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px;box-sizing:border-box;">
+        <div style="width:40px;height:40px;min-width:40px;background:#FFBC0D;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:700;">5</div>
+        <div>
+          <div style="font-size:16px;font-weight:700;color:#1a1a1a;margin-bottom:4px;">备用贴纸 ×2</div>
+          <div style="font-size:13px;color:#666;line-height:1.5;">防止贴错备用</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div id="slide-4" class="slide" style="background:#1a1a1a;padding:40px 48px;font-family:'PingFang SC','Microsoft YaHei',sans-serif;min-height:100%;box-sizing:border-box;">
+
+  <!-- 标题栏 -->
+  <div style="display:flex;align-items:center;margin-bottom:36px;">
+    <div style="width:5px;height:32px;background:#FFBC0D;border-radius:3px;margin-right:16px;flex-shrink:0;"></div>
+    <h2 style="color:#ffffff;font-size:22px;font-weight:700;margin:0;letter-spacing:0.5px;">4 步完成贴码，全程不超过 10 分钟</h2>
+  </div>
+
+  <!-- 步骤区域 -->
+  <div style="display:flex;align-items:stretch;gap:0;">
+
+    <!-- 步骤1 -->
+    <div style="flex:1;background:#2a2a2a;border-top:5px solid #FFE082;border-radius:8px;padding:20px 16px;position:relative;">
+      <div style="display:inline-block;background:#FFE082;color:#1a1a1a;font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px;">STEP 1</div>
+      <div style="color:#ffffff;font-size:16px;font-weight:700;margin-bottom:10px;line-height:1.4;">清洁设备表面</div>
+      <div style="color:#aaa;font-size:13px;line-height:1.6;">用酒精棉片擦拭贴码位置，等待 30 秒晾干</div>
+    </div>
+
+    <!-- 箭头1 -->
+    <div style="display:flex;align-items:center;padding:0 10px;color:#FFBC0D;font-size:24px;flex-shrink:0;">→</div>
+
+    <!-- 步骤2 -->
+    <div style="flex:1;background:#2a2a2a;border-top:5px solid #FFBC0D;border-radius:8px;padding:20px 16px;position:relative;">
+      <div style="display:inline-block;background:#FFBC0D;color:#1a1a1a;font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px;">STEP 2</div>
+      <div style="color:#ffffff;font-size:16px;font-weight:700;margin-bottom:10px;line-height:1.4;">扫描设备条码</div>
+      <div style="color:#aaa;font-size:13px;line-height:1.6;">打开贴码系统，扫描设备背面条码</div>
+    </div>
+
+    <!-- 箭头2 -->
+    <div style="display:flex;align-items:center;padding:0 10px;color:#FFBC0D;font-size:24px;flex-shrink:0;">→</div>
+
+    <!-- 步骤3 -->
+    <div style="flex:1;background:#2a2a2a;border-top:5px solid #FF8F00;border-radius:8px;padding:20px 16px;position:relative;">
+      <div style="display:inline-block;background:#FF8F00;color:#1a1a1a;font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px;">STEP 3</div>
+      <div style="color:#ffffff;font-size:16px;font-weight:700;margin-bottom:10px;line-height:1.4;">粘贴二维码</div>
+      <div style="color:#aaa;font-size:13px;line-height:1.6;">撕下贴纸，对准位置平整粘贴</div>
+    </div>
+
+    <!-- 箭头3 -->
+    <div style="display:flex;align-items:center;padding:0 10px;color:#FFBC0D;font-size:24px;flex-shrink:0;">→</div>
+
+    <!-- 步骤4 -->
+    <div style="flex:1;background:#333;border-top:5px solid #FFBC0D;border-radius:8px;padding:20px 16px;position:relative;box-shadow:0 0 18px rgba(255,188,13,0.25),0 0 6px rgba(255,188,13,0.15);">
+      <div style="display:inline-block;background:#FFBC0D;color:#1a1a1a;font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px;">STEP 4</div>
+      <div style="color:#ffffff;font-size:16px;font-weight:700;margin-bottom:10px;line-height:1.4;">系统录入确认</div>
+      <div style="color:#aaa;font-size:13px;line-height:1.6;">在系统中确认贴码完成，拍照存档</div>
+    </div>
+
+  </div>
+
+</div>
+
+<div id="slide-5" class="slide" style="background:#FFF5F5;width:100%;height:100%;box-sizing:border-box;padding:48px 56px;font-family:'PingFang SC','Microsoft YaHei',sans-serif;display:flex;flex-direction:column;gap:32px;">
+
+  <!-- 标题栏 -->
+  <div style="display:flex;align-items:center;gap:14px;">
+    <div style="width:5px;height:36px;background:#FFC72C;border-radius:3px;flex-shrink:0;"></div>
+    <h2 style="margin:0;font-size:22px;font-weight:700;color:#1a1a1a;letter-spacing:0.5px;">遇到问题别慌，3 种情况都有解法</h2>
+  </div>
+
+  <!-- 卡片区域 -->
+  <div style="display:flex;flex-direction:column;gap:16px;flex:1;">
+
+    <!-- 卡片 1：贴纸不粘 -->
+    <div style="display:flex;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+      <!-- 左半：问题 -->
+      <div style="flex:1;background:#fff;border-left:6px solid #DC0208;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">❌</span>
+          <span style="font-size:11px;color:#DC0208;font-weight:600;letter-spacing:0.5px;">问题</span>
+        </div>
+        <p style="margin:0;font-size:15px;font-weight:600;color:#333;line-height:1.5;">贴纸不粘</p>
+      </div>
+      <!-- 右半：解法 -->
+      <div style="flex:2;background:#f6ffed;border-left:6px solid #52c41a;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">✅</span>
+          <span style="font-size:11px;color:#52c41a;font-weight:600;letter-spacing:0.5px;">解法</span>
+        </div>
+        <p style="margin:0;font-size:14px;color:#333;line-height:1.6;">重新用酒精棉片清洁，等 30 秒再贴；若仍不粘，更换备用贴纸</p>
+      </div>
+    </div>
+
+    <!-- 卡片 2：扫码失败 -->
+    <div style="display:flex;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+      <div style="flex:1;background:#fff;border-left:6px solid #DC0208;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">❌</span>
+          <span style="font-size:11px;color:#DC0208;font-weight:600;letter-spacing:0.5px;">问题</span>
+        </div>
+        <p style="margin:0;font-size:15px;font-weight:600;color:#333;line-height:1.5;">扫码失败</p>
+      </div>
+      <div style="flex:2;background:#f6ffed;border-left:6px solid #52c41a;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">✅</span>
+          <span style="font-size:11px;color:#52c41a;font-weight:600;letter-spacing:0.5px;">解法</span>
+        </div>
+        <p style="margin:0;font-size:14px;color:#333;line-height:1.6;">检查网络连接，重启扫码应用；若仍失败，手动输入设备编号</p>
+      </div>
+    </div>
+
+    <!-- 卡片 3：系统无法录入 -->
+    <div style="display:flex;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+      <div style="flex:1;background:#fff;border-left:6px solid #DC0208;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">❌</span>
+          <span style="font-size:11px;color:#DC0208;font-weight:600;letter-spacing:0.5px;">问题</span>
+        </div>
+        <p style="margin:0;font-size:15px;font-weight:600;color:#333;line-height:1.5;">系统无法录入</p>
+      </div>
+      <div style="flex:2;background:#f6ffed;border-left:6px solid #52c41a;padding:16px 20px;display:flex;flex-direction:column;gap:6px;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="font-size:15px;">✅</span>
+          <span style="font-size:11px;color:#52c41a;font-weight:600;letter-spacing:0.5px;">解法</span>
+        </div>
+        <p style="margin:0;font-size:14px;color:#333;line-height:1.6;">截图保存，联系 IT 支持热线；记录设备编号，事后补录</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+<div id="nav">
+  <div class="dot active" onclick="goTo(0)"></div>
+  <div class="dot" onclick="goTo(1)"></div>
+  <div class="dot" onclick="goTo(2)"></div>
+  <div class="dot" onclick="goTo(3)"></div>
+  <div class="dot" onclick="goTo(4)"></div>
+</div>
+
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.dot');
+
+  function goTo(n) {
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
+    current = (n + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') goTo(current + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') goTo(current - 1);
+  });
+
+  // 确保第一张显示
+  slides[0].classList.add('active');
+</script>
+</body>
+</html>

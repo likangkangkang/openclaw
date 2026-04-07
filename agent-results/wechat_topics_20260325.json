@@ -1,0 +1,32 @@
+{
+  "date": "2026-03-25",
+  "generated_at": "2026-03-25T18:00:00+08:00",
+  "sources": [
+    "Deloitte Insights - Tech Trends 2026",
+    "Deloitte Insights - 2026 Global Human Capital Trends",
+    "HBR - How to Monetize Your Data"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "title": "AI Agent 落地失败率高达40%？产品经理必须知道的「重设计」法则",
+      "core_insight": "Deloitte Tech Trends 2026 揭示：仅11%的企业将AI Agent投入生产，Gartner预测40%的Agent项目将在2027年前失败——不是技术问题，而是企业在用AI自动化「坏流程」，而非重新设计运营模式。",
+      "source": "Deloitte Insights · Tech Trends 2026",
+      "type": "干货整理"
+    },
+    {
+      "id": 2,
+      "title": "从「人机协作」到「人机共生」：2026年产品团队的组织进化路线图",
+      "core_insight": "Deloitte 2026全球人力资本趋势报告指出，AI正在重塑组织结构，99%的IT领导者正在推进重大运营模式变革，产品团队需要从「管理人」转向「编排人机混合团队」，这对PM的角色定义带来根本性挑战。",
+      "source": "Deloitte Insights · 2026 Global Human Capital Trends",
+      "type": "实战案例"
+    },
+    {
+      "id": 3,
+      "title": "数据变现的三个关键问题：产品经理如何把数据资产转化为商业价值",
+      "core_insight": "HBR研究以环球音乐集团为案例，揭示数据货币化的核心框架：明确数据受众、选择变现路径（直接销售/间接赋能）、建立数据治理机制。对于做数据产品的PM来说，这是一套可直接复用的方法论。",
+      "source": "Harvard Business Review · How to Monetize Your Data（2025年11月）",
+      "type": "干货整理"
+    }
+  ]
+}

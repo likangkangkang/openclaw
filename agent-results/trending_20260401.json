@@ -1,0 +1,22 @@
+{
+  "date": "2026-04-01",
+  "trending": [
+    {"rank": 1, "name": "microsoft/VibeVoice", "description": "Open-Source Frontier Voice AI", "stars": "33.1k", "today": "+3863", "language": "Python"},
+    {"rank": 2, "name": "luongnv89/claude-howto", "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.", "stars": "12.9k", "today": "+2390", "language": "Python"},
+    {"rank": 3, "name": "NousResearch/hermes-agent", "description": "The agent that grows with you", "stars": "20.3k", "today": "+1907", "language": "Python"},
+    {"rank": 4, "name": "Yeachan-Heo/oh-my-claudecode", "description": "Teams-first Multi-agent orchestration for Claude Code", "stars": "19.0k", "today": "+1126", "language": "TypeScript"},
+    {"rank": 5, "name": "vas3k/TaxHacker", "description": "Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories", "stars": "3.7k", "today": "+318", "language": "TypeScript"},
+    {"rank": 6, "name": "OpenBMB/ChatDev", "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration", "stars": "N/A", "today": "N/A", "language": "N/A"},
+    {"rank": 7, "name": "obra/superpowers", "description": "An agentic skills framework & software development methodology that works.", "stars": "N/A", "today": "N/A", "language": "N/A"},
+    {"rank": 8, "name": "microsoft/agent-lightning", "description": "The absolute trainer to light up AI agents.", "stars": "N/A", "today": "N/A", "language": "N/A"},
+    {"rank": 9, "name": "Dimillian/Skills", "description": "My Codex Skills", "stars": "2.8k", "today": "+115", "language": "Shell"},
+    {"rank": 10, "name": "neovim/neovim", "description": "Vim-fork focused on extensibility and usability", "stars": "97.9k", "today": "+93", "language": "Vim Script"}
+  ],
+  "ai_trending": [
+    {"rank": 1, "name": "NousResearch/hermes-agent", "description": "The agent that grows with you", "stars": "20.3k", "today": "+1907", "language": "Python"},
+    {"rank": 2, "name": "Yeachan-Heo/oh-my-claudecode", "description": "Teams-first Multi-agent orchestration for Claude Code", "stars": "19.0k", "today": "+1126", "language": "TypeScript"},
+    {"rank": 3, "name": "obra/superpowers", "description": "An agentic skills framework & software development methodology that works.", "stars": "N/A", "today": "N/A", "language": "N/A"},
+    {"rank": 4, "name": "microsoft/agent-lightning", "description": "The absolute trainer to light up AI agents.", "stars": "N/A", "today": "N/A", "language": "N/A"},
+    {"rank": 5, "name": "OpenBMB/ChatDev", "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration", "stars": "N/A", "today": "N/A", "language": "N/A"}
+  ]
+}

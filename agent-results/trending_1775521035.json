@@ -1,0 +1,16 @@
+{
+  "timestamp": 1775521035,
+  "trending": [
+    {"rank": 1, "name": "abhigyanpatwari/GitNexus", "description": "GitNexus: The Zero-Server Code Intelligence Engine - a client-side knowledge graph creator that runs entirely in your browser. Drop in a GitHub repo or ZIP file, and get an interactive knowledge graph with a built in Graph RAG Agent.", "language": "TypeScript", "stars": "23,419", "today_stars": "857"},
+    {"rank": 2, "name": "google-ai-edge/gallery", "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.", "language": "Kotlin", "stars": "17,848", "today_stars": "1,107"},
+    {"rank": 3, "name": "google-ai-edge/LiteRT-LM", "description": "", "language": "C++", "stars": "2,000", "today_stars": "483"},
+    {"rank": 4, "name": "immich-app/immich", "description": "High performance self-hosted photo and video management solution.", "language": "TypeScript", "stars": "96,832", "today_stars": "152"},
+    {"rank": 5, "name": "KeygraphHQ/shannon", "description": "Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.", "language": "TypeScript", "stars": "36,496", "today_stars": "733"},
+    {"rank": 6, "name": "NousResearch/hermes-agent", "description": "The agent that grows with you", "language": "Python", "stars": "28,051", "today_stars": "1,574"},
+    {"rank": 7, "name": "tobi/qmd", "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local", "language": "TypeScript", "stars": "18,720", "today_stars": "394"},
+    {"rank": 8, "name": "TelegramMessenger/Telegram-iOS", "description": "Telegram-iOS", "language": "Swift", "stars": "8,310", "today_stars": "25"},
+    {"rank": 9, "name": "siddharthvaddem/openscreen", "description": "Create stunning demos for free. Open-source, no subscripo watermarks, and free for commercial use. An alternative to Screen Studio.", "language": "TypeScript", "stars": "23,949", "today_stars": "1,838"},
+    {"rank": 10, "name": "NVIDIA/personaplex", "description": "PersonaPlex code.", "language": "Python", "stars": "7,344", "today_stars": "295"}
+  ],
+  "ai_trending": []
+}

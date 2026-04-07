@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-03-30T01:29:33.000Z",
+  "trending_top10": [
+    {
+      "name": "luongnv89/claude-howto",
+      "desc": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "6,758",
+      "today_stars": "1,165"
+    },
+    {
+      "name": "microsoft/VibeVoice",
+      "desc": "Open-Source Frontier Voice AI",
+      "stars": "27,355",
+      "today_stars": "1,056"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "OpenBB-finance/OpenBB",
+      "desc": "Financial data platform for analysts, quants and AI agents.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "desc": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI, and injects relevant context back into future sessions.",
+      "stars": "42,610",
+      "today_stars": "373"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "15,374",
+      "today_stars": "1,308"
+    },
+    {
+      "name": "shareAI-lab/learn-claude-code",
+      "desc": "Bash is all you need - A nano claude code–like agent harness, built from 0 to 1",
+      "stars": "42,701",
+      "today_stars": "919"
+    },
+    {
+      "name": "fastfetch-cli/fastfetch",
+      "desc": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "moeru-ai/airi",
+      "desc": "Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds. Capable of realtime voice chat, Minecraft, Factorio playing.",
+      "stars": "36,361",
+      "today_stars": "224"
+    },
+    {
+      "name": "twentyhq/twenty",
+      "desc": "Building a modern alternative to Salesforce, powered by the community.",
+      "stars": "42,947",
+      "today_stars": "447"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "luongnv89/claude-howto",
+      "desc": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "6,758",
+      "today_stars": "1,165"
+    },
+    {
+      "name": "microsoft/VibeVoice",
+      "desc": "Open-Source Frontier Voice AI",
+      "stars": "27,355",
+      "today_stars": "1,056"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "OpenBB-finance/OpenBB",
+      "desc": "Financial data platform for analysts, quants and AI agents.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "desc": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI, and injects relevant context back into future sessions.",
+      "stars": "42,610",
+      "today_stars": "373"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "15,374",
+      "today_stars": "1,308"
+    },
+    {
+      "name": "shareAI-lab/learn-claude-code",
+      "desc": "Bash is all you need - A nano claude code–like agent harness, built from 0 to 1",
+      "stars": "42,701",
+      "today_stars": "919"
+    },
+    {
+      "name": "moeru-ai/airi",
+      "desc": "Self hosted, you-owned Grok Companion — realtime voice chat, Minecraft, Factorio playing. AI companion platform.",
+      "stars": "36,361",
+      "today_stars": "224"
+    }
+  ]
+}

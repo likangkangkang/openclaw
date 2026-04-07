@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-04-04T00:09:58Z",
+  "top10": [
+    {
+      "rank": 1,
+      "name": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": "14,084",
+      "today_stars": "3,047 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 2,
+      "name": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": "23,234",
+      "today_stars": "1,852 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "name": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": "14,107",
+      "today_stars": "916 stars today",
+      "language": "Python"
+    },
+    {
+      "rank": 4,
+      "name": "siddharthvaddem/openscreen",
+      "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+      "stars": "18,149",
+      "today_stars": "2,771 stars today",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 5,
+      "name": "dmtrKovalenko/fff.nvim",
+      "description": "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS",
+      "stars": "3,244",
+      "today_stars": "750 stars today",
+      "language": "Rust"
+    },
+    {
+      "rank": 6,
+      "name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": "157,171",
+      "today_stars": "375 stars today",
+      "language": "HTML"
+    },
+    {
+      "rank": 7,
+      "name": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": "78,492",
+      "today_stars": "1,192 stars today",
+      "language": "Python"
+    }
+  ],
+  "ai_projects": [
+    {
+      "name": "Yeachan-Heo/oh-my-codex",
+      "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+      "stars": "14,084",
+      "today_stars": "3,047 stars today",
+      "why_notable": "今日最热项目，为 OpenAI Codex CLI 提供插件系统，支持 hooks、agent 团队协作和 HUD 界面，AI 编程工具生态扩展方向的代表作"
+    },
+    {
+      "name": "onyx-dot-app/onyx",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "stars": "23,234",
+      "today_stars": "1,852 stars today",
+      "why_notable": "开源 AI 聊天平台，支持所有主流 LLM，今日新增近 2000 星，是企业级 AI 对话基础设施的有力竞争者"
+    },
+    {
+      "name": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation mo developed by Google Research for time-series forecasting.",
+      "stars": "14,107",
+      "today_stars": "916 stars today",
+      "why_notable": "Google Research 出品的时间序列基础模型，将大模型预训练范式引入时序预测领域，对金融/运维/IoT 场景有重要价值"
+    },
+    {
+      "name": "dmtrKovalenko/fff.nvim",
+      "description": "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS",
+      "stars": "3,244",
+      "today_stars": "750 stars today",
+      "why_notable": "专为 AI agent 设计的高性能文件搜索工具，Rust 实现，支持 Neovim/Node.js，是 AI coding agent 工具链的基础组件"
+    },
+    {
+      "name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community.",
+      "stars": "157,171",
+      "today_stars": "375 stars today",
+      "why_notable": "原 Awesome ChatGPT Prompts，已演进为开源 prompt 社区平台，支持自托管，是 prompt 工程领域的标杆资源库"
+    }
+  ]
+}

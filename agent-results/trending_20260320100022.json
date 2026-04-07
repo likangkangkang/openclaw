@@ -1,0 +1,126 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-20T02:00:22Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "99,352",
+      "stars_today": "3,494"
+    },
+    {
+      "rank": 2,
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "8,568",
+      "stars_today": "1,851"
+    },
+    {
+      "rank": 3,
+      "repo": "gsd-build/get-shit-done",
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "stars": "36,188",
+      "stars_today": "1,491"
+    },
+    {
+      "rank": 4,
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "stars": "33,720",
+      "stars_today": "1,448"
+    },
+    {
+      "rank": 5,
+      "repo": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "stars": "5,761",
+      "stars_today": "1,416"
+    },
+    {
+      "rank": 6,
+      "repo": "unslothai/unsloth",
+      "description": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+      "stars": "56,741",
+      "stars_today": "1,262"
+    },
+    {
+      "rank": 7,
+      "repo": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "7,070",
+      "stars_today": "965"
+    },
+    {
+      "rank": 8,
+      "repo": "louis-e/arnis",
+      "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+      "stars": "10,809",
+      "stars_today": "946"
+    },
+    {
+      "rank": 9,
+      "repo": "mobile-dev-inc/Maestro",
+      "description": "Painless E2E Automation for Mobile and Web",
+      "stars": "12,470",
+      "stars_today": "492"
+    },
+    {
+      "rank": 10,
+      "repo": "newton-physics/newton",
+      "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+      "stars": "3,237",
+      "stars_today": "346"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "99,352",
+      "why": "今日 trending 第一，3494 stars/天，是一个 agentic skills 框架，与 Claude Code 深度集成，代表 AI coding agent 方法论的主流方向"
+    },
+    {
+      "repo": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "stars": "7,070",
+      "why": "LangChain 出品的开源异步编程 Agent，965 stars/天，专注 AI coding agent 赛道，值得关注其架构设计"
+    },
+    {
+      "repo": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "stars": "8,568",
+      "why": "Claude Code 生态工具，1851 stars/天，可视化 Claude agent 运行状态，说明 Claude Code 生态正在快速扩展"
+    },
+    {
+      "repo": "gsd-build/get-shit-done",
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "stars": "36,188",
+      "why": "Claude Code 的 meta-prompting + spec-driven 开发系统，1491 stars/天，context engineering 方向的重要实践"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "103,000",
+      "why": "LLM + AI Agent + RAG 应用合集，覆盖 OpenAI/Anthropic/Gemini，103k stars，是了解 LLM agent 应用生态的最佳资源之一"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "33,300",
+      "why": "多 Agent LLM 金融交易框架，33k stars，Multi-Agent 协作在垂直领域的典型应用案例"
+    },
+    {
+      "repo": "Fosowl/agenticSeek",
+      "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
+      "stars": "25,600",
+      "why": "完全本地化的 Manus AI 替代品，无需 API 费用，自主 agent 可浏览网页和写代码，本地 AI agent 趋势的代表"
+    },
+    {
+      "repo": "datawhalechina/hello-agents",
+      "description": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": "28,800",
+      "why": "中文 AI agent 教程，28.8k stars，从零构建智能体，适合了解 agent 原理和实践"
+    }
+  ]
+}

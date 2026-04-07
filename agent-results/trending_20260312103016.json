@@ -1,0 +1,69 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-12T02:30:16Z",
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "stars": "30,379",
+      "stars_today": "6,167"
+    },
+    {
+      "rank": 2,
+      "repo": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "stars": "16,930",
+      "stars_today": "2,907"
+    },
+    {
+      "rank": 3,
+      "repo": "promptfoo/promptfoo",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.",
+      "stars": "12,613",
+      "stars_today": "718"
+    },
+    {
+      "rank": 4,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "78,189",
+      "stars_today": "1,483"
+    },
+    {
+      "rank": 5,
+      "repo": "fishaudio/fish-speech",
+      "description": "SOTA Open Source TTS",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "virattt/ai-hedge-fund",
+      "description": "An AI Hedge Fund Team",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "stars": "4,869",
+      "stars_today": "1,215"
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "5,337",
+      "stars_today": "1,234"
+    },
+    {
+      "rank": 9,
+      "repo": "AstrBotDevs/AstrBot",
+      "description": "Agentic IM Chatbot infrastructure that integrates lots of IM platforms, LLMs, plugins and AI feature.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    }
+  ]
+}

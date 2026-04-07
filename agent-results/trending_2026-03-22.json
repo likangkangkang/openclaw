@@ -1,0 +1,128 @@
+{
+  "date": "2026-03-22",
+  "timestamp": 1742608932000,
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "language": "Unknown",
+      "stars": "Unknown",
+      "today_stars": "Unknown"
+    },
+    {
+      "rank": 2,
+      "name": "systemd/systemd",
+      "description": "The systemd System and Service Manager",
+      "language": "C",
+      "stars": "Unknown",
+      "today_stars": "Unknown"
+    },
+    {
+      "rank": 3,
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": "33,387",
+      "today_stars": "39"
+    },
+    {
+      "rank": 4,
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "language": "TypeScript",
+      "stars": "6,869",
+      "today_stars": "2,032"
+    },
+    {
+      "rank": 5,
+      "name": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "language": "Java",
+      "stars": "7,916",
+      "today_stars": "950"
+    },
+    {
+      "rank": 6,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "language": "JavaScript",
+      "stars": "10,486",
+      "today_stars": "970"
+    },
+    {
+      "rank": 7,
+      "name": "protocolbuffers/protobuf",
+      "description": "Protocol Buffers - Google's data interchange format",
+      "language": "C++",
+      "stars": "Unknown",
+      "today_stars": "Unknown"
+    },
+    {
+      "rank": 8,
+      "name": "vllm-project/vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "language": "Python",
+      "stars": "3,521",
+      "today_stars": "71"
+    },
+    {
+      "rank": 9,
+      "name": "louis-e/arnis",
+      "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+      "language": "Unknown",
+      "stars": "Unknown",
+      "today_stars": "Unknown"
+    },
+    {
+      "rank": 10,
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "language": "Python",
+      "stars": "35,579",
+      "today_stars": "1,503"
+    }
+  ],
+  "ai_projects": [
+    {
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "why_notable": "爆炸性增长，今日新增 2,032 stars。离线 AI 工具集，结合生存场景，代表 AI 本地化/边缘部署的新趋势。"
+    },
+    {
+      "name": "jarrodwatts/claude-hud",
+      "de": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "why_notable": "今日新增 970 stars。Claude Code 生态工具，可视化 AI agent 运行状态，反映 AI coding agent 工具链的快速成熟。"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "why_notable": "今日新增 1,503 stars。多 agent LLM 金融交易框架，AI agent 在垂直领域（金融）的典型应用，热度极高。"
+    },
+    {
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "why_notable": "今日新增 428 stars。LangChain 出品的开源异步编程 agent，SWE-agent 赛道重要玩家，代表 AI 自动化编程的前沿。"
+    },
+    {
+      "name": "microsoft/apm",
+      "description": "Agent Package Manager",
+      "why_notable": "今日新增 54 stars。微软推出的 Agent Package Manager，标志着 AI agent 生态基础设施建设进入新阶段，类比 npm/pip 之于软件生态。"
+    },
+    {
+      "name": "simular-ai/Agent-S",
+      "description": "Agent S: an open agentic framework that uses computers like a human",
+      "why_notable": "开源计算机使用 agent 框架，让 AI 像人类一样操作电脑，GUI agent 赛道的重要开源项目。"
+    },
+    {
+      "name": "huggingface/skills",
+      "description": "Give your agents the power of the ng Face ecosystem",
+      "why_notable": "今日新增 74 stars。HuggingFace 官方 agent skills 库，为 AI agent 提供 HF 生态能力，agent 工具化的重要基础设施。"
+    },
+    {
+      "name": "anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "why_notable": "Anthropic 官方 Claude Code 插件目录，Claude Code 生态快速扩张的直接体现，AI coding agent 插件化趋势明显。"
+    }
+  ]
+}

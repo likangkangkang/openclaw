@@ -1,0 +1,31 @@
+{
+  "date": "2026-03-26",
+  "source_summary": "HBR Technology & AI (March 2026)",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI时代的初级岗位危机：企业该如何重塑人才培养路径？",
+      "core_point": "IBM人力资源负责人揭示：AI正在压缩初级岗位，企业必须重新设计从校招到成长的人才通道，否则将面临中层断层危机。",
+      "source": "HBR · AI and the Entry-Level Job (March 2026)",
+      "url": "https://hbr.org/2026/03/ai-and-the-entry-level-job"
+    },
+    {
+      "index": 2,
+      "type": "案例拆解",
+      "title": "一个人的AI公司：Vibe Coding如何让非技术创业者弯道超车？",
+      "core_point": "Base44创始人独自一人用生成式AI搭建产品平台并获得市场验证，揭示了AI工具正在重写「最小可行团队」的定义。",
+      "source": "HBR · Base44: A One-Person AI Company Picks a Path (Jan 2026)",
+      "url": "https://store.hbr.org/product/base44-a-one-person-ai-company-picks-a-path/826119"
+    },
+    {
+      "index": 3,
+      "type": "战略洞察",
+      "title": "联合利华的AI营销转型：当算法接管消费者洞察，品牌还剩什么？",
+      "core_point": "联合利华将AI与社交平台深度融合重塑营销体系，核心结论是：AI提升效率，但品牌价值观仍是人类不可外包的护城河。",
+      "source": "HBR · Unilever: Building for the Age of AI (Jan 2026)",
+      "url": "https://store.hbr.org/product/unilever-building-for-the-age-of-ai/526032"
+    }
+  ],
+  "generated_at": "2026-03-26T18:00:00+08:00"
+}

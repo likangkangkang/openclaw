@@ -1,0 +1,112 @@
+{
+  "timestamp": 1742693313,
+  "trending": [
+    {
+      "rank": 1,
+      "name": "affaan-m/everything-claude-code",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": "98,375",
+      "today_stars": "3,724"
+    },
+    {
+      "rank": 2,
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "37,447",
+      "today_stars": "1,051"
+    },
+    {
+      "rank": 3,
+      "name": "bytedance/deer-flow",
+      "description": "An open-source SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, skills and subagents.",
+      "stars": "35,635",
+      "today_stars": "1,690"
+    },
+    {
+      "rank": 4,
+      "name": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "stars": "19,995",
+      "today_stars": "1,787"
+    },
+    {
+      "rank": 5,
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, a self-contained, offline survival computer packed with critical tools, knowledge, and AI.",
+      "stars": "10,360",
+      "today_stars": "2,300"
+    },
+    {
+      "rank": 6,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows context usage, active tools, running agents, and todo progress.",
+      "stars": "11,287",
+      "today_stars": "834"
+    },
+    {
+      "rank": 7,
+      "name": "jamwithai/production-agentic-rag-course",
+      "description": "Production-grade agentic RAG course.",
+      "stars": "4,804",
+      "today_stars": "237"
+    },
+    {
+      "rank": 8,
+      "name": "vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "rank": 9,
+      "name": "browser-use/browser-use",
+      "description": "Make websites accessible for AI agents. Automate tasks online with ease.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "rank": 10,
+      "name": "systemd/systemd",
+      "description": "The systemd System and Service Manager.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    }
+  ],
+  "ai_trending": [
+    {
+      "rank": 1,
+      "name": "affaan-m/everything-claude-code",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": "98,375",
+      "today_stars": "3,724"
+    },
+    {
+      "rank": 2,
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "37,447",
+      "today_stars": "1,051"
+    },
+    {
+      "rank": 3,
+      "name": "bytedance/deer-flow",
+      "description": "An open-source SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, skills and subagents.",
+      "stars": "35,635",
+      "today_stars": "1,690"
+    },
+    {
+      "rank": 4,
+      "name": "vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "rank": 5,
+      "name": "browser-use/browser-use",
+      "description": "Make websites accessible for AI agents. Automate tasks online with ease.",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    }
+  ]
+}

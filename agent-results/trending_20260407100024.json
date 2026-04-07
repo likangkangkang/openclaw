@@ -1,0 +1,120 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-04-07T02:00:24.000Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "siddharthvaddem/openscreen",
+      "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+      "stars": "24,067",
+      "stars_today": "1,838"
+    },
+    {
+      "rank": 2,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "28,218",
+      "stars_today": "1,574"
+    },
+    {
+      "rank": 3,
+      "repo": "google-ai-edge/gallery",
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "stars": "17,906",
+      "stars_today": "1,107"
+    },
+    {
+      "rank": 4,
+      "repo": "abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine - client-side knowledge graph creator that runs entirely in your browser. Drop in a GitHub repo or ZIP file, and get an interactive knowledge graph with a built-in Graph RAG Agent.",
+      "stars": "23,508",
+      "stars_today": "857"
+    },
+    {
+      "rank": 5,
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "36,574",
+      "stars_today": "733"
+    },
+    {
+      "rank": 6,
+      "repo": "tobi/qmd",
+      "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+      "stars": "18,786",
+      "stars_today": "394"
+    },
+    {
+      "rank": 7,
+      "repo": "google-ai-edge/LiteRT-LM",
+      "description": "LiteRT-LM: on-device LLM inference runtime by Google AI Edge",
+      "stars": "2,040",
+      "stars_today": "483"
+    },
+    {
+      "rank": 8,
+      "repo": "NVIDIA/personaplex",
+      "description": "PersonaPlex code.",
+      "stars": "7,374",
+      "stars_today": "295"
+    },
+    {
+      "rank": 9,
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": "96,892",
+      "stars_today": "152"
+    },
+    {
+      "rank": 10,
+      "repo": "TelegramMessenger/Telegram-iOS",
+      "description": "Telegram-iOS",
+      "stars": "8,319",
+      "stars_today": "25"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you - a general-purpose AI agent framework by NousResearch",
+      "stars": "28,218",
+      "why": "今日新增 1,574 stars，增速极快。NousResearch 出品的 AI agent 框架，定位为可成长的通用 agent，与 Claude 等模型深度集成，值得重点关注"
+    },
+    {
+      "repo": "abhigyanpatwari/GitNexus",
+      "description": "Zero-Server Code Intelligence Engine - client-side knowledge graph + Graph RAG Agent for code exploration",
+      "stars": "23,508",
+      "why": "内置 Graph RAG Agent，完全在浏览器端运行，无需服务器。代码智能分析 + AI agent 结合的创新方案，今日 857 stars"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "description": "Autonomous white-box AI pentester for web applications and APIs",
+      "stars": "36,574",
+      "why": "自主 AI 安全测试 agent，能分析源码、识别攻击向量并执行真实漏洞验证。AI agent 在安全领域的重要应用，今日 733 stars"
+    },
+    {
+      "repo": "google-ai-edge/gallery",
+      "description": "Gallery showcasing on-device ML/GenAI use cases with local model inference",
+      "stars": "17,906",
+      "why": "Google AI Edge 官方项目，展示端侧 ML/GenAI 用例，支持本地运行模型。今日 1,107 stars，端侧 AI 趋势的重要信号"
+    },
+    {
+      "repo": "google-ai-edge/LiteRT-LM",
+      "description": "On-device LLM inference runtime by Google AI Edge",
+      "stars": "2,040",
+      "why": "Google 推出的端侧 LLM 推理运行时，今日 483 stars。与 gallery 配套，代表 Google 在端侧 AI 的重大布局"
+    },
+    {
+      "repo": "TradingAgents (from search)",
+      "description": "Multi-Agents LLM Financial Trading Framework",
+      "stars": "N/A",
+      "why": "多 agent LLM 金融交易框架，LLM agent 在垂直领域（金融）的典型应用案例"
+    },
+    {
+      "repo": "AutoAgent (from search)",
+      "description": "Fully-Automated and Zero-Code LLM Agent Framework",
+      "stars": "N/A",
+      "why": "零代码全自动 LLM agent 框架，降低 AI agent 使用门槛，符合 AI coding 趋势"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "agent": "content-editor",
+  "fail_rate": 0.33,
+  "sample_size": 6,
+  "triggered_at": "2026-04-07T07:35:44.060964",
+  "recent_failures": [
+    {
+      "task": "补推今日文章+修复cron路径",
+      "result": "rework",
+      "note": "cron payload未写死配置文件路径，连续3天推送失败；补推时发现文章重复（4/5已发）",
+      "root_cause": null
+    },
+    {
+      "task": "修复封面文字靠左",
+      "result": "rework",
+      "note": "封面HTML模板文字未设置居中，需重新生成上传更新草稿",
+      "root_cause": null
+    }
+  ]
+}

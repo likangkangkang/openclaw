@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #888; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .slide {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    background: #FFFFFF;
+    font-family: Arial, 'Microsoft YaHei', sans-serif;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <!-- Topbar（已内嵌，勿修改） -->
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAACcQAAAAlCAYAAABm83jJAAAAAXNSR0IArs4c6QAAAHhlWElmTU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAIdpAAQAAAABAAAATgAAAAAAAAB9AAAAAQAAAH0AAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAACcSgAwAEAAAAAQAAACUAAAAAHfyS6gAAAAlwSFlzAAATOQAAEzkBj8JWAQAADWxJREFUeAHt3V2MnFUZB/DnzG5b2t0ClRpIqxIhCkqjFwKiJTEIpdhACoYgRkNQQqoxRG4MEW96ReJ3iKIWuRLF2BCRQCstH0IMAmoo0aBIQquhkBAJUruzS9nuHJ9dvIIKXTsfOzO/Sd68s7vvez5+52Sv/nlOqfctr+FDgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgT6XKDR5+M3fAIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgMCcgEGcjECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgMBACAjEDcQymgQBAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQICMTZAwQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECAwEAICcQOxjCZBgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgJx9gABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIDISAQNxALKNJECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgIBAnD1AgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgMhIBA3EMtoEgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECAgEGcPECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgMBACAjEDcQymgQBAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABAgQIjEbU32IgQIAAAQIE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" style="position:absolute; left:0; top:0; width:100%; height:2.59%; object-fit:fill; z-index:10;">
+
+  <!-- Action Title：实际案例：MCP方案输出 -->
+  <div style="position:absolute; left:2.75%; top:4%; width:94.51%; display:flex; align-items:center; gap:12px;">
+    <div style="width:6px; min-width:6px; height:2.5em; background:#FFBC0D; border-radius:3px; flex-shrink:0;"></div>
+    <div style="font-size:30pt; font-weight:900; color:#1a1a1a; line-height:1.2; font-family:'Arial Black','Microsoft YaHei',sans-serif;">实际案例：MCP方案输出</div>
+  </div>
+
+  <!-- 内容区：<style>
+  .grid-img { cursor: zoom-in; transition: opacity 0.15s; }
+  .grid-img:hover { opacity: 0.85; }
+  #lightbox {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.85); z-index: 9999;
+    align-items: flex-start; justify-content: center;
+    cursor: zoom-out; overflow-y: auto; padding: 40px 0;
+  }
+  #lightbox.active { display: flex; }
+  #lightbox img {
+    width: calc(1280px * 2 / 3); max-width: 90vw;
+    height: auto; object-fit: contain; border-radius: 4px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6); cursor: zoom-out; flex-shrink: 0;
+  }
+</style>
+<div style="display:flex; gap:3%; height:100%; align-items:stretch;">
+  <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;">
+    <img class="grid-img" src="素材/维修MCP.png" style="max-width:100%; max-height:85%; object-fit:contain; border-radius:6px;" onclick="document.getElementById('lightbox').classList.add('active'); document.getElementById('lb-img').src=this.src;">
+    <div style="font-size:16pt; font-weight:700; color:#1a1a1a; font-family:'Arial Black','Microsoft YaHei',sans-serif;">维修 MCP</div>
+  </div>
+  <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;">
+    <img class="grid-img" src="素材/保养MCP.png" style="max-width:100%; max-height:85%; object-fit:contain; border-radius:6px;" onclick="document.getElementById('lightbox').classList.add('active'); document.getElementById('lb-img').src=this.src;">
+    <div style="font-size:16pt; font-weight:700; color:#1a1a1a; font-family:'Arial Black','Microsoft YaHei',sans-serif;">保养 MCP</div>
+  </div>
+</div>
+<div id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lb-img" src="" alt="放大图">
+</div> — 替换为对应 mode 的 HTML 片段 -->
+  <div style="position:absolute; left:2.7%; top:24%; width:94.6%; height:66%;">
+    <style>
+  .grid-img { cursor: zoom-in; transition: opacity 0.15s; }
+  .grid-img:hover { opacity: 0.85; }
+  .scroll-window {
+    height: 480px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-radius: 6px;
+  }
+  .scroll-window::-webkit-scrollbar { width: 4px; }
+  .scroll-window::-webkit-scrollbar-track { background: #f0f0f0; border-radius: 2px; }
+  .scroll-window::-webkit-scrollbar-thumb { background: #FFBC0D; border-radius: 2px; }
+  #lightbox {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.85); z-index: 9999;
+    align-items: flex-start; justify-content: center;
+    cursor: zoom-out; overflow-y: auto; padding: 40px 0;
+  }
+  #lightbox.active { display: flex; }
+  #lightbox img {
+    width: calc(1280px * 2 / 3); max-width: 90vw;
+    height: auto; object-fit: contain; border-radius: 4px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6); cursor: zoom-out; flex-shrink: 0;
+  }
+</style>
+<div style="display:flex; gap:3%; height:100%; align-items:flex-start;">
+  <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+    <div style="font-size:16pt; font-weight:700; color:#1a1a1a; font-family:'Arial Black','Microsoft YaHei',sans-serif;">维修 MCP</div>
+    <div class="scroll-window">
+      <img class="grid-img" src="素材/维修MCP.png" style="width:100%; height:auto; border-radius:6px; display:block;" onclick="document.getElementById('lightbox').classList.add('active'); document.getElementById('lb-img').src=this.src;">
+    </div>
+  </div>
+  <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+    <div style="font-size:16pt; font-weight:700; color:#1a1a1a; font-family:'Arial Black','Microsoft YaHei',sans-serif;">保养 MCP</div>
+    <div class="scroll-window">
+      <img class="grid-img" src="素材/保养MCP.png" style="width:100%; height:auto; border-radius:6px; display:block;" onclick="document.getElementById('lightbox').classList.add('active'); document.getElementById('lb-img').src=this.src;">
+    </div>
+  </div>
+</div>
+<div id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lb-img" src="" alt="放大图">
+</div>
+  </div>
+
+  <!-- 页码：06 / 10 -->
+  <div style="position:absolute; left:88.784%; top:92.685%; width:11.216%; height:5.324%; font-size:12px; color:#000000; display:flex; align-items:center; justify-content:flex-end; font-family:Arial,sans-serif;">06 / 10</div>
+
+</div>
+</body>
+</html>

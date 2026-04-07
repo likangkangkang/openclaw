@@ -1,0 +1,120 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-04-01T02:00:27Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": "33,220",
+      "stars_today": "3,863"
+    },
+    {
+      "rank": 2,
+      "repo": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": "13,229",
+      "stars_today": "2,390"
+    },
+    {
+      "rank": 3,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "20,432",
+      "stars_today": "1,907"
+    },
+    {
+      "rank": 4,
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "19,182",
+      "stars_today": "1,126"
+    },
+    {
+      "rank": 5,
+      "repo": "vas3k/TaxHacker",
+      "description": "Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories",
+      "stars": "3,760",
+      "stars_today": "318"
+    },
+    {
+      "rank": 6,
+      "repo": "Dimillian/Skills",
+      "description": "My Codex Skills",
+      "stars": "2,881",
+      "stars_today": "115"
+    },
+    {
+      "rank": 7,
+      "repo": "neovim/neovim",
+      "description": "Vim-fork focused on extensibility and usability",
+      "stars": "97,954",
+      "stars_today": "93"
+    },
+    {
+      "rank": 8,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "practice made claude perfect",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 9,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "microsoft/agent-lightning",
+      "description": "The absolute trainer to light up AI agents.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "20,432",
+      "why": "NousResearch 出品的通用 AI agent 框架，今日新增 1,907 stars，增长迅猛，值得关注"
+    },
+    {
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": "19,182",
+      "why": "基于 Claude Code 的多 agent 编排框架，团队协作场景，与 KK 系统高度相关"
+    },
+    {
+      "repo": "microsoft/agent-lightning",
+      "description": "The absolute trainer to light up AI agents.",
+      "stars": "N/A",
+      "why": "微软出品的 AI agent 训练框架，微软在 agent 领域持续发力"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "Multi-Agents LLM Financial Trading Framework",
+      "stars": "45,200",
+      "why": "多 agent LLM 金融交易框架，45k stars，LLM agent 在垂直领域的典型应用"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "104,000",
+      "why": "涵盖 OpenAI、Anthropic、Gemini 的 LLM + RAG + Agent 应用合集，104k stars，资源丰富"
+    },
+    {
+      "repo": "bytedance/trae-agent",
+      "description": "Trae Agent is an LLM-based agent for general purpose software engineering tasks.",
+      "stars": "11,200",
+      "why": "字节跳动出品的通用软件工程 LLM agent，AI coding 赛道重要玩家"
+    },
+    {
+      "repo": "datawhalechina/hello-agents",
+      "description": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": "32,600",
+      "why": "中文 agent 教程，32k stars，昨日更新，适合学习 agent 原理"
+    }
+  ]
+}

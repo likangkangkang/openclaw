@@ -1,0 +1,122 @@
+{
+  "timestamp": "2026-03-20T08:18:00+08:00",
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "language": "Java",
+      "stars": "5,568",
+      "today_stars": "1,416"
+    },
+    {
+      "rank": 2,
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "language": "Python",
+      "stars": "7,016",
+      "today_stars": "965"
+    },
+    {
+      "rank": 3,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": "99,135",
+      "today_stars": "3,494"
+    },
+    {
+      "rank": 4,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "language": "JavaScript",
+      "stars": "8,476",
+      "today_stars": "1,851"
+    },
+    {
+      "rank": 5,
+      "name": "unslothai/unsloth",
+      "description": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+      "language": "Python",
+      "stars": "56,687",
+      "today_stars": "1,262"
+    },
+    {
+      "rank": 6,
+      "name": "mobile-dev-inc/Maestro",
+      "description": "Painless E2E Automation for Mobile and Web",
+      "language": "Kotlin",
+      "stars": "12,421",
+      "today_stars": "492"
+    },
+    {
+      "rank": 7,
+      "name": "newton-physics/newton",
+      "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+      "language": "Python",
+      "stars": "3,217",
+      "today_stars": "346"
+    },
+    {
+      "rank": 8,
+      "name": "louis-e/arnis",
+      "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+      "language": "Rust",
+      "stars": "10,736",
+      "today_stars": "946"
+    },
+    {
+      "rank": 9,
+      "name": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "language": "Unknown",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "rank": 10,
+      "name": "gsd-build/get-shit-done",
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "language": "JavaScript",
+      "stars": "36,072",
+      "today_stars": "1,491"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
+      "language": "Python",
+      "stars": "7,016",
+      "today_stars": "965"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": "99,135",
+      "today_stars": "3,494"
+    },
+    {
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "language": "JavaScript",
+      "stars": "8,476",
+      "today_stars": "1,851"
+    },
+    {
+      "name": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "language": "TypeScript",
+      "stars": "33,588",
+      "today_stars": "1,448"
+    },
+    {
+      "name": "opendataloader-project/opendataloader-pdf",
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "language": "Java",
+      "stars": "5,568",
+      "today_stars": "1,416"
+    }
+  ]
+}

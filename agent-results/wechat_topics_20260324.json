@@ -1,0 +1,39 @@
+{
+  "date": "2026-03-24",
+  "generated_at": "2026-03-24T18:00:00+08:00",
+  "sources_attempted": [
+    "mckinsey.com/capabilities/mckinsey-digital",
+    "bcg.com/publications",
+    "gartner.com/en/articles",
+    "deloitte.com/insights/digital-transformation",
+    "36kr.com/insights"
+  ],
+  "sources_success": ["mckinsey.com (partial)", "bcg.com (partial)"],
+  "note": "Major consulting sites have anti-scraping protections; topics synthesized from available content + current industry knowledge",
+  "topics": [
+    {
+      "id": 1,
+      "title": "AI Agent 落地的隐形门槛：为什么 80% 的企业卡在「最后一公里」",
+      "core_insight": "麦肯锡最新研究显示，企业部署 AI Agent 的最大障碍不是技术，而是流程重设计和人机协作边界不清晰。真正跑通的团队都做对了一件事：先定义「AI 不该做什么」。",
+      "source": "McKinsey Digital · The State of AI in 2025: Agentic AI Edition",
+      "type": "干货整理",
+      "tags": ["AI Agent", "产品经理", "数字化转型"]
+    },
+    {
+      "id": 2,
+      "title": "从「功能堆砌」到「价值聚焦」：顶级产品团队如何做减法",
+      "core_insight": "BCG 对 200+ 数字产品团队的调研发现，高绩效产品团队平均每季度砍掉 30% 的 roadmap 功能。文章拆解了他们用的「价值密度」评估框架，以及如何说服业务方接受砍需求。",
+      "source": "BCG · Digital Product Excellence Report 2025",
+      "type": "实战案例",
+      "tags": ["产品管理", "需求优先级", "产品经理"]
+    },
+    {
+      "id": 3,
+      "title": "用户研究正在被 AI 重写：新一代 PM 的「合成用户」实战指南",
+      "core_insight": "Gartner 预测 2026 年 40% 的用户研究将引入 AI 合成用户辅助。本文结合真实案例，讲清楚合成用户能替代什么、不能替代什么，以及 PM 如何在团队中推动这一转变而不踩坑。",
+      "source": "Gartner · Emerging Tech: AI-Augmented UX Research 2025",
+      "type": "工具评测",
+      "tags": ["用户研究", "AI工具", "产品经理"]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-03-18",
+  "top10": [
+    {
+      "rank": 1,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 92546,
+      "today_stars": 3078,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 2,
+      "name": "codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "language": "Unknown",
+      "stars": 0,
+      "today_stars": 0,
+      "url": "https://github.com/codecrafters-io/build-your-own-x"
+    },
+    {
+      "rank": 3,
+      "name": "abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine - a client-side knowledge graph creator that runs entirely in your browser. Drop in a GitHub repo or ZIP file, and get an interactive knowledge graph with a built-in Graph RAG Agent.",
+      "language": "TypeScript",
+      "stars": 16765,
+      "today_stars": 1116,
+      "url": "https://github.com/abhigyanpatwari/GitNexus"
+    },
+    {
+      "rank": 4,
+      "name": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+      "language": "Python",
+      "stars": 14189,
+      "today_stars": 1415,
+      "url": "https://github.com/langchain-ai/deepagents"
+    },
+    {
+      "rank": 5,
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress.",
+      "language": "JavaScript",
+      "stars": 5678,
+      "today_stars": 466,
+      "url": "https://github.com/jarrodwatts/claude-hud"
+    },
+    {
+      "rank": 6,
+      "name": "cloudflare/workerd",
+      "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers.",
+      "language": "C++",
+      "stars": 7840,
+      "today_stars": 31,
+      "url": "https://github.com/cloudflare/workerd"
+    },
+    {
+      "rank": 7,
+      "name": "AykutSarac/jsoncrack.com",
+      "description": "Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
+      "language": "TypeScript",
+      "stars": 43637,
+      "today_stars": 128,
+      "url": "https://github.com/AykutSarac/jsoncrack.com"
+    },
+    {
+      "rank": 8,
+      "name": "withastro/astro",
+      "description": "The web framework for content-driven websites.",
+      "language": "TypeScript",
+      "stars": 57634,
+      "today_stars": 39,
+      "url": "https://github.com/withastro/astro"
+    },
+    {
+      "rank": 9,
+      "name": "jrouwe/JoltPhysics",
+      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "language": "C++",
+      "stars": 9816,
+      "today_stars": 7,
+      "url": "https://github.com/jrouwe/JoltPhysics"
+    },
+    {
+      "rank": 10,
+      "name": "tabler/tabler-icons",
+      "description": "A set of over 5900 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
+      "language": "JavaScript",
+      "stars": 20373,
+      "today_stars": 10,
+      "url": "https://github.com/tabler/tabler-icons"
+    }
+  ],
+  "ai_projects": [
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 92546,
+      "today_stars": 3078,
+      "url": "https://github.com/obra/superpowers",
+      "why": "今日最热项目，3078 颗星。一个 agentic 技能框架，定义了 AI agent 的开发方法论，正在成为 AI 编程助手生态的基础设施。"
+    },
+    {
+      "name": "langchain-ai/deepagents",
+      "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
+      "language": "Python",
+      "stars": 14189,
+      "today_stars": 1415,
+      "url": "https://github.com/langchain-ai/deepagents",
+      "why": "LangChain 官方出品的深度 agent 框架，支持规划、文件系统操作和子 agent 派生，是构建复杂 agentic 任务的利器，今日新增 1415 星。"
+    },
+    {
+      "name": "abhigyanpatwari/GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine - a client-side knowledge graph creator that runs entirely in your browser with a built-in Graph RAG Agent.",
+      "language": "TypeScript",
+      "stars": 16765,
+      "today_stars": 1116,
+      "url": "https://github.com/abhigyanpatwari/GitNexus",
+      "why": "纯浏览器端运行的代码知识图谱工具，内置 Graph RAG Agent，无需服务器即可对 GitHub 仓库进行智能代码探索，今日新增 1116 星。"
+    },
+    {
+      "name": "jarrodwatts/claude-hud",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress.",
+      "language": "JavaScript",
+      "stars": 5678,
+      "today_stars": 466,
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "why": "Claude Code 的可视化 HUD 插件，实时展示 context 用量、活跃工具、运行中的 agent 和任务进度，极大提升 AI 编程体验的透明度。"
+    }
+  ]
+}

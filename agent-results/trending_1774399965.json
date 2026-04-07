@@ -1,0 +1,167 @@
+{
+  "timestamp": "2026-03-25T00:52:45.000Z",
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "bytedance/deer-flow",
+      "description": "An open-source SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": "43,239",
+      "today_stars": "4,346",
+      "language": "Python"
+    },
+    {
+      "rank": 2,
+      "name": "FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "stars": "24,802",
+      "today_stars": "3,006",
+      "language": "Python"
+    },
+    {
+      "rank": 3,
+      "name": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "stars": "15,329",
+      "today_stars": "2,513",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 4,
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "40,851",
+      "today_stars": "1,760",
+      "language": "Python"
+    },
+    {
+      "rank": 5,
+      "name": "ruvnet/ruflo",
+      "description": "The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems.",
+      "stars": "25,093",
+      "today_stars": "1,397",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 6,
+      "name": "pascalorg/editor",
+      "description": "A TypeScript-based editor project",
+      "stars": "5,210",
+      "today_stars": "1,449",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 7,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "12,538",
+      "today_stars": "1,278",
+      "language": "Python"
+    },
+    {
+      "rank": 8,
+      "name": "supermemoryai/supermemory",
+      "description": "Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.",
+      "stars": "18,541",
+      "today_stars": "344",
+      "language": "TypeScript"
+    },
+    {
+      "rank": 9,
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": "33,984",
+      "today_stars": "104",
+      "language": "Go"
+    },
+    {
+      "rank": 10,
+      "name": "mvanhorn/last30days-skill",
+      on": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": "5,556",
+      "today_stars": "209",
+      "language": "Python"
+    }
+  ],
+  "ai_trending": [
+    {
+      "rank": 1,
+      "name": "bytedance/deer-flow",
+      "description": "An open-source SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, skill, subagents and message gateway.",
+      "stars": "43,239",
+      "today_stars": "4,346",
+      "why_notable": "字节跳动开源的 SuperAgent 框架，今日新增 4346 星，是今日增长最快的项目。支持多 agent 协作、沙箱执行、记忆管理，是当前最热门的 AI Agent 基础设施之一。"
+    },
+    {
+      "rank": 2,
+      "name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "40,851",
+      "today_stars": "1,760",
+      "why_notable": "多 Agent LLM 金融交易框架，将 AI Agent 应用于量化交易领域，今日新增 1760 星，显示 AI+金融 赛道持续火热。"
+    },
+    {
+      "rank": 3,
+      "name": "ruvnet/ruflo",
+      "description": "The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows.",
+      "stars": "25,093",
+      "today_stars": "1,397",
+      "why_notable": "专为 Claude 设计的 Agent 编排平台，支持多 agent 群体智能、RAG 集成和 Claude Code 原生集成，今日新增 1397 星。"
+    },
+    {
+      "rank": 4,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "12,538",
+      "today_stars": "1,278",
+      "why_notable": "NousResearch 出品的自适应 AI Agent，强调随用户成长进化，今日新增 1278 星，代表 personalized AI agent 方向。"
+    },
+    {
+      "rank": 5,
+      "name": "supermemoryai/supermemory",
+      "description": "Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.",
+      "stars": "18,541",
+      "today_stars": "344",
+      "why_notable": "AI 时代的记忆引擎，为 AI Agent 提供高性能、可扩展的记忆 API，是 Agent 基础设施的重要组件。"
+    },
+    {
+      "rank": 6,
+      "name": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web.",
+      "stars": "5,556",
+      "today_stars": "209",
+      "why_notable": "Agent Skill 形式的多源信息研究工具，整合 Reddit/X/YouTube/HN 等平台，代表 Agent 技能生态的发展趋势。"
+    },
+    {
+      "rank": 7,
+      "name": "plastic-labs/honcho",
+      "description": "Memory library for building stateful agents",
+      "stars": "1,037",
+      "today_stars": "95",
+      "why_notable": "专为有状态 Agent 设计的记忆库，解决 Agent 持久化记忆问题，是 Agent 开发的基础设施工具。"
+    },
+    {
+      "rank": 8,
+      "name": "hsliuping/TradingAgents-CN",
+      "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+      "stars": "N/A",
+      "today_stars": "N/A",
+      "why_notable": "TradingAgents 的中文增强版，针对中国金融市场优化，体现 AI Agent 在垂直领域的本地化落地。"
+    },
+    {
+      "rank": 9,
+      "name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems.",
+      "stars": "N/A",
+      "today_stars": "N/A",
+      "why_notable": "专注于 Context Engineering 的 Agent Skills 集合，涵盖多 agent 架构和生产级 agent 系统，是 Agent 工程化实践的参考资源。"
+    },
+    {
+      "rank": 10,
+      "name": "browser-use/browser-use",
+      "description": "Make websites accessible fents. Automate tasks online with ease.",
+      "stars": "N/A",
+      "today_stars": "N/A",
+      "why_notable": "让 AI Agent 能够操控浏览器完成网页任务，是 Web Agent 领域的重要工具，持续在 Python trending 榜单出现。"
+    }
+  ]
+}

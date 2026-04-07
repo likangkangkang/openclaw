@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备贴码流程 - McDonald's IT</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; font-family: Calibri, Arial, sans-serif; background: #000; }
+
+.deck { width: 100%; height: 100vh; position: relative; }
+.slide {
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 100vh;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.4s ease;
+  overflow: hidden;
+}
+.slide.active { opacity: 1; pointer-events: all; }
+
+/* ── COVER SLIDE ── */
+#slide-1 { background: #fff; }
+.cover-right-img {
+  position: absolute;
+  left: 41.717%; top: -0.1%; width: 58.333%; height: 100.1%;
+  object-fit: cover;
+}
+.cover-logo {
+  position: absolute;
+  left: 4.563%; top: 5.901%; width: 5.392%; height: 9.586%;
+  object-fit: contain;
+}
+.cover-tag {
+  position: absolute;
+  left: 4.522%; top: 31.948%; width: 26.456%; height: 5.04%;
+  font-size: 24pt; font-weight: bold;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  color: #000; display: flex; align-items: center;
+}
+.cover-title {
+  position: absolute;
+  left: 4.141%; top: 38.756%; width: 44.087%; height: 16.156%;
+  font-size: 72pt; font-weight: 900; line-height: 1;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  color: #000; display: flex; align-items: center;
+}
+.cover-line {
+  position: absolute;
+  left: 3.932%; top: 50.1%; width: 38.981%; height: 4.541%;
+  object-fit: fill;
+}
+.cover-subtitle {
+  position: absolute;
+  left: 4.141%; top: 53.456%; width: 30.503%; height: 16.156%;
+  font-size: 48pt; font-weight: 900; line-height: 1;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  color: #FFBD0E; display: flex; align-items: center;
+}
+.cover-dept {
+  position: absolute;
+  left: 4.628%; top: 81.483%; width: 23.44%; height: 7.373%;
+  font-size: 18pt; font-family: Calibri, Arial, sans-serif;
+  color: #878787; display: flex; align-items: center;
+}
+.cover-pagenum {
+  position: absolute;
+  left: 88.784%; top: 92.685%; width: 11.216%; height: 5.324%;
+  font-size: 14pt; color: #878787; text-align: right;
+  display: flex; align-items: center; justify-content: flex-end;
+}
+
+/* ── CONTENT SLIDES ── */
+.content-slide { background: #fff; }
+.top-bar { position: absolute; left: 0; top: 0; width: 100%; height: 2.59%; background: #FFBC0D; z-index: 10; }
+.top-bar-css {
+  position: absolute;
+  left: 0; top: 0; width: 100%; height: 2.59%;
+  background: #FFBC0D;
+}
+.slide-title {
+  position: absolute;
+  left: 2.75%; top: 3%; width: 94.51%;
+  font-size: 1.6vh; font-weight: 900;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  color: #000; line-height: 1.2;
+}
+.content-area {
+  position: absolute;
+  left: 2.75%; top: 15.35%; width: 94.51%; height: 76.64%;
+  display: flex; align-items: center;
+}
+.slide-pagenum {
+  position: absolute;
+  left: 88.78%; top: 92.69%; width: 11.22%; height: 5.32%;
+  font-size: 14pt; color: #878787; text-align: right;
+  display: flex; align-items: center; justify-content: flex-end;
+}
+
+/* ── CARDS ── */
+.cards-3 {
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+  gap: 3%; width: 100%; height: 85%;
+}
+.card {
+  background: #F5F5F5; border-radius: 8px;
+  padding: 8% 6%; display: flex; flex-direction: column;
+  justify-content: center; align-items: flex-start;
+}
+.card-icon { font-size: 48pt; margin-bottom: 4%; }
+.card-num {
+  font-size: 80pt; font-weight: 900; color: #FFBC0D;
+  font-family: "Arial Black", Arial, sans-serif;
+  line-height: 1; margin-bottom: 2%;
+}
+.card-label {
+  font-size: 18pt; font-weight: bold; color: #000;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  margin-bottom: 3%;
+}
+.card-desc { font-size: 13pt; color: #878787; line-height: 1.5; }
+
+/* ── CHECKLIST ── */
+.checklist { display: flex; flex-direction: column; gap: 5%; width: 100%; height: 85%; justify-content: center; }
+.check-item {
+  display: flex; align-items: center; gap: 4%;
+  background: #F5F5F5; border-radius: 8px; padding: 4% 5%;
+}
+.check-num {
+  font-size: 80pt; font-weight: 900; color: #FFBC0D;
+  font-family: "Arial Black", Arial, sans-serif;
+  line-height: 1; min-width: 12%;
+}
+.check-content { flex: 1; }
+.check-title {
+  font-size: 20pt; font-weight: bold; color: #000;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  margin-bottom: 1%;
+}
+.check-desc { font-size: 13pt; color: #878787; line-height: 1.5; }
+
+/* ── FLOW STEPS ── */
+.flow-steps {
+  display: flex; align-items: center; gap: 0;
+  width: 100%; height: 75%; justify-content: center;
+}
+.step-card {
+  background: #F5F5F5; border-radius: 8px;
+  padding: 5% 3%; display: flex; flex-direction: column;
+  align-items: center; text-align: center;
+  flex: 1; height: 100%;
+  justify-content: center;
+}
+.step-num {
+  font-size: 100pt; font-weight: 900; color: #FFBC0D;
+  font-family: "Arial Black", Arial, sans-serif;
+  line-height: 1; margin-bottom: 4%;
+}
+.step-icon { font-size: 36pt; margin-bottom: 4%; }
+.step-label {
+  font-size: 16pt; font-weight: bold; color: #000;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  margin-bottom: 3%;
+}
+.step-desc { font-size: 11pt; color: #878787; line-height: 1.5; }
+.step-arrow {
+  font-size: 36pt; color: #FFBC0D; padding: 0 1%;
+  flex-shrink: 0;
+}
+
+/* ── PROBLEM TABLE ── */
+.prob-table { display: flex; flex-direction: column; gap: 3%; width: 100%; height: 85%; justify-content: center; }
+.prob-row {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 3%; flex: 1;
+}
+.prob-cell {
+  background: #F5F5F5; border-radius: 8px;
+  padding: 4% 5%; display: flex; flex-direction: column; justify-content: center;
+}
+.prob-header {
+  font-size: 13pt; font-weight: bold; color: #878787;
+  text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2%;
+}
+.prob-title {
+  font-size: 17pt; font-weight: bold; color: #000;
+  font-family: "Arial Black", "Microsoft YaHei", sans-serif;
+  margin-bottom: 2%;
+}
+.prob-desc { font-size: 12pt; color: #878787; line-height: 1.5; }
+.sol-cell { background: #FFBC0D; }
+.sol-cell .prob-header { color: rgba(0,0,0,0.5); }
+.sol-cell .prob-title { color: #000; }
+.sol-cell .prob-desc { color: rgba(0,0,0,0.7); }
+
+/* ── DONE SLIDE ── */
+.done-content {
+  display: flex; flex-direction: column; align-items: flex-start;
+  width: 100%; height: 85%; justify-content: center; gap: 4%;
+}
+.done-check-list { display: flex; flex-direction: column; gap: 3%; width: 70%; }
+.done-item {
+  display: flex; align-items: center; gap: 3%;
+  padding: 3% 4%; background: #F5F5F5; border-radius: 8px;
+}
+.done-icon { font-size: 28pt; }
+.done-text { font-size: 16pt; color: #000; font-family: "Microsoft YaHei", Arial, sans-serif; }
+.done-badge {
+  position: absolute;
+  right: 5%; top: 50%; transform: translateY(-50%);
+  width: 22%; aspect-ratio: 1;
+  background: #FFBC0D; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.done-badge-icon { font-size: 60pt; }
+.done-badge-text { font-size: 14pt; font-weight: bold; color: #000; font-family: "Arial Black", sans-serif; }
+
+/* ── ANIMATIONS ── */
+.anim { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.slide.active .anim { opacity: 1; transform: translateY(0); }
+.anim:nth-child(1) { transition-delay: 0.1s; }
+.anim:nth-child(2) { transition-delay: 0.2s; }
+.anim:nth-child(3) { transition-delay: 0.3s; }
+.anim:nth-child(4) { transition-delay: 0.4s; }
+.anim:nth-child(5) { transition-delay: 0.5s; }
+.anim:nth-child(6) { transition-delay: 0.6s; }
+
+/* nav dots */
+.nav-dots {
+  position: fixed; bottom: 2%; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 8px; z-index: 100;
+}
+.dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #ccc; cursor: pointer; transition: background 0.3s;
+}
+.dot.active { background: #FFBC0D; }
+
+/* ── COVER V7 ── */
+#slide-1 { background: #25282A; }
+.cover-v7-right-img { position: absolute; left: 36.82%; top: 14.54%; width: 63.18%; height: 71.18%; background: linear-gradient(135deg, #1a1a1a 0%, #333 40%, #2a2a2a 100%); }
+.cover-v7-right-overlay { position: absolute; left: 36.82%; top: 14.54%; width: 63.18%; height: 71.18%; background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,188,13,0.03) 20px, rgba(255,188,13,0.03) 21px); }
+.cover-v7-num { position: absolute; left: 1%; top: 15.81%; width: 35%; height: 31.41%; display: flex; align-items: center; justify-content: center; font-size: 100pt; font-weight: 900; color: #FFBC0D; font-family: "Arial Black", "Microsoft YaHei", sans-serif; }
+.cover-v7-title { position: absolute; left: 2.5%; top: 45.2%; width: 33%; height: 15%; display: flex; align-items: center; justify-content: center; font-size: 40pt; font-weight: 900; color: #fff; font-family: "Arial Black", "Microsoft YaHei", sans-serif; text-align: center; }
+.cover-v7-subtitle { position: absolute; left: 2.5%; top: 58%; width: 33%; height: 8%; display: flex; align-items: center; justify-content: center; font-size: 16pt; color: #fff; font-family: Calibri, Arial, sans-serif; text-align: center; opacity: 0.8; }
+.cover-v7-dept { position: absolute; left: 4%; top: 82%; font-size: 13pt; color: #878787; font-family: Calibri, Arial, sans-serif; }
+.cover-v7-year { position: absolute; left: 4%; top: 88%; font-size: 11pt; color: #878787; font-family: Calibri, Arial, sans-serif; }
+.cover-v7-l-rt { position: absolute; left: 92.53%; top: 17.28%; width: 4.13%; height: 9.42%; border-top: 4px solid #FFBD07; border-right: 4px solid #FFBD07; }
+.cover-v7-l-lb { position: absolute; left: 39.86%; top: 73.3%; width: 4.13%; height: 9.42%; border-bottom: 4px solid #FFBD07; border-left: 4px solid #FFBD07; }
+</style>
+</head>
+<body>
+<div class="deck">
+
+<!-- SLIDE 1: COVER -->
+<div class="slide active" id="slide-1">
+  <div class="cover-v7-right-img"></div>
+  <div class="cover-v7-right-overlay"></div>
+  <div class="cover-v7-l-rt"></div>
+  <div class="cover-v7-l-lb"></div>
+  <div class="cover-v7-num anim"># 01</div>
+  <div class="cover-v7-title anim">设备贴码流程</div>
+  <div class="cover-v7-subtitle anim">Device QR Code Labeling</div>
+  <div class="cover-v7-dept anim">McDonald's IT Operations</div>
+  <div class="cover-v7-year anim">IT Department · 2026</div>
+  <div class="cover-pagenum" style="color:#878787;">01</div>
+</div>
+
+<!-- SLIDE 2: WHY -->
+<div class="slide content-slide" id="slide-2">
+  <div class="top-bar"></div>
+  <div class="slide-title anim">统一设备标识，让资产管理效率提升 80%</div>
+  <div class="content-area">
+    <div class="cards-3">
+      <div class="card anim">
+        <div class="card-icon">🔍</div>
+        <div class="card-num">3×</div>
+        <div class="card-label">快速定位</div>
+        <div class="card-desc">扫码即知设备位置与状态，定位速度提升 3 倍，告别手工台账</div>
+      </div>
+      <div class="card anim">
+        <div class="card-icon">✅</div>
+        <div class="card-num">0</div>
+        <div class="card-label">减少错误</div>
+        <div class="card-desc">唯一标识码杜绝设备混淆，错误录入率降至零，数据准确可信</div>
+      </div>
+      <div class="card anim">
+        <div class="card-icon">📊</div>
+        <div class="card-num">100%</div>
+        <div class="card-label">数字化追踪</div>
+        <div class="card-desc">全生命周期数字化管理，维修记录、位置变更实时同步系统</div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-pagenum">02</div>
+</div>
+
+<!-- SLIDE 3: PREPARATION -->
+<div class="slide content-slide" id="slide-3">
+  <div class="top-bar"></div>
+  <div class="slide-title anim">开始前，确认这 3 件事</div>
+  <div class="content-area">
+    <div class="checklist">
+      <div class="check-item anim">
+        <div class="check-num">1</div>
+        <div class="check-content">
+          <div class="check-title">设备就绪</div>
+          <div class="check-desc">确认设备已关机或处于待机状态，清洁贴码位置表面，确保无灰尘油污</div>
+        </div>
+      </div>
+      <div class="check-item anim">
+        <div class="check-num">2</div>
+        <div class="check-content">
+          <div class="check-title">标签打印</div>
+          <div class="check-desc">在标签打印系统中生成对应设备的 QR Code 标签，确认打印清晰无损</div>
+        </div>
+      </div>
+      <div class="check-item anim">
+        <div class="check-num">3</div>
+        <div class="check-content">
+          <div class="check-title">系统登录</div>
+          <div class="check-desc">登录资产管理系统（ITAM），确认账号权限正常，网络连接稳定</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-pagenum">03</div>
+</div>
+
+<!-- SLIDE 4: STEPS -->
+<div class="slide content-slide" id="slide-4">
+  <div class="top-bar"></div>
+  <div class="slide-title anim">4 步完成设备贴码</div>
+  <div class="content-area">
+    <div class="flow-steps">
+      <div class="step-card anim">
+        <div class="step-num">1</div>
+        <div class="step-icon">📱</div>
+        <div class="step-label">扫描设备</div>
+        <div class="step-desc">用手持扫描枪读取设备原有序列号或条码</div>
+      </div>
+      <div class="step-arrow anim">›</div>
+      <div class="step-card anim">
+        <div class="step-num">2</div>
+        <div class="step-icon">🖨️</div>
+        <div class="step-label">打印标签</div>
+        <div class="step-desc">系统自动生成 QR Code，发送至标签打印机</div>
+      </div>
+      <div class="step-arrow anim">›</div>
+      <div class="step-card anim">
+        <div class="step-num">3</div>
+        <div class="step-icon">🏷️</div>
+        <div class="step-label">粘贴标签</div>
+        <div class="step-desc">将标签贴于设备指定位置，确保平整无气泡</div>
+      </div>
+      <div class="step-arrow anim">›</div>
+      <div class="step-card anim">
+        <div class="step-num">4</div>
+        <div class="step-icon">✔️</div>
+        <div class="step-label">系统确认</div>
+        <div class="step-desc">扫描新标签，在 ITAM 系统中确认绑定成功</div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-pagenum">04</div>
+</div>
+
+<!-- SLIDE 5: PROBLEMS -->
+<div class="slide content-slide" id="slide-5">
+  <div class="top-bar"></div>
+  <div class="slide-title anim">遇到这 3 种情况，这样处理</div>
+  <div class="content-area">
+    <div class="prob-table">
+      <div class="prob-row anim">
+        <div class="prob-cell">
+          <div class="prob-header">⚠ 问题</div>
+          <div class="prob-title">标签无法扫描</div>
+          <div class="prob-desc">打印质量差或标签损坏，扫描枪无法识别 QR Code</div>
+        </div>
+        <div class="prob-cell sol-cell">
+          <div class="prob-header">✓ 解决方案</div>
+          <div class="prob-title">重新打印并替换</div>
+          <div class="prob-desc">在系统中作废原标签，重新打印高质量标签，撕除旧标签后重贴</div>
+        </div>
+      </div>
+      <div class="prob-row anim">
+        <div class="prob-cell">
+          <div class="prob-header">⚠ 问题</div>
+          <div class="prob-title">设备序列号不匹配</div>
+          <div class="prob-desc">扫描结果与系统记录不一致，设备信息无法对应</div>
+        </div>
+        <div class="prob-cell sol-cell">
+          <div class="prob-header">✓ 解决方案</div>
+          <div class="prob-title">联系 IT 核实信息</div>
+          <div class="prob-desc">暂停操作，拍照记录，通过工单系统联系 IT 支持团队核实设备档案</div>
+        </div>
+      </div>
+      <div class="prob-row anim">
+        <div class="prob-cell">
+          <div class="prob-header">⚠ 问题</div>
+          <div class="prob-title">系统提交失败</div>
+          <div class="prob-desc">网络中断或系统超时，绑定操作无法保存</div>
+        </div>
+        <div class="prob-cell sol-cell">
+          <div class="prob-header">✓ 解决方案</div>
+          <div class="prob-title">检查网络后重试</div>
+          <div class="prob-desc">检查网络连接，刷新页面重新登录，重新扫描标签完成绑定</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-pagenum">05</div>
+</div>
+
+<!-- SLIDE 6: DONE -->
+<div class="slide content-slide" id="slide-6">
+  <div class="top-bar"></div>
+  <div class="slide-title anim">贴码完成，记得做这一步</div>
+  <div class="content-area" style="position:relative;">
+    <div class="done-check-list">
+      <div class="done-item anim">
+        <div class="done-icon">📸</div>
+        <div class="done-text">拍照存档 — 拍摄设备与标签的清晰照片，上传至工单</div>
+      </div>
+      <div class="done-item anim">
+        <div class="done-icon">🖥️</div>
+        <div class="done-text">系统截图 — 截取 ITAM 绑定成功页面，附在工单记录中</div>
+      </div>
+      <div class="done-item anim">
+        <div class="done-icon">📋</div>
+        <div class="done-text">工单关闭 — 填写完成备注，关闭本次贴码工单</div>
+      </div>
+      <div class="done-item anim">
+        <div class="done-icon">🔔</div>
+        <div class="done-text">通知负责人 — 通知门店经理或设备负责人，确认交接完成</div>
+      </div>
+    </div>
+    <div class="done-badge anim">
+      <div class="done-badge-icon">✅</div>
+      <div class="done-badge-text">DONE</div>
+    </div>
+  </div>
+  <div class="slide-pagenum">06</div>
+</div>
+
+</div><!-- /deck -->
+
+<div class="nav-dots" id="navDots"></div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const dotsContainer = document.getElementById('navDots');
+let current = 0;
+
+// Create dots
+slides.forEach((_, i) => {
+  const dot = document.createElement('div');
+  dot.className = 'dot' + (i === 0 ? ' active' : '');
+  dot.onclick = () => goTo(i);
+  dotsContainer.appendChild(dot);
+});
+
+function goTo(n) {
+  slides[current].classList.remove('active');
+  dotsContainer.children[current].classList.remove('active');
+  current = (n + slides.length) % slides.length;
+  slides[current].classList.add('active');
+  dotsContainer.children[current].classList.add('active');
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') goTo(current + 1);
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') goTo(current - 1);
+});
+
+document.querySelector('.deck').addEventListener('click', e => {
+  if (!e.target.closest('.nav-dots')) goTo(current + 1);
+});
+</script>
+</body>
+</html>

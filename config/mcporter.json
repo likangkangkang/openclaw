@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Confluence": {
+      "baseUrl": "https://pmo.mcd.com.cn/confluence/mcp/"
+    }
+  },
+  "imports": []
+}

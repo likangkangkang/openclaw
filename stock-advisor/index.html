@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日操盘助手 - 抄作业版</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .today-action {
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .action-badge {
+            display: inline-block;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .action-buy {
+            background: #10b981;
+            color: white;
+        }
+        
+        .action-sell {
+            background: #ef4444;
+            color: white;
+        }
+        
+        .action-hold {
+            background: #f59e0b;
+            color: white;
+        }
+        
+        .stock-list {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .stock-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .stock-info {
+            flex: 1;
+        }
+        
+        .stock-code {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #1e293b;
+        }
+        
+        .stock-name {
+            color: #64748b;
+            margin-top: 5px;
+        }
+        
+        .stock-reason {
+            color: #475569;
+            font-size: 0.9em;
+            margin-top: 8px;
+        }
+        
+        .stock-action {
+            text-align: right;
+        }
+        
+        .stock-price {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #1e293b;
+        }
+        
+        .stock-position {
+            color: #667eea;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 10px;
+        }
+        
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            color: #64748b;
+            margin-top: 5px;
+        }
+        
+        .refresh-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            traion: all 0.3s;
+        }
+        
+        .refresh-btn:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #64748b;
+        }
+        
+        .risk-warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        .risk-warning strong {
+            color: #92400e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📈 每日操盘助手</h1>
+            <div class="subtitle">目标：3个月盈利20% | 无脑抄作业版</div>
+        </div>
+        
+        <div class="card today-action">
+            <h2>🎯 今日操作</h2>
+            <div class="action-badge action-buy" id="todayAction">买入</div>
+            <p id="actionReason">市场企稳，精选3只低位潜力股</p>
+        </div>
+        
+        <div class="card">
+            <h2>💼 推荐股票池</h2>
+            <div class="stock-list" id="stockList">
+                <div class="loading">正在加载数据...</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>📊 收益统计</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="totalReturn">+0%</div>
+                    <div class="stat-label">累计收益</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="daysLeft">90天</div>
+                    <div class="stat-label">剩余天数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="targetProgressdiv>
+                    <div class="stat-label">目标完成度</div>
+                </div>
+            </div>
+            
+            <div class="risk-warning">
+                <strong>⚠️ 风险提示：</strong> 
+                单票止损-8% | 总仓止损-15% | 严格执行纪律
+            </div>
+        </div>
+        
+        <button class="refresh-btn" onclick="refreshData()">🔄 刷新数据</button>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

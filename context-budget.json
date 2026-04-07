@@ -1,0 +1,93 @@
+# context-budget.json - Token 预算管理
+
+{
+  "version": "1.0.0",
+  "last_updated": "2026-03-07T12:26:00+08:00",
+  
+  "budgets": {
+    "heartbeat": {
+      "max_tokens": 2000,
+      "description": "定期检查，轻量级任务",
+      "strategy": "minimal_context"
+    },
+    "simple_task": {
+      "max_tokens": 5000,
+      "description": "简单问答、文件读写",
+      "strategy": "focused_context"
+    },
+    "complex_task": {
+      "max_tokens": 20000,
+      "description": "代码开发、深度分析",
+      "strategy": "full_context"
+    },
+    "deep_research": {
+      "max_tokens": 50000,
+      "description": "深度研究、大规模重构",
+      "strategy": "comprehensive_context"
+    }
+  },
+  
+  "strategies": {
+    "minimal_context": {
+      "load_memory": false,
+      "load_daily_notes": "today_only",
+      "load_project_files": false,
+      "use_memory_search": true
+    },
+    "focused_context": {
+      "load_memory": "summary_only",
+      "load_daily_notes": "today_yesterday",
+      "load_project_files": "relevant_only",
+      "use_memory_search": true
+    },
+    "full_context": {
+      "load_memory": true,
+      "load_daily_notes": "last_7_days",
+      "load_project_files": "all_relevant",
+      "use_memory_search": true
+    },
+    "comprehensive_context": {
+      "load_memory": true,
+      "load_daily_notes": "last_30_days",
+      "load_project_files": "all",
+      "use_memory_search": true
+    }
+  },
+  
+  "optimization_rules": {
+    "prefer_memory_search": true,
+    "lazy_load_files": true,
+    "summarize_long_content": true,
+    "cache_frequent_queries": true,
+    "compress_old_context": true
+  },
+  
+  "current_session": {
+    "type": "complex_task",
+    "budget": 20000,
+    "used": 0,
+    "remaining": 20000,
+    "start_time": "2026-03-07T12:26:00+08:00"
+  },
+  
+  "usage_tracking": {
+    "today": {
+      "total_tokens": 0,
+      "by_task_type": {
+        "heartbeat": 0,
+        "simple_task": 0,
+        "complex_task": 0,
+        "deep_research": 0
+      }
+    },
+    "this_week": {
+      "total_tokens": 0,
+      "average_per_day": 0
+    }
+  },
+  
+  "alerts": {
+    "warn_at_percen   "critical_at_percent": 95,
+    "suggest_optimization": true
+  }
+}

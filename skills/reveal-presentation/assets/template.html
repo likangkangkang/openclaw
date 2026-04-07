@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}}</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/monokai.css">
+  <style>
+    :root {
+      --r-background-color: #0f0f23;
+      --r-main-color: #e8e8f0;
+      --r-heading-color: #7eb8f7;
+      --r-link-color: #7eb8f7;
+    }
+    .reveal .slides section {
+      text-align: left;
+    }
+    .reveal h1, .reveal h2 {
+      text-transform: none;
+      letter-spacing: -0.02em;
+    }
+    .reveal h1 { font-size: 2.2em; }
+    .reveal h2 { font-size: 1.5em; }
+    .tag {
+      display: inline-block;
+      background: rgba(126,184,247,0.15);
+      border: 1px solid rgba(126,184,247,0.4);
+      color: #7eb8f7;
+      padding: 0.15em 0.6em;
+      border-radius: 4px;
+      font-size: 0.6em;
+      vertical-align: middle;
+      margin-left: 0.5em;
+    }
+    .highlight-box {
+      background: rgba(126,184,247,0.08);
+      border-left: 3px solid #7eb8f7;
+      padding: 0.8em 1.2em;
+      margin: 0.5em 0;
+      border-radius: 0 6px 6px 0;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5em;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 1em;
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- 封面 -->
+    <section data-transition="fade">
+      <h1>{{TITLE}}</h1>
+      <p style="color:#aaa; font-size:0.8em;">{{SUBTITLE}}</p>
+      <p style="color:#666; font-size:0.6em; margin-top:2em;">{{AUTHOR}} · {{DATE}}</p>
+    </section>
+
+    <!-- 目录 -->
+    <section data-transition="slide">
+      <h2>目录</h2>
+      <ol style="line-height:2em;">
+        <li class="fragment">背景与问题</li>
+        <li class="fragment">解决方案</li>
+        <li class="fragment">实施计划</li>
+        <li class="fragment">预期收益</li>
+      </ol>
+    </section>
+
+    <!-- 内容页示例 -->
+    <section>
+      <section data-transition="slide">
+        <h2>背景与问题 <span class="tag">Context</span></h2>
+        <div class="highlight-box">
+          核心问题描述放这里
+        </div>
+        <ul>
+          <li class="fragment">要点一</li>
+          <li class="fragment">要点二</li>
+          <li class="fragment">要点三</li>
+        </ul>
+      </section>
+
+      <section data-transition="slide">
+        <h2>数据支撑</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="color:#7eb8f7; font-size:2em; margin:0;">85%</h3>
+            <p style="color:#aaa; font-size:0.7em;">指标说明</p>
+          </div>
+          <div class="card">
+            <h3 style="color:#7eb8f7; font-size:2em; margin:0;">3x</h3>
+            <p style="color:#aaa; font-size:0.7em;">指标说明</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- 代码示例页 -->
+    <section data-transition="slide">
+      <h2>技术方案</h2>
+      <pre><code class="language-python" data-trim data-noescape>
+# 示例代码
+def solution():
+    return "精美演示"
+      </code></pre>
+    </section>
+
+    <!-- 结尾 -->
+    <section data-transition="zoom" data-background-gradient="linear-gradient(135deg, #0f0f23 0%, #1a1a3e 100%)">
+      <h1 style="font-size:2.5em;">谢谢</h1>
+      <p style="color:#7eb8f7;">{{AUTHOR}}</p>
+    </section>
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/notes/notes.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    transition: 'slide',
+    backgroundTransition: 'fade',
+    plugins: [RevealHighlight, RevealNotes],
+    width: 1280,
+    height: 720,
+  });
+</script>
+</body>
+</html>

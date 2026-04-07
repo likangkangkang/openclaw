@@ -1,0 +1,153 @@
+{
+  "timestamp": "2026-04-02T00:53:25Z",
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "stars": null,
+      "today_stars": null,
+      "language": "TypeScript",
+      "url": "https://github.com/anthropics/claude-code"
+    },
+    {
+      "rank": 2,
+      "name": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": 34439,
+      "today_stars": 1685,
+      "language": "Python",
+      "url": "https://github.com/microsoft/VibeVoice"
+    },
+    {
+      "rank": 3,
+      "name": "google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": null,
+      "today_stars": null,
+      "language": "Python",
+      "url": "https://github.com/google-research/timesfm"
+    },
+    {
+      "rank": 4,
+      "name": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": 15583,
+      "today_stars": 3301,
+      "language": "Python",
+      "url": "https://github.com/luongnv89/claude-howto"
+    },
+    {
+      "rank": 5,
+      "name": "PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stars": null,
+      "today_stars": null,
+      "language": "Python",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "rank": 6,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you — self-improving AI agent with built-in learning loop, skill creation, and multi-platform support.",
+      "stars": 21621,
+      "today_stars": 1538,
+      "language": "Python",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 7,
+      "name": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": null,
+      "today_stars": null,
+      "language": "Python",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "rank": 8,
+      "name": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "stars": null,
+      "today_stars": null,
+      "language": "Rust",
+      "url": "https://github.com/openai/codex"
+    },
+    {
+      "rank": 9,
+      "name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars": null,
+      "today_stars": null,
+      "language": null,
+      "url": "https://github.com/f/prompts.chat"
+    },
+    {
+      "rank": 10,
+      "name": "microsoft/agent-framework",
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "stars": 8360,
+      "today_stars": 20,
+      "language": "Python",
+      "url": "https://github.com/microsoft/agent-framework"
+    }
+  ],
+  "ai_projects": [
+    {
+      "name": "anthropics/claude-code",
+      "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster through natural language commands.",
+      "stars": null,
+      "today_stars": null,
+      "why_notable": "Anthropic 官方 CLI 编码 Agent，支持终端/IDE/GitHub，今日登上 Trending 榜首。",
+      "url": "https://github.com/anthropics/claude-code"
+    },
+    {
+      "name": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal, from OpenAI.",
+      "stars": null,
+      "today_stars": null,
+      "why_notable": "OpenAI 官方终端编码 Agent，与 Claude Code 直接竞争，支持 npm/brew 安装。",
+      "url": "https://github.com/openai/codex"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "Self-improving AI agent with built-in learning loop — creates skills from experience, improves them during use, supports Telegram/Discord/Slack/WhatsApp.",
+      "stars": 21621,
+      "today_stars": 1538,
+      "why_notable": "具备自我进化能力的 Agent，内置技能学习闭环，兼容 OpenClaw 迁移，是目前最完整的开源个人 AI Agent 之一。",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "name": "microsoft/agent-framework",
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "stars": 8360,
+      "today_stars": 20,
+      "why_notable": "微软官方多 Agent 编排框架，支持图式工作流、人机协作、OpenTelemetry 可观测性，替代 AutoGen/Semantic Kernel。",
+      "url": "https://github.com/microsoft/agent-framework"
+    },
+    {
+      "name": "sansan0/TrendRadar",
+      "description": "AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts. 支持微信/飞书/钉钉/Telegram 等渠道推送。",
+      "stars": null,
+      "today_stars": null,
+      "why_notable": "AI 舆情监控 + 热点聚合工具，支持 MCP 架构接入，可对接飞书/微信推送，适合信息流自动化场景。",
+      "url": "https://github.com/sansan0/TrendRadar"
+    },
+    {
+      "name": "OpenBMB/ChatDev",
+      "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
+      "stars": null,
+      "today_stars": null,
+      "why_notable": "多 Agent 协作软件开发框架 2.0 版本，通过 LLM 驱动的角色扮演实现全流程软件开发。",
+      "url": "https://github.com/OpenBMB/ChatDev"
+    },
+    {
+      "name": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates.",
+      "stars": 15583,
+      "today_stars": 3301,
+      "why_notable": "今日 stars 增长最快的项目之一，Claude Code 实战指南，含 Agent 构建模板，对开发者极具参考价值。",
+      "url": "https://github.com/luongnv89/claude-howto"
+    }
+  ]
+}

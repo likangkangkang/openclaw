@@ -1,0 +1,101 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-12T03:08:14Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "stars": "30,517",
+      "stars_today": "6,167"
+    },
+    {
+      "rank": 2,
+      "repo": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "stars": "17,004",
+      "stars_today": "2,907"
+    },
+    {
+      "rank": 3,
+      "repo": "promptfoo/promptfoo",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.",
+      "stars": "12,638",
+      "stars_today": "718"
+    },
+    {
+      "rank": 4,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "78,252",
+      "stars_today": "1,483"
+    },
+    {
+      "rank": 5,
+      "repo": "fishaudio/fish-speech",
+      "description": "SOTA Open Source TTS",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "virattt/ai-hedge-fund",
+      "description": "An AI Hedge Fund Team",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "stars": "4,905",
+      "stars_today": "1,215"
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "5,375",
+      "stars_today": "1,234"
+    },
+    {
+      "rank": 9,
+      "repo": "AstrBotDevs/AstrBot",
+      "description": "Agentic IM Chatbot infrastructure that integrates lots of IM platforms, LLMs, plugins and AI feature.",
+      "stars": "N/A",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "stars": "4,905",
+      "why": "阿里巴巴出品的网页 GUI Agent，用自然语言控制 Web 界面，代表了 Browser Agent 方向的重要进展"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "5,375",
+      "why": "NousResearch 推出的自适应 Agent 框架，强调随用户成长进化，值得关注其架构设计"
+    },
+    {
+      "repo": "msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - specialized agents with personality, processes, and proven deliverables.",
+      "stars": "30,517",
+      "why": "今日 star 增长最猛（+6167），完整的 AI Agency 框架，多专业 Agent 协作，是 Multi-Agent 系统的典型实现"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "78,252",
+      "why": "Agentic 技能框架 + 软件开发方法论，star 数极高，是 Agent 工程化落地的重要参考"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI.",
+      "stars": "12,638",
+      "why": "AI 安全测试工具，支持 Agent 和 RAG 的红队测试与漏洞扫描，AI 安全领域不可忽视的工具"
+    }
+  ]
+}

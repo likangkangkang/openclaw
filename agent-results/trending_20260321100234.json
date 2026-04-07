@@ -1,0 +1,28 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-21T02:02:34Z",
+  "trending": [
+    {"rank": 1, "repo": "openclaw/openclaw", "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞", "stars": "327243", "stars_today": "N/A"},
+    {"rank": 2, "repo": "microsoft/vscode", "description": "Visual Studio Code", "stars": "182886", "stars_today": "N/A"},
+    {"rank": 3, "repo": "n8n-io/n8n", "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.", "stars": "180219", "stars_today": "N/A"},
+    {"rank": 4, "repo": "twbs/bootstrap", "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.", "stars": "174100", "stars_today": "N/A"},
+    {"rank": 5, "repo": "langflow-ai/langflow", "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.", "stars": "145957", "stars_today": "N/A"},
+    {"rank": 6, "repo": "vercel/next.js", "description": "The React Framework", "stars": "138404", "stars_today": "N/A"},
+    {"rank": 7, "repo": "golang/go", "description": "The Go programming language", "stars": "133109", "stars_today": "N/A"},
+    {"rank": 8, "repo": "anomalyco/opencode", "description": "The open source coding agent.", "stars": "126489", "stars_today": "N/A"},
+    {"rank": 9, "repo": "iptv-org/iptv", "description": "Collection of publicly available IPTV channels from all over the world", "stars": "113089", "stars_today": "N/A"},
+    {"rank": 10, "repo": "rust-lang/rust", "description": "Empowering everyone to build reliable and efficient software.", "stars": "111376", "stars_today": "N/A"}
+  ],
+  "ai_news": [
+    {"repo": "langgenius/dify", "description": "Production-ready platform for agentic workflow development.", "stars": "133752", "why": "最活跃的 AI agentic workflow 平台，今日仍有更新，是构建 LLM 应用的主流选择"},
+    {"repo": "langchain-ai/langchain", "description": "The agent engineering platform", "stars": "130393", "why": "LLM agent 工程化的核心框架，今日持续更新，生态最完整"},
+    {"repo": "Shubhamsaboo/awesome-llm-apps", "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.", "stars": "102963", "why": "涵盖 OpenAI/Anthropic/Gemini 的 LLM 应用合集，RAG + Agent 实践资源丰富"},
+    {"repo": "affaan-m/everything-claude-code", "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.", "stars": "90903", "why": "专为 Claude Code/Codex 等 AI coding agent 优化的技能与记忆系统，近期爆发式增长"},
+    {"repo": "browser-use/browser-use", "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.", "stars": "81451", "why": "让 AI agent 能操控浏览器的热门工具，今日仍活跃更新"},
+    {"repo": "infiniflow/ragflow", "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs", "stars": "75620", "why": "RAG + Agent 融合引擎，开源 RAG 领域领头羊，今日有更新"},
+    {"repo": "NVIDIA/NemoClaw", "description": "Run OpenClaw securely inside NVIDIA OpenShell with managed inference", "stars": "14338", "why": "本周新项目，NVIDIA 官方出品，将 OpenClaw 与 NVIDIA 推理基础设施结合，值得关注"},
+    {"repo": "aiming-lab/AutoResearchClaw", "description": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞", "stars": "7135", "why": "本周新项目，全自主科研 agent，从想法到论文一键生成，AI 科研自动化新方向"},
+    {"repo": "HKUDS/ClawTeam", "description": "ClawTeam: Agent Swarm Intelligence (One Command → Full Automation)", "stars": "2100", "why": "本周新项目，Agent Swarm 智能体群，一条命令实现全自动化，多 agent 协作新范式"},
+    {"repo": "OpenHands/OpenHands", "description": "🙌 OpenHands: AI-Dpment", "stars": "69468", "why": "AI 驱动的软件开发平台，今日持续活跃，是 AI coding agent 领域重要玩家"}
+  ]
+}

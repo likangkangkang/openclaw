@@ -1,0 +1,31 @@
+{
+  "date": "2026-04-06",
+  "source_summary": "HBR AI & Product Management, 36Kr AI频道",
+  "topics": [
+    {
+      "index": 1,
+      "type": "深度分析",
+      "title": "AI时代的入门级岗位危机：产品经理如何重新定义初级人才价值",
+      "core_point": "IBM人力资源负责人揭示：AI正在替代大量入门级工作，但真正稀缺的是能与AI协作、具备判断力的「人机协作型」产品人才",
+      "source": "HBR · AI and the Entry-Level Job (2026-03)",
+      "type_tag": "职业趋势"
+    },
+    {
+      "index": 2,
+      "type": "案例拆解",
+      "title": "Vibe Coding浪潮下，产品经理的护城河在哪里？",
+      "core_point": "Lovable等「自然语言编程」平台让非技术用户也能造产品，PM的核心价值正从「懂技术」转向「懂需求+懂判断」",
+      "source": "HBR · Lovable: Vibe Coding For The Other 99% (2026-02)",
+      "type_tag": "工具趋势"
+    },
+    {
+      "index": 3,
+      "type": "方法论",
+      "title": "项目管理 vs 产品管理：一个被反复混淆的边界，终于有了清晰答案",
+      "core_point": "哈佛商学院最新研究指出：项目管理追求「按时交付」，产品管理追求「持续进化」，两者思维模式的本质差异决定了组织能否真正做出好产品",
+      "source": "HBR · Project Management Versus Product Management (2025-11)",
+      "type_tag": "方法论"
+    }
+  ],
+  "generated_at": "2026-04-06T18:00:00+08:00"
+}

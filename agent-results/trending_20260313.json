@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-03-13T02:03:40.000Z",
+  "trending": [
+    {
+      "rank": 1,
+      "name": "microsoft/BitNet",
+      "description": "Official inference framework for 1-bit LLMs",
+      "stars": "32,440",
+      "todayStars": "2,149"
+    },
+    {
+      "rank": 2,
+      "name": "msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - specialized agents with personality, processes, and proven deliverables.",
+      "stars": "35,174",
+      "todayStars": "4,168"
+    },
+    {
+      "rank": 3,
+      "name": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "stars": "19,320",
+      "todayStars": "1,857"
+    },
+    {
+      "rank": 4,
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "80,037",
+      "todayStars": "1,706"
+    },
+    {
+      "rank": 5,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "6,200",
+      "todayStars": "1,264"
+    },
+    {
+      "rank": 6,
+      "name": "alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "stars": "6,134",
+      "todayStars": "1,205"
+    },
+    {
+      "rank": 7,
+      "name": "fishaudio/fish-speech",
+      "description": "SOTA Open Source TTS",
+      "stars": "N/A",
+      "todayStars": "N/A"
+    },
+    {
+      "rank": 8,
+      "name": "google/A2UI",
+      "description": "A2UI - UI automation framework by Google",
+      "stars": "12,635",
+      "todayStars": "225"
+    },
+    {
+      "rank": 9,
+      "name": "langflow-ai/openrag",
+      "description": "OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.",
+      "stars": "1,594",
+      "todayStars": "322"
+    },
+    {
+      "rank": 10,
+      "name": "google-ai-edge/LiteRT",
+      "description": "LiteRT, successor to TensorFlow Lite. Google's On-device framework for high-performance ML & GenAI deployment on edge platforms.",
+      "stars": "1,676",
+      "todayStars": "13"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "microsoft/BitNet",
+      "description": "Official inference framework for 1-bit LLMs",
+      "stars": "32,440",
+      "todayStars": "2,149",
+      "why": "微软官方 1-bit LLM 推理框架，今日新增 2149 星，极致压缩模型体积同时保持性能，是边缘部署和低资源场景的重要突破"
+    },
+    {
+      "name": "alibaba/page-agent",
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+      "stars": "6,134",
+      "todayStars": "1,205",
+      "why": "阿里巴巴出品的网页 GUI Agent，用自然语言控制 Web 界面，今日新增 1205 星，是 Browser Use 方向的重要开源实现"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "6,200",
+      "todayStars": "1,264",
+      "why": "NousResearch 推出的自适应 AI Agent，强调随用户成长进化，今日新增 1264 星，代表 Agent 个性化方向的新探索"
+    },
+    {
+      "name": "vectorize-io/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": "3,111",
+      "todayStars": "217",
+      "why": "专注 Agent 记忆学习的框架，解决 AI Agent 长期记忆和经验积累问题，是 Agent 基础设施的重要组件"
+    },
+    {
+      "name": "InsForge/InsForge",
+      "description": "Give agents everything they need to ship fullstack apps. The backend built for agentic development.",
+      "stars": "3,128",
+      "todayStars": "263",
+      "why": "专为 Agentic 开发设计的全栈后端框架，让 AI Agent 能够独立完成完整应用开发，代表 AI 辅助软件工程的新范式"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "timestamp": "2026-03-31T00:54:01Z",
+  "top10": [
+    {
+      "rank": 1,
+      "name": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": 30320,
+      "today_stars": 2492,
+      "language": "Python",
+      "url": "https://github.com/microsoft/VibeVoice"
+    },
+    {
+      "rank": 2,
+      "name": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": 9869,
+      "today_stars": 4232,
+      "language": "Python",
+      "url": "https://github.com/luongnv89/claude-howto"
+    },
+    {
+      "rank": 3,
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "practice made claude perfect",
+      "stars": 26129,
+      "today_stars": 1108,
+      "language": "HTML",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "rank": 4,
+      "name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 86342,
+      "today_stars": 1136,
+      "language": "Python",
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    {
+      "rank": 5,
+      "name": "OpenBB-finance/OpenBB",
+      "description": "Financial data platform for analysts, quants and AI agents.",
+      "stars": 64532,
+      "today_stars": 502,
+      "language": "Python",
+      "url": "https://github.com/OpenBB-finance/OpenBB"
+    },
+    {
+      "rank": 6,
+      "name": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "stars": 439714,
+      "today_stars": 368,
+      "language": "TypeScript",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+    },
+    {
+      "rank": 7,
+      "name": "sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "stars": 74714,
+      "today_stars": 76,
+      "language": "Python",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "rank": 8,
+      "name": "apache/superset",
+      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "stars": 71920,
+      "today_stars": 49,
+      "language": "TypeScript",
+      "url": "https://github.com/apache/superset"
+    },
+    {
+      "rank": 9,
+      "name": "fastfetch-cli/fastfetch",
+      "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
+      "stars": 21416,
+      "today_stars": 276,
+      "language": "C",
+      "url": "https://github.com/fastfetch-cli/fastfetch"
+    },
+    {
+      "rank": 10,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 18601,
+      "today_stars": 1851,
+      "language": "Python",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "microsoft/VibeVoice",
+      "description": "Open-Source Frontier Voice AI",
+      "stars": 30320,
+      "today_stars": 2492,
+      "why_notable": "Microsoft 开源的前沿语音 AI，今日新增 2492 星，是当日 AI 语音领域最热项目"
+    },
+    {
+      "name": "luongnv89/claude-howto",
+      "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+      "stars": 9869,
+      "today_stars": 4232,
+      "why_notable": "今日新增 4232 星，是 Top10 中涨幅最高的项目，Claude Code Agent 实战指南，开发者热捧"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "practice made claude perfect",
+      "stars": 26129,
+      "today_stars": 1108,
+      "why_notable": "Claude Code 最佳实践合集，今日新增 1108 星，AI 编程工具使用规范的社区沉淀"
+    },
+    {
+      "name": "OpenBB-finance/OpenBB",
+      "description": "Financial data platform for analysts, quants and AI agents.",
+      "stars": 64532,
+      "today_stars": 502,
+      "why_notable": "面向 AI Agent 的金融数据平台，支持量化分析与 AI 集成，今日新增 502 星"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 18601,
+      "today_stars": 1851,
+      "why_notable": "NousResearch 出品的自适应 AI Agent 框架，今日新增 1851 星，强调随用户成长的 Agent 能力"
+    }
+  ]
+}

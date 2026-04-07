@@ -1,0 +1,155 @@
+{
+  "timestamp": 1744122084,
+  "date": "2026-04-06",
+  "trending_top10": [
+    {
+      "rank": 1,
+      "name": "siddharthvaddem/openscreen",
+      "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+      "language": "TypeScript",
+      "stars": "22,498",
+      "today_stars": "2,749"
+    },
+    {
+      "rank": 2,
+      "name": "badlogic/pi-mono",
+      "description": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
+      "language": "TypeScript",
+      "stars": "31,913",
+      "today_stars": "355"
+    },
+    {
+      "rank": 3,
+      "name": "koala73/worldmonitor",
+      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "language": "TypeScript",
+      "stars": "46,792",
+      "today_stars": "300"
+    },
+    {
+      "rank": 4,
+      "name": "simstudioai/sim",
+      "description": "Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce.",
+      "language": "TypeScript",
+      "stars": "27,578",
+      "today_stars": "39"
+    },
+    {
+      "rank": 5,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "26,296",
+      "today_stars": "1,251"
+    },
+    {
+      "rank": 6,
+      "name": "Blaizzy/mlx-vlm",
+      "description": "MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.",
+      "language": "Python",
+      "stars": "3,914",
+      "today_stars": "416"
+    },
+    {
+      "rank": 7,
+      "name": "microsoft/agent-framework",
+      "description": "A framework for building, orchestrating a AI agents and multi-agent workflows with support for Python and .NET.",
+      "language": "Python",
+      "stars": "8,895",
+      "today_stars": "278"
+    },
+    {
+      "rank": 8,
+      "name": "HKUDS/RAG-Anything",
+      "description": "RAG-Anything: All-in-One RAG Framework",
+      "language": "Python",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    },
+    {
+      "rank": 9,
+      "name": "google-deepmind/gemma",
+      "description": "Gemma open-weight LLM library, from Google DeepMind",
+      "language": "Python",
+      "stars": "4,414",
+      "today_stars": "50"
+    },
+    {
+      "rank": 10,
+      "name": "google-ai-edge/gallery",
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "language": "N/A",
+      "stars": "N/A",
+      "today_stars": "N/A"
+    }
+  ],
+  "ai_trending": [
+    {
+      "name": "badlogic/pi-mono",
+      "description": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
+      "stars": "31,913",
+      "today_stars": "355",
+      "why_notle": "全栈 AI Agent 工具包，统一 LLM API + CLI + Web UI，适合快速搭建 Agent 基础设施"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking",
+      "stars": "46,792",
+      "today_stars": "300",
+      "why_notable": "AI 驱动的实时全球情报仪表盘，今日 star 数极高，地缘政治监控赛道新星"
+    },
+    {
+      "name": "simstudioai/sim",
+      "description": "Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce.",
+      "stars": "27,578",
+      "today_stars": "39",
+      "why_notable": "AI Agent 编排平台，定位为 AI 劳动力的中央智能层，Agent 基础设施赛道重要玩家"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": "26,296",
+      "today_stars": "1,251",
+      "why_notable": "NousResearch 出品的自适应 Agent，今日新增 star 超 1200，增长势头强劲"
+    },
+    {
+      "name": "Blaizzy/mlx-vlm",
+      "description": "MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.",
+      "stars": "3,914",
+      "today_stars": "416",  "why_notable": "Mac 本地运行 VLM 的利器，今日 star 增长率极高，端侧多模态推理需求旺盛"
+    },
+    {
+      "name": "microsoft/agent-framework",
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "stars": "8,895",
+      "today_stars": "278",
+      "why_notable": "微软官方 Agent 框架，支持 Python 和 .NET，多 Agent 工作流编排的企业级选择"
+    },
+    {
+      "name": "HKUDS/RAG-Anything",
+      "description": "RAG-Anything: All-in-One RAG Framework",
+      "stars": "N/A",
+      "today_stars": "N/A",
+      "why_notable": "全能 RAG 框架，支持任意格式文档检索增强，LLM 应用开发必备组件"
+    },
+    {
+      "name": "google-deepmind/gemma",
+      "description": "Gemma open-weight LLM library, from Google DeepMind",
+      "stars": "4,414",
+      "today_stars": "50",
+      "why_notable": "Google DeepMind 开源 LLM 库，Gemma 系列模型官方实现，持续受到社区关注"
+    },
+    {
+      "name": "google-ai-edge/gallery",
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "stars": "N/A",
+      "today_stars": "N/A",
+      "why_notable": "Google 端侧 AI/GenAI 用例展示库，本地运行模型的参考实现集合"
+    }
+  ],
+  "sources": {
+    "general": "https://github.com/trending?since=daily",
+    "python": "https://github.com/trending/python?since=daily",
+    "typescript": "https://github.com/trending/typescript?since=daily"
+  }
+}

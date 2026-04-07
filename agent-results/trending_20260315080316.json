@@ -1,0 +1,133 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-15T08:03:16+08:00",
+  "note": "GitHub Trending页面直接抓取受限，使用GitHub Search API获取数据",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "stars": "475159",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 2,
+      "repo": "sindresorhus/awesome",
+      "description": "😎 Awesome lists about all kinds of interesting topics",
+      "stars": "445504",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 3,
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and more.",
+      "stars": "438135",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 4,
+      "repo": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "stars": "410224",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 5,
+      "repo": "EbookFoundation/free-programming-books",
+      "description": "Freely available programming books",
+      "stars": "383996",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 6,
+      "repo": "kamranahmedse/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow.",
+      "stars": "350906",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 7,
+      "repo": "donnemartin/system-design-primer",
+      "description": "Learn how to design large-scale systems. Prep for the system design interview.",
+      "stars": "338838",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 8,
+      "repo": "jwasham/coding-interview-university",
+      "description": "A complete computer science study plan to become a software engineer.",
+      "stars": "337823",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 9,
+      "repo": "openclaw/openclaw",
+      "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞",
+      "stars": "312957",
+      "stars_today": "N/A"
+    },
+    {
+      "rank": 10,
+      "repo": "vinta/awesome-python",
+      "description": "An opinionated list of awesome Python frameworks, libraries, software and resources.",
+      "stars": "287154",
+      "stars_today": "N/A"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "description": "FULL system prompts collection: Augment Code, Claude Code, Cursor, Devin AI, Kiro, and more AI coding tools",
+      "stars": "131000",
+      "why": "收集了主流 AI 编程工具的完整系统提示词，对理解 AI coding 工具的设计思路极有价值"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models",
+      "stars": "102107",
+      "why": "覆盖 OpenAI/Anthropic/Gemini 的 LLM 应用合集，含 AI Agent 和 RAG 实践案例，学习资源丰富"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "stars": "97729",
+      "why": "Google 官方出品的终端 AI agent，与 Claude Code/OpenClaw 同类竞品，值得关注其设计思路"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "description": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+      "stars": "80778",
+      "why": "让 AI agent 能操控浏览器的框架，Web 自动化方向热门项目，增长迅猛"
+    },
+    {
+      "repo": "OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": "69118",
+      "why": "AI 驱动的软件开发平台，开源版 Devin，AI coding agent 领域重要参考项目"
+    },
+    {
+      "repo": "microsoft/ai-agents-for-beginners",
+      "description": "12 Lessons to Get Started Building AI Agents",
+      "stars": "53990",
+      "why": "微软出品的 AI Agent 入门课程，12 节课系统学习，适合了解 Agent 设计模式"
+    },
+    {
+      "repo": "CherryHQ/cherry-studio",
+      "description": "AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontend.",
+      "stars": "41488",
+      "why": "集成 300+ AI 助手的生产力工具，autonomous agent 方向，增长势头强劲"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions",
+      "stars": "34878",
+      "why": "Claude Code 插件，自动记录编程会话，与 KK 的记忆系统设计理念相似，值得参考"
+    },
+    {
+      "repo": "open-gitagent/gitclaw",
+      "description": "A universal git-native AI agent framework. Your agent lives inside a git repo — identity, rules, memory.",
+      "stars": "138",
+      "why": "Git 原生 AI agent 框架，agent 身份/规则/记忆都存在 git repo 中，新颖的设计思路"
+    }
+  ]
+}

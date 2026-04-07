@@ -1,0 +1,25 @@
+{
+  "timestamp": 1775348485,
+  "trending": [
+    {"rank": 1, "name": "Blaizzy/mlx-vlm", "description": "MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.", "stars": "3,591", "today_stars": "343"},
+    {"rank": 2, "name": "onyx-dot-app/onyx", "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM", "stars": "24,225", "today_stars": "1,197"},
+    {"rank": 3, "name": "Yeachan-Heo/oh-my-codex", "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.", "stars": "15,613", "today_stars": "1,789"},
+    {"rank": 4, "name": "siddharthvaddem/openscreen", "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.", "stars": "19,754", "today_stars": "1,591"},
+    {"rank": 5, "name": "telegramdesktop/tdesktop", "description": "Telegram Desktop messaging app", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 6, "name": "block/goose", "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 7, "name": "microsoft/agent-framework", "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.", "stars": "8,695", "today_stars": "72"},
+    {"rank": 8, "name": "sherlock-project/sherlock", "description": "Hunt down social media accounts by username across social networks", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 9, "name": "N/A", "description": "N/A", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 10, "name": "N/A", "description": "N/A", "stars": "N/A", "today_stars": "N/A"}
+  ],
+  "ai_trending": [
+    {"rank": 1, "name": "Blaizzy/mlx-vlm", "description": "MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.", "stars": "3,592", "today_stars": "343"},
+    {"rank": 2, "name": "onyx-dot-app/onyx", "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM", "stars": "24,225", "today_stars": "1,197"},
+    {"rank": 3, "name": "microsoft/agent-framework", "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.", "stars": "8,695", "today_stars": "72"},
+    {"rank": 4, "name": "sherlock-project/sherlock", "description": "Hunt down social media accounts by username across social networks", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 5, "name": "HKUDS/LightRAG", "description": "[EMNLP2025] \"LightRAG: Simple and Fast Retrieval-Augmented Generation\"", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 6, "name": "imbue-ai/mngr", "description": "CLI for managing agents", "stars": "172", "today_stars": "34"},
+    {"rank": 7, "name": "dgtlmoon/changedetection.io", "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts.", "stars": "N/A", "today_stars": "N/A"},
+    {"rank": 8, "name": "ml-explore/mlx-lm", "description": "Run LLMs with MLX", "stars": "4,434", "today_stars": "28"}
+  ]
+}

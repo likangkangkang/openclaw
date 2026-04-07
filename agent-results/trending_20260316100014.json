@@ -1,0 +1,120 @@
+{
+  "worker": "trending_agent",
+  "fetched_at": "2026-03-16T02:00:14.000Z",
+  "trending": [
+    {
+      "rank": 1,
+      "repo": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+      "stars": "27,377",
+      "stars_today": "2,782"
+    },
+    {
+      "rank": 2,
+      "repo": "volcengine/OpenViking",
+      "description": "OpenViking is an open-source context database designed specifically for AI Agents. Unifies the management of context (memory, resources, and skills) through a file system paradigm, enabling hierarchical context delivery and self-evolving.",
+      "stars": "12,523",
+      "stars_today": "1,870"
+    },
+    {
+      "rank": 3,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "86,048",
+      "stars_today": "1,867"
+    },
+    {
+      "rank": 4,
+      "repo": "lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "stars": "18,715",
+      "stars_today": "1,335"
+    },
+    {
+      "rank": 5,
+      "repo": "p-e-w/heretic",
+      "description": "Fully automatic censorship removal for language models",
+      "stars": "14,728",
+      "stars_today": "1,062"
+    },
+    {
+      "rank": 6,
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano Claude Code–like agent, built from 0 to 1",
+      "stars": "28,008",
+      "stars_today": "872"
+    },
+    {
+      "rank": 7,
+      "repo": "InsForge/InsForge",
+      "description": "Give agents everything they need to ship fullstack apps. The backend built for agentic development.",
+      "stars": "4,600",
+      "stars_today": "515"
+    },
+    {
+      "rank": 8,
+      "repo": "abhigyanpatwari/GitNexus",
+      "descrn": "GitNexus: The Zero-Server Code Intelligence Engine - client-side knowledge graph creator with built-in Graph RAG Agent for code exploration",
+      "stars": "14,384",
+      "stars_today": "451"
+    },
+    {
+      "rank": 9,
+      "repo": "voidzero-dev/vite-plus",
+      "description": "Vite+ is the unified toolchain and entry point for web development. Manages runtime, package manager, and frontend toolchain in one place.",
+      "stars": "1,753",
+      "stars_today": "300"
+    },
+    {
+      "rank": 10,
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "description": "Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere.",
+      "stars": "1,146",
+      "stars_today": "205"
+    }
+  ],
+  "ai_news": [
+    {
+      "repo": "volcengine/OpenViking",
+      "description": "Open-source context database for AI Agents — unifies memory, resources, and skills via file system paradigm with hierarchical context delivery and self-evolving capabilities.",
+      "stars": "12,523",
+      "why": "专为 AI Agent 设计的上下文数据库，解决 Agent 记忆/资源/技能统一管理问题，今日新增 1,870 stars，热度极高"
+    },
+    {
+      "repo": "shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need - A nano Claude Code–like agent, built from 0 to 1",
+      "stars": "28,008",
+      "why": "从零构建 Claude Code 类 AI coding agent，教学价值高，关注 Claude/AI coding 方向，今日新增 872 stars"
+    },
+    {
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": "86,048",
+      "why": "Agentic 技能框架，软件开发方法论，今日新增 1,867 stars，是目前最热门的 agent 框架之一"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "stars": "32,300",
+      "why": "多 Agent LLM 金融交易框架，2小时前刚更新，LLM + 多 Agent 实际应用场景的典型案例"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.",
+      "stars": "102,000",
+      "why": "涵盖 OpenAI、Anthropic、Gemini 的 LLM + AI Agent + RAG 应用合集，10万+ stars，3天前更新，是学习 LLM agent 应用的最佳资源库"
+    },
+    {
+      "repo": "datawhalechina/hello-agents",
+      "description": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": "27,700",
+      "why": "中文 AI Agent 教程，昨日更新，从原理到实践，适合中文开发者学习 Agent 开发"
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "stars": "N/A",
+      "why": "Anthropic 官方 Claude Code 插件目录，出现在 trending 列表，说明 Claude Code 生态正在快速扩张"
+    }
+  ]
+}

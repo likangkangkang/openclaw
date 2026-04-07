@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# 获取资源目录
+RESOURCES_DIR="$(dirname "$0")/../Resources"
+INSTALLER_SCRIPT="$RESOURCES_DIR/installer.sh"
+
+# 在新的 Terminal 窗口中运行安装脚本
+osascript <<EOF
+tell application "Terminal"
+    activate
+    do script "cd '$RESOURCES_DIR' && bash '$INSTALLER_SCRIPT'; echo ''; echo '按任意键关闭窗口...'; read -n 1"
+end tell
+EOF
